@@ -1,4 +1,4 @@
-/* Existing supplementary content; curriculum mapping requires review. */
+/* Supplementary content; no official accreditation. */
 window.FalajCurriculum={
   "schema": "falaj.curriculum.v1",
   "courses": [
@@ -57,7 +57,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Burning fossil fuels releases greenhouse gases.",
-          "ar": "حرق الوقود الأحفوري يطلق غازات الدفيئة."
+          "ar": "حرق الوقود الأحفوري يطلق غازات الدفيئة.",
+          "skill": "vocabulary"
         },
         {
           "q": "Which action can save energy?",
@@ -68,7 +69,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Turning off unused lights saves electricity.",
-          "ar": "إطفاء المصابيح غير المستخدمة يوفر الكهرباء."
+          "ar": "إطفاء المصابيح غير المستخدمة يوفر الكهرباء.",
+          "skill": "vocabulary"
         },
         {
           "q": "Which word introduces a reason?",
@@ -79,7 +81,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Because introduces a reason.",
-          "ar": "تستخدم because لبيان السبب."
+          "ar": "تستخدم because لبيان السبب.",
+          "skill": "grammar"
         },
         {
           "q": "What does release mean?",
@@ -90,7 +93,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Release means let out.",
-          "ar": "تعني إطلاق شيء أو إخراجه."
+          "ar": "تعني إطلاق شيء أو إخراجه.",
+          "skill": "vocabulary"
         },
         {
           "q": "Extra greenhouse gases trap more heat, ___ the planet warms.",
@@ -101,7 +105,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "So introduces a result.",
-          "ar": "تستخدم so للتعبير عن النتيجة."
+          "ar": "تستخدم so للتعبير عن النتيجة.",
+          "skill": "grammar"
         },
         {
           "q": "Listening: What does Maha do?",
@@ -112,7 +117,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Maha switches off lights in an empty classroom.",
-          "ar": "تطفئ مها المصابيح في الصف الفارغ."
+          "ar": "تطفئ مها المصابيح في الصف الفارغ.",
+          "skill": "listening"
         },
         {
           "q": "Listening: What does Salim do?",
@@ -123,7 +129,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Salim walks to school when it is safe.",
-          "ar": "يمشي سالم إلى المدرسة عندما يكون ذلك آمناً."
+          "ar": "يمشي سالم إلى المدرسة عندما يكون ذلك آمناً.",
+          "skill": "listening"
         },
         {
           "q": "Which sentence explains a cause?",
@@ -134,15 +141,679 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Because links the effect to its cause.",
-          "ar": "تربط because النتيجة بالسبب."
+          "ar": "تربط because النتيجة بالسبب.",
+          "skill": "grammar"
         }
       ],
       "engines": [
         "writing",
         "games",
+        "assessment",
         "publisher"
       ],
-      "version": "0.1.3"
+      "version": "0.1.3",
+      "master": {
+        "id": "FALAJ-EN-G8-CLIMATE-001",
+        "version": "0.1.3",
+        "status": "teacher_review_required",
+        "subject": "English",
+        "grade": 8,
+        "topic": "Climate change",
+        "source": "Team Together Oman 8A, Unit 1 Our planet, pp. 14–15 (topic and selected vocabulary); original supplementary tasks, not official exam content.",
+        "objectives": [
+          "Identify at least 4 of 6 target words.",
+          "Explain a cause and an effect using because or so.",
+          "Identify two actions in a listening text.",
+          "Write an independent paragraph with a cause, effect and action."
+        ],
+        "segments": [
+          {
+            "title": "The problem",
+            "text": "Climate change means long-term changes in climate. Burning fossil fuels releases greenhouse gases. Extra greenhouse gases trap more heat, so the planet warms.",
+            "cue": "Burning fuels → greenhouse gases → warming"
+          },
+          {
+            "title": "Take action",
+            "text": "At school, we can switch off lights when we leave a room. We can use less electricity and walk when it is safe. Saving energy can help reduce emissions.",
+            "cue": "Switch off lights • Save energy"
+          },
+          {
+            "title": "Build your explanation",
+            "text": "The planet warms because extra greenhouse gases trap heat. We can save energy, so we switch off unused lights. Now explain one cause, one effect and one action in your own words.",
+            "cue": "Cause + because / so + effect + action"
+          }
+        ],
+        "questions": [
+          {
+            "q": "What can burning fossil fuels release?",
+            "options": [
+              "Greenhouse gases",
+              "Fresh water",
+              "Sunlight"
+            ],
+            "answer": 0,
+            "feedback": "Burning fossil fuels releases greenhouse gases.",
+            "ar": "حرق الوقود الأحفوري يطلق غازات الدفيئة."
+          },
+          {
+            "q": "Which action can save energy?",
+            "options": [
+              "Leave lights on",
+              "Turn off unused lights",
+              "Waste electricity"
+            ],
+            "answer": 1,
+            "feedback": "Turning off unused lights saves electricity.",
+            "ar": "إطفاء المصابيح غير المستخدمة يوفر الكهرباء."
+          },
+          {
+            "q": "Which word introduces a reason?",
+            "options": [
+              "because",
+              "but",
+              "or"
+            ],
+            "answer": 0,
+            "feedback": "Because introduces a reason.",
+            "ar": "تستخدم because لبيان السبب."
+          },
+          {
+            "q": "What does release mean?",
+            "options": [
+              "Keep inside",
+              "Let out",
+              "Switch off"
+            ],
+            "answer": 1,
+            "feedback": "Release means let out.",
+            "ar": "تعني إطلاق شيء أو إخراجه."
+          },
+          {
+            "q": "Extra greenhouse gases trap more heat, ___ the planet warms.",
+            "options": [
+              "but",
+              "because",
+              "so"
+            ],
+            "answer": 2,
+            "feedback": "So introduces a result.",
+            "ar": "تستخدم so للتعبير عن النتيجة."
+          },
+          {
+            "q": "Listening: What does Maha do?",
+            "options": [
+              "Plants trees",
+              "Switches off lights",
+              "Recycles paper"
+            ],
+            "answer": 1,
+            "feedback": "Maha switches off lights in an empty classroom.",
+            "ar": "تطفئ مها المصابيح في الصف الفارغ."
+          },
+          {
+            "q": "Listening: What does Salim do?",
+            "options": [
+              "Walks when safe",
+              "Drives everywhere",
+              "Leaves lights on"
+            ],
+            "answer": 0,
+            "feedback": "Salim walks to school when it is safe.",
+            "ar": "يمشي سالم إلى المدرسة عندما يكون ذلك آمناً."
+          },
+          {
+            "q": "Which sentence explains a cause?",
+            "options": [
+              "I save energy but I save energy.",
+              "The planet warms because extra gases trap heat.",
+              "The planet warms or I walk."
+            ],
+            "answer": 1,
+            "feedback": "Because links the effect to its cause.",
+            "ar": "تربط because النتيجة بالسبب."
+          }
+        ],
+        "writing": "Write a short paragraph explaining one cause of climate change, one effect and one action you can take. Use because or so. No minimum word count.",
+        "writing_check": [
+          "Cause is scientifically correct.",
+          "Effect is connected to the cause.",
+          "Action is realistic and relevant.",
+          "Language is understandable and uses because or so correctly."
+        ],
+        "sources": [
+          "https://ict.moe.gov.om/book/PDF/8/cls8_cb_8A/files/basic-html/page17.html",
+          "https://science.nasa.gov/climate-change/causes/",
+          "https://www.un.org/climatechange/science/causes-effects-climate-change"
+        ],
+        "vocab": [
+          [
+            "climate change",
+            "Long-term changes in climate",
+            "earth"
+          ],
+          [
+            "greenhouse gases",
+            "Gases that trap heat",
+            "heat"
+          ],
+          [
+            "burn",
+            "Use fire to change a material",
+            "fire"
+          ],
+          [
+            "release",
+            "Let something out",
+            "smoke"
+          ],
+          [
+            "switch off lights",
+            "Stop lights from using electricity",
+            "light"
+          ],
+          [
+            "take action",
+            "Do something to solve a problem",
+            "plant"
+          ]
+        ],
+        "listening": "Maha and Salim want to help their school save energy. Maha switches off the lights when the classroom is empty. Salim walks to school when it is safe. They explain their ideas to their classmates because small actions can help reduce emissions.",
+        "baseline": "Before learning: Write what you know about climate change and one action you can take. Use your own words. Any length is accepted.",
+        "plan": [
+          [
+            "0–5",
+            "Baseline",
+            "Independent writing; collect a starting sample."
+          ],
+          [
+            "5–10",
+            "Vocabulary",
+            "Match picture cards; model pronunciation."
+          ],
+          [
+            "10–16",
+            "Explore",
+            "Watch explanation; predict causes and effects."
+          ],
+          [
+            "16–21",
+            "Listening",
+            "Play listening twice; answer questions 6–7."
+          ],
+          [
+            "21–28",
+            "Practice",
+            "Complete vocabulary and connector items; pair explanation."
+          ],
+          [
+            "28–36",
+            "Independent writing",
+            "Write without copying; teacher uses four-point rubric."
+          ],
+          [
+            "36–40",
+            "Exit and recovery",
+            "Review errors; assign recovery by skill."
+          ]
+        ],
+        "recovery": [
+          [
+            "Vocabulary",
+            "Items 1, 2, 4",
+            "Match words to images; say each in a sentence.",
+            "What does release mean? Explain with an example."
+          ],
+          [
+            "Cause and effect",
+            "Items 3, 5, 8",
+            "Underline cause and effect; join using because or so.",
+            "Extra gases trap heat. The planet warms. Join with so."
+          ],
+          [
+            "Listening",
+            "Items 6, 7",
+            "Replay in short chunks; identify action verbs.",
+            "Name one action by each speaker."
+          ],
+          [
+            "Writing",
+            "Rubric 0–2/4",
+            "Use a cause–effect–action organizer, then remove the frame.",
+            "Write a new paragraph about saving electricity at home."
+          ]
+        ],
+        "levels": [
+          [
+            "Support",
+            "Word bank: burn, release, heat, lights. Frame: The planet warms because ___. I can ___."
+          ],
+          [
+            "Core",
+            "Explain cause, effect and action without a frame."
+          ],
+          [
+            "Stretch",
+            "Explain two actions and justify which is more useful in your school."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-REVIEW",
+      "course": "en8a",
+      "title": "Adventure sports – unit review",
+      "unit": 2,
+      "lessonNumber": null,
+      "pages": "99; 104–105 (references reported in teacher answer keys)",
+      "status": "teacher_review_required",
+      "source": "Existing Rocket Race question bank; mapping corroborated in Grade_8_Grammar_Vocabulary_6_Models_Keys.pdf, not independently checked against textbook.",
+      "objectives": [
+        "Identify adventure sports and geographical features.",
+        "Use reflexive pronouns, past perfect and preference structures."
+      ],
+      "vocabulary": [
+        "Caving",
+        "Sandboarding",
+        "Abseiling",
+        "Mountain biking",
+        "Diving",
+        "Rock climbing",
+        "east",
+        "south",
+        "valley",
+        "tide",
+        "scenery",
+        "bay"
+      ],
+      "grammar": [
+        "Reflexive pronouns",
+        "Past perfect",
+        "Preferences"
+      ],
+      "questions": [
+        {
+          "q": "Which sport involves exploring caves?",
+          "options": [
+            "Caving",
+            "Water skiing",
+            "Motor racing",
+            "Paragliding"
+          ],
+          "answer": 0,
+          "feedback": "Caving means exploring caves.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "You ride a board down a sand dune. Which sport is it?",
+          "options": [
+            "Diving",
+            "Sandboarding",
+            "Horse riding",
+            "Go-karting"
+          ],
+          "answer": 1,
+          "feedback": "Sandboarding takes place on sand dunes.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Which sport involves going down a rock face using a rope?",
+          "options": [
+            "Mountain biking",
+            "Surfboarding",
+            "Abseiling",
+            "Motor racing"
+          ],
+          "answer": 2,
+          "feedback": "Abseiling involves descending with a rope.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Which sport uses a bicycle on rough trails?",
+          "options": [
+            "Diving",
+            "Caving",
+            "Water skiing",
+            "Mountain biking"
+          ],
+          "answer": 3,
+          "feedback": "Mountain biking uses a bicycle on rough ground.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Which activity takes you below the surface of the sea?",
+          "options": [
+            "Diving",
+            "Rock climbing",
+            "Horse riding",
+            "Sandboarding"
+          ],
+          "answer": 0,
+          "feedback": "Diving takes place underwater.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Which sport involves climbing a steep rock face?",
+          "options": [
+            "Go-karting",
+            "Rock climbing",
+            "Water skiing",
+            "Surfboarding"
+          ],
+          "answer": 1,
+          "feedback": "Rock climbing involves climbing rocks.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The sun rises in the ___.",
+          "options": [
+            "west",
+            "south",
+            "east",
+            "north"
+          ],
+          "answer": 2,
+          "feedback": "The sun rises in the east.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The opposite of north is ___.",
+          "options": [
+            "west",
+            "east",
+            "sunset",
+            "south"
+          ],
+          "answer": 3,
+          "feedback": "North and south are opposite directions.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Low land between hills or mountains is a ___.",
+          "options": [
+            "valley",
+            "tide",
+            "bay",
+            "sunrise"
+          ],
+          "answer": 0,
+          "feedback": "A valley is low land between hills or mountains.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The regular rise and fall of the sea is the ___.",
+          "options": [
+            "field",
+            "tide",
+            "wood",
+            "scenery"
+          ],
+          "answer": 1,
+          "feedback": "Tide describes the regular rise and fall of sea level.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The natural views of a place are its ___.",
+          "options": [
+            "sunrise",
+            "north",
+            "scenery",
+            "tide"
+          ],
+          "answer": 2,
+          "feedback": "Scenery refers to the natural views around you.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "An area of sea partly surrounded by land is a ___.",
+          "options": [
+            "field",
+            "wood",
+            "valley",
+            "bay"
+          ],
+          "answer": 3,
+          "feedback": "A bay is an area of sea partly enclosed by land.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "I packed my bag by ___.",
+          "options": [
+            "myself",
+            "himself",
+            "yourself",
+            "itself"
+          ],
+          "answer": 0,
+          "feedback": "I → myself.",
+          "skill": "grammar"
+        },
+        {
+          "q": "She taught ___ to ride a bike.",
+          "options": [
+            "himself",
+            "herself",
+            "itself",
+            "themselves"
+          ],
+          "answer": 1,
+          "feedback": "She → herself.",
+          "skill": "grammar"
+        },
+        {
+          "q": "We enjoyed ___ on the adventure trip.",
+          "options": [
+            "themselves",
+            "yourselves",
+            "ourselves",
+            "myself"
+          ],
+          "answer": 2,
+          "feedback": "We → ourselves.",
+          "skill": "grammar"
+        },
+        {
+          "q": "The boys prepared the equipment ___.",
+          "options": [
+            "ourselves",
+            "himself",
+            "itself",
+            "themselves"
+          ],
+          "answer": 3,
+          "feedback": "The boys / they → themselves.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Ali hurt ___ while climbing.",
+          "options": [
+            "himself",
+            "herself",
+            "myself",
+            "yourself"
+          ],
+          "answer": 0,
+          "feedback": "Ali / he → himself.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Children, did you make this poster ___?",
+          "options": [
+            "yourself",
+            "yourselves",
+            "themselves",
+            "ourselves"
+          ],
+          "answer": 1,
+          "feedback": "Use yourselves when speaking to more than one person.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Before we left, we ___ our helmets.",
+          "options": [
+            "check",
+            "have checked",
+            "had checked",
+            "checking"
+          ],
+          "answer": 2,
+          "feedback": "Past perfect: had + past participle. The checking happened first.",
+          "skill": "grammar"
+        },
+        {
+          "q": "When we arrived, the race ___ already started.",
+          "options": [
+            "has",
+            "was",
+            "have",
+            "had"
+          ],
+          "answer": 3,
+          "feedback": "The race had already started before we arrived.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Choose the correct past perfect form of “go”.",
+          "options": [
+            "had gone",
+            "had went",
+            "has go",
+            "was gone"
+          ],
+          "answer": 0,
+          "feedback": "Go → went → gone. Past perfect: had gone.",
+          "skill": "grammar"
+        },
+        {
+          "q": "They were hungry because they ___ breakfast.",
+          "options": [
+            "haven’t eat",
+            "hadn’t eaten",
+            "didn’t ate",
+            "hadn’t ate"
+          ],
+          "answer": 1,
+          "feedback": "Negative past perfect: had not + past participle.",
+          "skill": "grammar"
+        },
+        {
+          "q": "“After Sara had packed, she left.” What happened first?",
+          "options": [
+            "She left.",
+            "Both happened together.",
+            "She packed.",
+            "We cannot tell."
+          ],
+          "answer": 2,
+          "feedback": "Packing happened before leaving.",
+          "skill": "grammar"
+        },
+        {
+          "q": "___ you tried caving before you visited Oman?",
+          "options": [
+            "Have",
+            "Did",
+            "Were",
+            "Had"
+          ],
+          "answer": 3,
+          "feedback": "Past perfect question: Had + subject + past participle?",
+          "skill": "grammar"
+        },
+        {
+          "q": "I’d rather ___ sandboarding.",
+          "options": [
+            "go",
+            "to go",
+            "going",
+            "went"
+          ],
+          "answer": 0,
+          "feedback": "Would rather + base verb.",
+          "skill": "grammar"
+        },
+        {
+          "q": "I’d prefer ___ horse riding.",
+          "options": [
+            "go",
+            "to go",
+            "going",
+            "gone"
+          ],
+          "answer": 1,
+          "feedback": "Would prefer + to + base verb.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Would you rather go caving ___ diving?",
+          "options": [
+            "than",
+            "and",
+            "or",
+            "but"
+          ],
+          "answer": 2,
+          "feedback": "Use or to offer a choice.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Choose the correct sentence.",
+          "options": [
+            "I’d rather to go diving.",
+            "I’d prefer go diving.",
+            "I’d rather going diving.",
+            "I’d prefer to go diving."
+          ],
+          "answer": 3,
+          "feedback": "Would prefer is followed by to + base verb.",
+          "skill": "grammar"
+        },
+        {
+          "q": "“Would you rather go caving or diving?” Choose a correct reply.",
+          "options": [
+            "I’d rather go diving.",
+            "I’d rather to diving.",
+            "I’d prefer go diving.",
+            "I rather going diving."
+          ],
+          "answer": 0,
+          "feedback": "I’d rather + base verb.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Complete: I’d rather go climbing ___ go diving.",
+          "options": [
+            "or",
+            "than",
+            "to",
+            "from"
+          ],
+          "answer": 1,
+          "feedback": "Use rather ... than ... to compare preferences.",
+          "skill": "grammar"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L5",
+      "course": "en9a",
+      "title": "Speaking – lesson 5",
+      "unit": 2,
+      "lessonNumber": 5,
+      "pages": null,
+      "status": "source_pending",
+      "source": "Teacher-reported lesson position; textbook page and exact objectives not yet verified.",
+      "objectives": [],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [],
+      "version": "1.0"
     }
   ],
   "coverage": "Partial index; references inherited from existing project, not independently verified."
