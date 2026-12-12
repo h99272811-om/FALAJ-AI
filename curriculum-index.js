@@ -405,26 +405,28 @@ window.FalajCurriculum={
       "title": "Adventure sports – unit review",
       "unit": 2,
       "lessonNumber": null,
-      "pages": "99; 104–105 (references reported in teacher answer keys)",
+      "pages": "Class Book p.40 (unit overview and sports vocabulary); other pages pending",
       "status": "teacher_review_required",
-      "source": "Existing Rocket Race question bank; mapping corroborated in Grade_8_Grammar_Vocabulary_6_Models_Keys.pdf, not independently checked against textbook.",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 2, Lesson 1 parts 1–2, Class Book p.40, unit overview and extreme sports target language. Existing questions are supplementary; other lesson/page mappings require verification.",
       "objectives": [
-        "Identify adventure sports and geographical features.",
-        "Use reflexive pronouns, past perfect and preference structures."
+        "Use vocabulary for extreme sports and places.",
+        "Use reflexive pronouns and past perfect.",
+        "Discuss preferences.",
+        "Read an adventure story and write brochures (unit aims; not assessed by the existing question bank)."
       ],
       "vocabulary": [
-        "Caving",
-        "Sandboarding",
-        "Abseiling",
-        "Mountain biking",
-        "Diving",
-        "Rock climbing",
-        "east",
-        "south",
-        "valley",
-        "tide",
-        "scenery",
-        "bay"
+        "rock climbing",
+        "horse riding",
+        "motor racing",
+        "go-karting",
+        "surfboarding",
+        "diving",
+        "sandboarding",
+        "mountain biking",
+        "caving",
+        "abseiling",
+        "water skiing",
+        "paragliding"
       ],
       "grammar": [
         "Reflexive pronouns",
@@ -798,7 +800,16 @@ window.FalajCurriculum={
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.0",
+      "grounding": "partial_primary_source",
+      "additionalVocabulary": [
+        "east",
+        "south",
+        "valley",
+        "tide",
+        "scenery",
+        "bay"
+      ]
     },
     {
       "id": "FALAJ-EN-G9-U2-L5",
