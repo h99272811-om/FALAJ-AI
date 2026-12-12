@@ -2026,6 +2026,331 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-WRITING",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Personal profile email",
+      "pages": "Unit scope, Student’s Book printed pp.8–9; exact writing lesson page pending",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf | Original supplementary writing task based on indexed unit scope; exact lesson page not independently verified.",
+      "objectives": [
+        "Introduce yourself to a new school exchange partner.",
+        "Write one sentence about a routine and one about an activity happening this week."
+      ],
+      "vocabulary": [
+        "usually",
+        "interest",
+        "at the moment",
+        "exchange partner"
+      ],
+      "grammar": [
+        "Present simple",
+        "Present continuous",
+        "Adverbs of frequency"
+      ],
+      "questions": [],
+      "engines": [
+        "writing",
+        "publisher"
+      ],
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G9-U1-WRITING",
+        "version": "1.0",
+        "topic": "Personal profile email",
+        "grade": 9,
+        "baseline": "Write a few sentences to introduce yourself to a new classmate.",
+        "purpose": "Introduce yourself to a new school exchange partner.",
+        "segments": [
+          {
+            "text": "Hi Noor,\nI’m Ahmed and I live in Oman. I usually play football after school. At the moment, I’m learning to take better photos. What do you enjoy doing in your free time?\nBest wishes,\nAhmed"
+          },
+          {
+            "text": "Hi Noor,\nI’m Ahmed and I live in Oman. I usually play football after school. At the moment, I’m learning to take better photos. What do you enjoy doing in your free time?\nBest wishes,\nAhmed"
+          },
+          {
+            "text": "I usually read after school, but this week I’m preparing for a competition."
+          }
+        ],
+        "modelTask": "Find the greeting, personal details, routine, current activity and question.",
+        "sentenceTask": "Write one sentence about a routine and one about an activity happening this week.",
+        "structure": "Greeting → Introduction → Interests and routines → Question → Closing",
+        "writing": "A new exchange partner wants to know about you. Write an email introducing yourself, explaining a hobby and describing something you are doing this week. Ask your partner a question.",
+        "transfer": "Write to a new English club member. Introduce yourself, describe a weekly activity and a current project, and ask a question.",
+        "recoveryTask": "Review your draft against the checklist, revise one weak area and then try the new task.",
+        "vocab": [
+          [
+            "usually",
+            "most of the time"
+          ],
+          [
+            "interest",
+            "something you enjoy"
+          ],
+          [
+            "at the moment",
+            "now"
+          ],
+          [
+            "exchange partner",
+            "someone you communicate with to learn"
+          ]
+        ],
+        "writing_check": [
+          "Introduces the writer and answers the task.",
+          "Distinguishes routines from current activities.",
+          "Organises an informal email clearly.",
+          "Uses understandable language and a suitable closing."
+        ],
+        "levels": [
+          [
+            "Support",
+            "Hi ___, I’m ___. I usually ___. This week, I’m ___. What about you? Best wishes, ___."
+          ],
+          [
+            "Core",
+            "Plan your text using the structure."
+          ],
+          [
+            "Stretch",
+            "Give reasons for your interests and use a variety of frequency expressions."
+          ]
+        ],
+        "developingHint": "Greeting → Introduction → Interests and routines → Question → Closing",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-WRITING",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Story writing",
+      "pages": "Unit scope, Student’s Book printed pp.8–9; exact writing lesson page pending",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf | Original supplementary writing task based on indexed unit scope; exact lesson page not independently verified.",
+      "objectives": [
+        "Write an engaging short story for a school English magazine.",
+        "Write a background action with the past continuous and an interrupting event with the past simple."
+      ],
+      "vocabulary": [
+        "suddenly",
+        "while",
+        "noticed",
+        "relieved",
+        "eventually"
+      ],
+      "grammar": [
+        "Past simple",
+        "Past continuous",
+        "-ing form"
+      ],
+      "questions": [],
+      "engines": [
+        "writing",
+        "publisher"
+      ],
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G9-U2-WRITING",
+        "version": "1.0",
+        "topic": "Story writing",
+        "grade": 9,
+        "baseline": "Write what happened when someone heard an unexpected sound.",
+        "purpose": "Write an engaging short story for a school English magazine.",
+        "segments": [
+          {
+            "text": "It was getting dark, and the wind was blowing. Sami was walking home when he heard a strange sound. He stopped and looked behind a wall. A small kitten was trapped under a box. He lifted the box carefully, and the kitten ran to its mother. Sami smiled and continued home."
+          },
+          {
+            "text": "It was getting dark, and the wind was blowing. Sami was walking home when he heard a strange sound. He stopped and looked behind a wall. A small kitten was trapped under a box. He lifted the box carefully, and the kitten ran to its mother. Sami smiled and continued home."
+          },
+          {
+            "text": "While Sami was walking home, he heard a strange sound."
+          }
+        ],
+        "modelTask": "Identify the setting, unexpected event, actions and ending. Notice the background and main events.",
+        "sentenceTask": "Write a background action with the past continuous and an interrupting event with the past simple.",
+        "structure": "Setting → Unexpected event → Actions → Resolution",
+        "writing": "Write a story beginning: ‘I was waiting for my friend when I noticed something unusual.’ Describe the setting, what happened next and how the story ended.",
+        "transfer": "Write a different story beginning: ‘We were getting ready to leave when the lights went out.’ Include a clear ending.",
+        "recoveryTask": "Review your draft against the checklist, revise one weak area and then try the new task.",
+        "vocab": [
+          [
+            "suddenly",
+            "without warning"
+          ],
+          [
+            "while",
+            "during the time that"
+          ],
+          [
+            "noticed",
+            "became aware of"
+          ],
+          [
+            "relieved",
+            "no longer worried"
+          ],
+          [
+            "eventually",
+            "in the end"
+          ]
+        ],
+        "writing_check": [
+          "Establishes a setting and develops events logically.",
+          "Uses past simple and past continuous appropriately.",
+          "Includes relevant descriptive details and sequencing.",
+          "Provides a clear and understandable ending."
+        ],
+        "levels": [
+          [
+            "Support",
+            "It was ___. I was ___ when ___. Suddenly, ___. Then ___. In the end, ___."
+          ],
+          [
+            "Core",
+            "Plan your text using the structure."
+          ],
+          [
+            "Stretch",
+            "Create atmosphere using sensory details and vary sentence openings."
+          ]
+        ],
+        "developingHint": "Setting → Unexpected event → Actions → Resolution",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-WRITING",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Email with advice",
+      "pages": "Unit scope, Student’s Book printed pp.8–9; exact writing lesson page pending",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf | Original supplementary writing task based on indexed unit scope; exact lesson page not independently verified.",
+      "objectives": [
+        "Respond supportively to a friend's problem.",
+        "Write two suggestions using should and could, and explain one reason."
+      ],
+      "vocabulary": [
+        "distract",
+        "notification",
+        "suggest",
+        "practise"
+      ],
+      "grammar": [
+        "will",
+        "be going to",
+        "Present continuous for arrangements",
+        "Present simple for timetables",
+        "Advice and suggestions"
+      ],
+      "questions": [],
+      "engines": [
+        "writing",
+        "publisher"
+      ],
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G9-U3-WRITING",
+        "version": "1.0",
+        "topic": "Email with advice",
+        "grade": 9,
+        "baseline": "Write a short message giving a friend advice about using technology.",
+        "purpose": "Respond supportively to a friend's problem.",
+        "segments": [
+          {
+            "text": "Hi Aisha,\nThanks for telling me about your problem. If your phone distracts you while studying, you should switch off notifications. Why don’t you set a short study timer? You could also keep your phone outside the room. I hope these ideas help.\nTake care,\nMuna"
+          },
+          {
+            "text": "Hi Aisha,\nThanks for telling me about your problem. If your phone distracts you while studying, you should switch off notifications. Why don’t you set a short study timer? You could also keep your phone outside the room. I hope these ideas help.\nTake care,\nMuna"
+          },
+          {
+            "text": "You should turn off notifications because they can interrupt your work."
+          }
+        ],
+        "modelTask": "Identify the response to the problem, advice, suggestions and closing.",
+        "sentenceTask": "Write two suggestions using should and could, and explain one reason.",
+        "structure": "Greeting → Acknowledge problem → Advice with reasons → Encouragement → Closing",
+        "writing": "Your friend spends too much time on a phone and struggles to finish homework. Write an email offering two practical suggestions, explaining why they may help, and encouraging your friend.",
+        "transfer": "Your friend feels nervous about an online presentation. Write an email giving practical advice and encouragement.",
+        "recoveryTask": "Review your draft against the checklist, revise one weak area and then try the new task.",
+        "vocab": [
+          [
+            "distract",
+            "take attention away"
+          ],
+          [
+            "notification",
+            "an alert on a device"
+          ],
+          [
+            "suggest",
+            "offer an idea"
+          ],
+          [
+            "practise",
+            "do something to improve"
+          ]
+        ],
+        "writing_check": [
+          "Responds to the friend's problem.",
+          "Offers relevant advice and reasons.",
+          "Uses appropriate advice expressions.",
+          "Organises the email with a supportive tone."
+        ],
+        "levels": [
+          [
+            "Support",
+            "Hi ___, I understand ___. You should ___ because ___. You could also ___. I hope ___. Take care, ___."
+          ],
+          [
+            "Core",
+            "Plan your text using the structure."
+          ],
+          [
+            "Stretch",
+            "Offer a realistic alternative and explain the likely benefits of each suggestion."
+          ]
+        ],
+        "developingHint": "Greeting → Acknowledge problem → Advice with reasons → Encouragement → Closing",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
