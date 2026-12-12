@@ -1240,9 +1240,8 @@ window.FalajCurriculum={
     },
     {
       "unit": 1,
-      "title": "Our planet",
+      "title": "Extreme weather – Lesson 5",
       "grammar": [
-        "Modal verbs of obligation",
         "Reported questions",
         "Reported commands"
       ],
@@ -1281,18 +1280,6 @@ window.FalajCurriculum={
           "skill": "vocabulary"
         },
         {
-          "q": "We ___ waste water.",
-          "options": [
-            "shouldn't",
-            "must",
-            "need to"
-          ],
-          "answer": 0,
-          "feedback": "Shouldn't gives negative advice.",
-          "ar": "تستخدم shouldn't للنصيحة بعدم القيام بشيء.",
-          "skill": "grammar"
-        },
-        {
           "q": "He told me ___ panic.",
           "options": [
             "don't",
@@ -1303,17 +1290,30 @@ window.FalajCurriculum={
           "feedback": "Reported negative commands use not to + verb.",
           "ar": "الأمر المنقول المنفي يستخدم not to.",
           "skill": "grammar"
+        },
+        {
+          "q": "She asked me where I ___.",
+          "options": [
+            "lived",
+            "do live",
+            "living"
+          ],
+          "answer": 0,
+          "feedback": "Reported questions use statement word order.",
+          "ar": "السؤال المنقول يستخدم ترتيب الجملة الخبرية.",
+          "skill": "grammar"
         }
       ],
       "id": "FALAJ-EN-G8-U1-SCOPE",
       "course": "en8a",
-      "lessonNumber": null,
-      "pages": "Teacher’s Book printed pp.6–7",
+      "lessonNumber": 5,
+      "pages": "Teacher’s Book printed p.51",
       "status": "teacher_review_required",
-      "grounding": "primary_source_unit_scope",
-      "source": "Teacher’s Book 8A scope and sequence; unit-level mapping only; original supplementary practice.",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 1, Lesson 5 parts 1–2, printed p.51. Original supplementary questions.",
       "objectives": [
-        "Use unit vocabulary and grammar in context."
+        "Use vocabulary related to extreme weather.",
+        "Use Reported questions and Reported commands in context."
       ],
       "engines": [
         "games",
@@ -1324,9 +1324,8 @@ window.FalajCurriculum={
     },
     {
       "unit": 2,
-      "title": "Adventure sports",
+      "title": "Geography – Lesson 5",
       "grammar": [
-        "Reflexive pronouns",
         "Past perfect"
       ],
       "skills": {
@@ -1364,18 +1363,6 @@ window.FalajCurriculum={
           "skill": "vocabulary"
         },
         {
-          "q": "Huda made the poster by ___.",
-          "options": [
-            "herself",
-            "himself",
-            "myself"
-          ],
-          "answer": 0,
-          "feedback": "Huda takes herself.",
-          "ar": "الضمير الانعكاسي المناسب هو herself.",
-          "skill": "grammar"
-        },
-        {
           "q": "By the time we arrived, the bus ___.",
           "options": [
             "leaves",
@@ -1386,17 +1373,30 @@ window.FalajCurriculum={
           "feedback": "Past perfect marks an earlier past action.",
           "ar": "الماضي التام يوضح الحدث الأسبق في الماضي.",
           "skill": "grammar"
+        },
+        {
+          "q": "Before we went camping, we ___ our bags.",
+          "options": [
+            "had packed",
+            "will pack",
+            "pack"
+          ],
+          "answer": 0,
+          "feedback": "Past perfect shows the earlier past action.",
+          "ar": "الماضي التام يبين الحدث الأسبق.",
+          "skill": "grammar"
         }
       ],
       "id": "FALAJ-EN-G8-U2-SCOPE",
       "course": "en8a",
-      "lessonNumber": null,
-      "pages": "Teacher’s Book printed pp.6–7",
+      "lessonNumber": 5,
+      "pages": "Teacher’s Book printed p.107",
       "status": "teacher_review_required",
-      "grounding": "primary_source_unit_scope",
-      "source": "Teacher’s Book 8A scope and sequence; unit-level mapping only; original supplementary practice.",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 2, Lesson 5 parts 1–2, printed p.107. Original supplementary questions.",
       "objectives": [
-        "Use unit vocabulary and grammar in context."
+        "Use vocabulary related to geography.",
+        "Use Past perfect in context."
       ],
       "engines": [
         "games",
