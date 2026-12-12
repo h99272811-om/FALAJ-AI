@@ -1404,6 +1404,163 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "unit": 1,
+      "lessonNumber": 9,
+      "title": "Report writing",
+      "pages": "Teacher’s Book, Unit 1 Lesson 9 parts 1–2 (page pending)",
+      "grammar": [
+        "while",
+        "however"
+      ],
+      "objectives": [
+        "Organise a report using paragraphs.",
+        "Interpret data and compare findings.",
+        "Revise a report for clarity."
+      ],
+      "questions": [
+        {
+          "q": "Which connector shows a contrast between two findings?",
+          "options": [
+            "because",
+            "however",
+            "firstly"
+          ],
+          "answer": 1,
+          "feedback": "However introduces a contrast.",
+          "ar": "تستخدم however لبيان التباين.",
+          "skill": "grammar"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U1-L9",
+      "course": "en8a",
+      "vocabulary": [],
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 1 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "unit": 2,
+      "lessonNumber": 9,
+      "title": "Sports brochure writing",
+      "pages": "Teacher’s Book, Unit 2 Lesson 9 part 1 (page pending)",
+      "grammar": [],
+      "objectives": [
+        "Use headings and short descriptive sentences in a sports brochure.",
+        "Use language appropriate for persuading readers."
+      ],
+      "questions": [
+        {
+          "q": "Which feature helps readers find information quickly in a brochure?",
+          "options": [
+            "Subheadings",
+            "A single long paragraph",
+            "Unrelated facts"
+          ],
+          "answer": 0,
+          "feedback": "Subheadings organise information.",
+          "ar": "العناوين الفرعية تنظم المعلومات.",
+          "skill": "writing_knowledge"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U2-L9",
+      "course": "en8a",
+      "vocabulary": [],
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 2 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "unit": 3,
+      "lessonNumber": 9,
+      "title": "Informal email writing",
+      "pages": "Class Book p.81; Teacher’s Book Lesson 9 parts 1–2",
+      "grammar": [
+        "unless"
+      ],
+      "objectives": [
+        "Plan and write an informal reply addressing the recipient’s questions.",
+        "Review the opening, paragraphs and closing."
+      ],
+      "questions": [
+        {
+          "q": "I will not buy the jacket unless it ___.",
+          "options": [
+            "will fit",
+            "fitted yesterday",
+            "fits"
+          ],
+          "answer": 2,
+          "feedback": "Unless means if not; present simple follows unless here.",
+          "ar": "تعني unless إذا لم، ويأتي بعدها المضارع البسيط هنا.",
+          "skill": "grammar"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U3-L9",
+      "course": "en8a",
+      "vocabulary": [],
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "unit": 3,
+      "lessonNumber": 3,
+      "title": "Zero and first conditionals",
+      "pages": "Teacher’s Book p.153",
+      "grammar": [
+        "Zero conditional",
+        "First conditional"
+      ],
+      "objectives": [
+        "Distinguish habitual conditions from possible future outcomes.",
+        "Use zero and first conditionals in shopping contexts."
+      ],
+      "questions": [
+        {
+          "q": "If the shop is open tomorrow, we ___ there.",
+          "options": [
+            "went",
+            "will go",
+            "would have gone"
+          ],
+          "answer": 1,
+          "feedback": "First conditional describes a possible future outcome.",
+          "ar": "الشرط الأول يصف نتيجة مستقبلية محتملة.",
+          "skill": "grammar"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U3-L3",
+      "course": "en8a",
+      "vocabulary": [],
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 3; original supplementary practice, not a productive writing assessment.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 semester one unit scope verified, individual lesson coverage partial. Grade 9 partial secondary-source grounding. No official approval."
