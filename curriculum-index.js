@@ -1,4 +1,4 @@
-/* Supplementary content; no official accreditation. */
+/* Supplementary curriculum index */
 window.FalajCurriculum={
   "schema": "falaj.curriculum.v1",
   "courses": [
@@ -26,9 +26,9 @@ window.FalajCurriculum={
       "title": "Climate change",
       "unit": 1,
       "lessonNumber": null,
-      "pages": "14–15",
+      "pages": "14 (environment theme verified; supplementary tasks not page-verified)",
       "status": "teacher_review_required",
-      "source": "Team Together Oman 8A, Unit 1 Our planet, pp. 14–15 (topic and selected vocabulary); original supplementary tasks, not official exam content.",
+      "source": "Team Together Oman 8A Teacher’s Book (trial edition 2025), Unit 1 Lesson 1 parts 1–2, Class Book p.14: environment vocabulary. Existing climate-change writing and conjunction tasks are supplementary; exact mapping to pp.14–15 not established.",
       "objectives": [
         "Identify at least 4 of 6 target words.",
         "Explain a cause and an effect using because or so.",
@@ -396,7 +396,8 @@ window.FalajCurriculum={
             "Explain two actions and justify which is more useful in your school."
           ]
         ]
-      }
+      },
+      "grounding": "partial_primary_source"
     },
     {
       "id": "FALAJ-EN-G8-U2-REVIEW",
@@ -814,7 +815,102 @@ window.FalajCurriculum={
       "questions": [],
       "engines": [],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L1",
+      "course": "en8a",
+      "title": "Our planet – environment vocabulary",
+      "unit": 1,
+      "lessonNumber": 1,
+      "pages": "Class Book p.14; Teacher’s Book Lesson 1 parts 1–2",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "cls8_TB_8A (1).pdf, Unit 1 Lesson 1 parts 1–2, target language; original supplementary practice questions.",
+      "objectives": [
+        "Use environment-related vocabulary to discuss ways of protecting the planet."
+      ],
+      "vocabulary": [
+        "protect the environment",
+        "climate change",
+        "save water",
+        "plant trees",
+        "switch off lights",
+        "waste energy",
+        "recycle",
+        "pollution",
+        "destroy the rainforests",
+        "pick up rubbish",
+        "use renewable energy",
+        "global warming"
+      ],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "When you leave an empty room, you should ___ to save electricity.",
+          "options": [
+            "waste energy",
+            "switch off lights",
+            "destroy the rainforests"
+          ],
+          "answer": 1,
+          "feedback": "Switching off unused lights saves electricity.",
+          "ar": "إطفاء المصابيح غير المستخدمة يوفر الكهرباء.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Which action helps keep a park clean?",
+          "options": [
+            "Pick up rubbish",
+            "Waste energy",
+            "Destroy the rainforests"
+          ],
+          "answer": 0,
+          "feedback": "Picking up rubbish removes litter.",
+          "ar": "جمع النفايات يساعد على نظافة المكان.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Making new products from used materials is a way to ___.",
+          "options": [
+            "waste energy",
+            "cause pollution",
+            "recycle"
+          ],
+          "answer": 2,
+          "feedback": "Recycling makes use of used materials.",
+          "ar": "إعادة التدوير تعني الاستفادة من المواد المستعملة.",
+          "skill": "vocabulary"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-READING",
+      "course": "en9a",
+      "title": "Connections – The importance of languages",
+      "unit": 2,
+      "lessonNumber": null,
+      "pages": "SB 25–27; WB 20–21 (teacher resource references)",
+      "status": "teacher_review_required",
+      "grounding": "secondary_teacher_resource",
+      "source": "Gold_Experience_Reading_SB_WB_Final_Visual_Base.pptx; original textbook not independently checked.",
+      "objectives": [
+        "Identify main ideas in reading texts.",
+        "Locate evidence to justify answers."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
-  "coverage": "Partial index; references inherited from existing project, not independently verified."
+  "coverage": "Partial primary-source grounding for Grade 8; Grade 9 reading reference from teacher resource. Full lesson coverage and academic approval pending."
 };
