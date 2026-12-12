@@ -18,4 +18,14 @@ for(const p of ['curriculum-index.js','curriculum-api.js','rocket-race.html','sm
  const s=read(p),blocks=p.endsWith('.html')?[...s.matchAll(/<script(?:\s[^>]*)?>([\s\S]*?)<\/script>/g)].filter(m=>!m[0].includes('type="application/json"')).map(m=>m[1]):[s];for(const c of blocks)new vm.Script(c);check(true,p);
 }
 check(api.get('FALAJ-EN-G8-U2-REVIEW').lesson.vocabulary.length===12,'sports target list');
+for(const l of d.lessons.filter(l=>l.engines.includes('writing'))){
+ const m=l.master;
+ for(const k of ['purpose','baseline','modelTask','sentenceTask','structure','writing','transfer','recoveryTask','developingHint'])check(typeof m[k]==='string'&&!!m[k].trim(),l.id+' '+k);
+ check(!!m.segments[0].text&&!!m.segments[2].text&&m.writing_check.length===4&&m.levels.length===3,'writing master structure');
+}
+const writing=read('smart-writing.html');
+check(writing.includes('id="writingTopic"')&&writing.includes("$('writingTopic').textContent"),'dynamic writing title');
+check(writing.includes("['no','يحتاج تحسينًا']"),'explicit negative review');
+check(writing.includes('M.id,M.version,S.answers[11],score'),'lesson-specific evidence');
+check(read('curriculum-browser.html').includes('a.unit-b.unit'),'unit ordering');
 console.log(checks+' curriculum checks passed');
