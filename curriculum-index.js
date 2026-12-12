@@ -8,7 +8,59 @@ window.FalajCurriculum={
       "subject": "اللغة الإنجليزية",
       "term": 1,
       "title": "Team Together Oman 8A",
-      "reference": "https://home.moe.gov.om/ar/manaheg/158/show/176"
+      "reference": "https://home.moe.gov.om/ar/manaheg/158/show/176",
+      "scope": [
+        {
+          "unit": 1,
+          "title": "Our planet",
+          "grammar": [
+            "Modal verbs of obligation",
+            "Reported questions",
+            "Reported commands"
+          ],
+          "skills": {
+            "reading": "Marine plastic pollution",
+            "listening": "Natural disasters",
+            "speaking": "Endangered animal action plan",
+            "writing": "Survey report"
+          },
+          "project": "Endangered animal action plan",
+          "source": "Teacher’s Book 8A, Scope and sequence, printed pp.6–7"
+        },
+        {
+          "unit": 2,
+          "title": "Adventure sports",
+          "grammar": [
+            "Reflexive pronouns",
+            "Past perfect"
+          ],
+          "skills": {
+            "reading": "Adventure holiday brochure",
+            "listening": "Camping discussion",
+            "speaking": "Camping trip",
+            "writing": "Extreme sport brochure"
+          },
+          "project": "Unusual sport poster",
+          "source": "Teacher’s Book 8A, Scope and sequence, printed pp.6–7"
+        },
+        {
+          "unit": 3,
+          "title": "Spend or save?",
+          "grammar": [
+            "Zero conditional",
+            "First conditional",
+            "Second conditional"
+          ],
+          "skills": {
+            "reading": "Informal shopping email",
+            "listening": "Future wishes",
+            "speaking": "Shopping",
+            "writing": "Informal email reply"
+          },
+          "project": "Tourist leaflet about a market",
+          "source": "Teacher’s Book 8A, Scope and sequence, printed pp.6–7"
+        }
+      ]
     },
     {
       "id": "en9a",
@@ -1185,7 +1237,174 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "unit": 1,
+      "title": "Our planet",
+      "grammar": [
+        "Modal verbs of obligation",
+        "Reported questions",
+        "Reported commands"
+      ],
+      "skills": {
+        "reading": "Marine plastic pollution",
+        "listening": "Natural disasters",
+        "speaking": "Endangered animal action plan",
+        "writing": "Survey report"
+      },
+      "project": "Endangered animal action plan",
+      "vocabulary": [
+        "cyclone",
+        "tornado",
+        "thunder and lightning",
+        "sandstorm",
+        "heatwave",
+        "drought",
+        "forest fire",
+        "volcano",
+        "tsunami",
+        "flood",
+        "hailstorm",
+        "snowstorm"
+      ],
+      "questions": [
+        {
+          "q": "A long period without rain is a ___.",
+          "options": [
+            "flood",
+            "drought",
+            "tsunami"
+          ],
+          "answer": 1,
+          "feedback": "A drought is a long dry period.",
+          "ar": "الجفاف فترة طويلة دون أمطار.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "We ___ waste water.",
+          "options": [
+            "shouldn't",
+            "must",
+            "need to"
+          ],
+          "answer": 0,
+          "feedback": "Shouldn't gives negative advice.",
+          "ar": "تستخدم shouldn't للنصيحة بعدم القيام بشيء.",
+          "skill": "grammar"
+        },
+        {
+          "q": "He told me ___ panic.",
+          "options": [
+            "don't",
+            "not",
+            "not to"
+          ],
+          "answer": 2,
+          "feedback": "Reported negative commands use not to + verb.",
+          "ar": "الأمر المنقول المنفي يستخدم not to.",
+          "skill": "grammar"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U1-SCOPE",
+      "course": "en8a",
+      "lessonNumber": null,
+      "pages": "Teacher’s Book printed pp.6–7",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "Teacher’s Book 8A scope and sequence; unit-level mapping only; original supplementary practice.",
+      "objectives": [
+        "Use unit vocabulary and grammar in context."
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "unit": 2,
+      "title": "Adventure sports",
+      "grammar": [
+        "Reflexive pronouns",
+        "Past perfect"
+      ],
+      "skills": {
+        "reading": "Adventure holiday brochure",
+        "listening": "Camping discussion",
+        "speaking": "Camping trip",
+        "writing": "Extreme sport brochure"
+      },
+      "project": "Unusual sport poster",
+      "vocabulary": [
+        "north",
+        "south",
+        "east",
+        "west",
+        "sunrise",
+        "sunset",
+        "wood",
+        "field",
+        "valley",
+        "scenery",
+        "tide",
+        "bay"
+      ],
+      "questions": [
+        {
+          "q": "The sun rises in the ___.",
+          "options": [
+            "west",
+            "south",
+            "east"
+          ],
+          "answer": 2,
+          "feedback": "The sun rises in the east.",
+          "ar": "تشرق الشمس من الشرق.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "Huda made the poster by ___.",
+          "options": [
+            "herself",
+            "himself",
+            "myself"
+          ],
+          "answer": 0,
+          "feedback": "Huda takes herself.",
+          "ar": "الضمير الانعكاسي المناسب هو herself.",
+          "skill": "grammar"
+        },
+        {
+          "q": "By the time we arrived, the bus ___.",
+          "options": [
+            "leaves",
+            "had left",
+            "will leave"
+          ],
+          "answer": 1,
+          "feedback": "Past perfect marks an earlier past action.",
+          "ar": "الماضي التام يوضح الحدث الأسبق في الماضي.",
+          "skill": "grammar"
+        }
+      ],
+      "id": "FALAJ-EN-G8-U2-SCOPE",
+      "course": "en8a",
+      "lessonNumber": null,
+      "pages": "Teacher’s Book printed pp.6–7",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "Teacher’s Book 8A scope and sequence; unit-level mapping only; original supplementary practice.",
+      "objectives": [
+        "Use unit vocabulary and grammar in context."
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
-  "coverage": "Partial primary-source grounding for Grade 8; Grade 9 reading reference from teacher resource. Full lesson coverage and academic approval pending."
+  "coverage": "Grade 8 semester one unit scope verified, individual lesson coverage partial. Grade 9 partial secondary-source grounding. No official approval."
 };
