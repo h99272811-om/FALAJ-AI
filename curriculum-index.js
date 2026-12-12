@@ -447,7 +447,14 @@ window.FalajCurriculum={
             "Stretch",
             "Explain two actions and justify which is more useful in your school."
           ]
-        ]
+        ],
+        "purpose": "Explain climate change to a classmate.",
+        "modelTask": "Identify the cause and effect in the model.",
+        "sentenceTask": "Write a new sentence using because or so.",
+        "structure": "Cause → Effect → Action",
+        "transfer": "Explain why a school should reduce electricity use and suggest an action.",
+        "recoveryTask": "After teacher feedback, write a paragraph about saving electricity at home.",
+        "developingHint": "Cause: ___. Effect: ___. Action: ___. Connect ideas with because or so."
       },
       "grounding": "partial_primary_source"
     },
@@ -1442,9 +1449,88 @@ window.FalajCurriculum={
       "engines": [
         "games",
         "assessment",
-        "publisher"
+        "publisher",
+        "writing"
       ],
-      "version": "1.0"
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G8-U1-L9",
+        "version": "1.0",
+        "topic": "Survey report",
+        "grade": 8,
+        "baseline": "In your own words, write what a survey can tell us about protecting animals.",
+        "purpose": "Write a report for your school environmental club.",
+        "segments": [
+          {
+            "text": "A survey of 20 students asked which animal they wanted to protect. Twelve chose turtles, while eight chose Arabian oryx. However, both groups agreed that protecting habitats matters."
+          },
+          {
+            "text": "A survey of 20 students asked which animal they wanted to protect. Twelve chose turtles, while eight chose Arabian oryx. However, both groups agreed that protecting habitats matters."
+          },
+          {
+            "text": "Twelve students chose turtles, while eight chose oryx."
+          }
+        ],
+        "modelTask": "Identify the total, two findings and the comparison.",
+        "sentenceTask": "Write a comparison using while or however.",
+        "structure": "Introduction → Findings → Comparison → Conclusion",
+        "writing": "In an original practice survey of 20 students, 14 chose beach clean-ups and 6 chose wildlife posters. Write a report comparing the results and suggesting an action.",
+        "transfer": "A new survey of 30 students found that 18 prefer recycling and 12 prefer saving water. Write a report with a comparison and recommendation.",
+        "recoveryTask": "Identify one missing requirement in your draft and rewrite it before attempting the new task.",
+        "vocab": [
+          [
+            "survey",
+            "a collection of answers"
+          ],
+          [
+            "findings",
+            "results"
+          ],
+          [
+            "majority",
+            "more than half"
+          ],
+          [
+            "while",
+            "shows contrast"
+          ],
+          [
+            "however",
+            "introduces a contrast"
+          ]
+        ],
+        "writing_check": [
+          "Introduces the survey.",
+          "Reports numbers accurately.",
+          "Compares findings.",
+          "Concludes with a relevant recommendation."
+        ],
+        "levels": [
+          [
+            "Support",
+            "The survey asked ___. ___ students chose ___, while ___ chose ___. I recommend ___."
+          ],
+          [
+            "Core",
+            "Plan your ideas using the structure."
+          ],
+          [
+            "Stretch",
+            "Explain a limitation of the survey and justify your recommendation."
+          ]
+        ],
+        "developingHint": "Introduction → Findings → Comparison → Conclusion",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
     },
     {
       "unit": 2,
@@ -1479,9 +1565,84 @@ window.FalajCurriculum={
       "engines": [
         "games",
         "assessment",
-        "publisher"
+        "publisher",
+        "writing"
       ],
-      "version": "1.0"
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G8-U2-L9",
+        "version": "1.0",
+        "topic": "Sports brochure",
+        "grade": 8,
+        "baseline": "Write what you know about a sport and why someone might try it.",
+        "purpose": "Write a brochure for students interested in a supervised sports club.",
+        "segments": [
+          {
+            "text": "Explore the outdoors! Our beginner hiking club meets on Saturdays. Bring water, suitable shoes and a hat. Join a guided walk and enjoy the scenery."
+          },
+          {
+            "text": "Explore the outdoors! Our beginner hiking club meets on Saturdays. Bring water, suitable shoes and a hat. Join a guided walk and enjoy the scenery."
+          },
+          {
+            "text": "Join our guided walk to enjoy the scenery."
+          }
+        ],
+        "modelTask": "Find the heading, description and invitation.",
+        "sentenceTask": "Write an invitation and a sentence describing a benefit.",
+        "structure": "Heading → Description → Practical details → Invitation",
+        "writing": "Write a brochure for a beginner-friendly, supervised school cycling club. Include what students can do, what to bring and how to join.",
+        "transfer": "Write a new brochure for a supervised school walking club, including safety and joining information.",
+        "recoveryTask": "Identify one missing requirement in your draft and rewrite it before attempting the new task.",
+        "vocab": [
+          [
+            "scenery",
+            "natural views"
+          ],
+          [
+            "equipment",
+            "things needed for an activity"
+          ],
+          [
+            "guided",
+            "led by someone"
+          ],
+          [
+            "join",
+            "become a member"
+          ]
+        ],
+        "writing_check": [
+          "Uses a clear heading.",
+          "Describes the activity.",
+          "Includes useful practical information.",
+          "Uses inviting and understandable language."
+        ],
+        "levels": [
+          [
+            "Support",
+            "Try ___! You can ___. Bring ___. Join us ___."
+          ],
+          [
+            "Core",
+            "Plan your ideas using the structure."
+          ],
+          [
+            "Stretch",
+            "Explain why the club is suitable for beginners and include a persuasive detail."
+          ]
+        ],
+        "developingHint": "Heading → Description → Practical details → Invitation",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
     },
     {
       "unit": 3,
@@ -1518,9 +1679,84 @@ window.FalajCurriculum={
       "engines": [
         "games",
         "assessment",
-        "publisher"
+        "publisher",
+        "writing"
       ],
-      "version": "1.0"
+      "version": "1.0",
+      "master": {
+        "id": "FALAJ-EN-G8-U3-L9",
+        "version": "1.0",
+        "topic": "Informal email",
+        "grade": 8,
+        "baseline": "Write a short message to a friend about a place you like visiting.",
+        "purpose": "Reply to a friend's questions about a weekend visit.",
+        "segments": [
+          {
+            "text": "Hi Salim,\nThanks for your message! We can visit the market on Saturday. You can find books and gifts there. After shopping, we could have lunch near the park.\nSee you soon,\nAli"
+          },
+          {
+            "text": "Hi Salim,\nThanks for your message! We can visit the market on Saturday. You can find books and gifts there. After shopping, we could have lunch near the park.\nSee you soon,\nAli"
+          },
+          {
+            "text": "We can go to the market unless it is closed."
+          }
+        ],
+        "modelTask": "Identify the greeting, answers and closing.",
+        "sentenceTask": "Write a suggestion and a sentence using unless.",
+        "structure": "Greeting → Opening → Answers to questions → Closing",
+        "writing": "Your friend asks where to buy a gift, when to meet and what else to do. Write an informal reply answering all three questions.",
+        "transfer": "A friend asks about a bookshop, transport and an activity after shopping. Write a new email answering all three questions.",
+        "recoveryTask": "Identify one missing requirement in your draft and rewrite it before attempting the new task.",
+        "vocab": [
+          [
+            "gift",
+            "a present"
+          ],
+          [
+            "market",
+            "a place to buy things"
+          ],
+          [
+            "unless",
+            "if not"
+          ],
+          [
+            "suggest",
+            "offer an idea"
+          ]
+        ],
+        "writing_check": [
+          "Uses an appropriate greeting and closing.",
+          "Answers all three questions.",
+          "Organises ideas clearly.",
+          "Uses understandable informal English."
+        ],
+        "levels": [
+          [
+            "Support",
+            "Hi ___, Thanks for ___. We can ___. Let's meet ___. After that ___. See you soon, ___."
+          ],
+          [
+            "Core",
+            "Plan your ideas using the structure."
+          ],
+          [
+            "Stretch",
+            "Add reasons for your suggestions and a realistic alternative."
+          ]
+        ],
+        "developingHint": "Greeting → Opening → Answers to questions → Closing",
+        "recovery": [
+          [],
+          [],
+          [],
+          [
+            "Writing",
+            "",
+            "Revise your draft."
+          ]
+        ]
+      }
     },
     {
       "unit": 3,
