@@ -2495,6 +2495,306 @@ window.FalajCurriculum={
           ]
         ]
       }
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-READING-PRACTICE",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Plastic pollution – reading practice",
+      "pages": "Teacher’s Book printed pp.6–7 (unit scope)",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary passage; no textbook reproduction or verified lesson-page mapping.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify main ideas and specific information.",
+        "Support answers with textual evidence."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Last month, a school club visited a beach in Oman. The students collected plastic bottles and recorded the types of rubbish they found. They noticed that much of the waste was single-use plastic. At school, they suggested reusable bottles and organised a weekly clean-up. Their teacher asked them to compare the amount of rubbish collected each week.\n\nWhat did the students record?",
+          "options": [
+            "Types of rubbish",
+            "Sea temperatures",
+            "Names of visitors"
+          ],
+          "answer": 0,
+          "feedback": "The second sentence identifies what they recorded.",
+          "ar": "توضح الجملة الثانية أنهم سجلوا أنواع النفايات.",
+          "skill": "reading"
+        },
+        {
+          "q": "Last month, a school club visited a beach in Oman. The students collected plastic bottles and recorded the types of rubbish they found. They noticed that much of the waste was single-use plastic. At school, they suggested reusable bottles and organised a weekly clean-up. Their teacher asked them to compare the amount of rubbish collected each week.\n\nWhy did they suggest reusable bottles?",
+          "options": [
+            "To increase plastic waste",
+            "To reduce single-use plastic",
+            "To measure sea temperature"
+          ],
+          "answer": 1,
+          "feedback": "The suggestion responds to the problem identified in the text.",
+          "ar": "جاء الاقتراح لمعالجة مشكلة البلاستيك أحادي الاستخدام.",
+          "skill": "reading"
+        },
+        {
+          "q": "Last month, a school club visited a beach in Oman. The students collected plastic bottles and recorded the types of rubbish they found. They noticed that much of the waste was single-use plastic. At school, they suggested reusable bottles and organised a weekly clean-up. Their teacher asked them to compare the amount of rubbish collected each week.\n\nWhat is the main idea?",
+          "options": [
+            "A sports competition",
+            "A lesson about weather",
+            "Students take action against plastic waste"
+          ],
+          "answer": 2,
+          "feedback": "The passage describes identifying a problem and taking action.",
+          "ar": "يتناول النص تحديد مشكلة النفايات واتخاذ إجراءات لمعالجتها.",
+          "skill": "reading"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-READING-PRACTICE",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Adventure holidays – reading practice",
+      "pages": "Teacher’s Book printed pp.6–7 (unit scope)",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary passage; no textbook reproduction or verified lesson-page mapping.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify main ideas and specific information.",
+        "Support answers with textual evidence."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "A mountain activity centre offers guided walks for beginners and cycling trips for experienced visitors. The morning walk starts at eight and lasts two hours. Visitors must bring drinking water and suitable shoes. The cycling trip requires advance booking. Both activities may be cancelled if the weather is unsafe.\n\nWhich activity is suitable for beginners?",
+          "options": [
+            "Cycling trip",
+            "Guided walk",
+            "Neither activity"
+          ],
+          "answer": 1,
+          "feedback": "The first sentence identifies the guided walks as suitable for beginners.",
+          "ar": "تحدد الجملة الأولى المشي مع مرشد بوصفه مناسبًا للمبتدئين.",
+          "skill": "reading"
+        },
+        {
+          "q": "A mountain activity centre offers guided walks for beginners and cycling trips for experienced visitors. The morning walk starts at eight and lasts two hours. Visitors must bring drinking water and suitable shoes. The cycling trip requires advance booking. Both activities may be cancelled if the weather is unsafe.\n\nWhen does the morning walk finish?",
+          "options": [
+            "At ten",
+            "At eight",
+            "At twelve"
+          ],
+          "answer": 0,
+          "feedback": "Eight plus two hours is ten.",
+          "ar": "تبدأ الرحلة الساعة الثامنة وتستغرق ساعتين.",
+          "skill": "reading"
+        },
+        {
+          "q": "A mountain activity centre offers guided walks for beginners and cycling trips for experienced visitors. The morning walk starts at eight and lasts two hours. Visitors must bring drinking water and suitable shoes. The cycling trip requires advance booking. Both activities may be cancelled if the weather is unsafe.\n\nWhy might the centre cancel an activity?",
+          "options": [
+            "Visitors bring water",
+            "Visitors book early",
+            "Unsafe weather"
+          ],
+          "answer": 2,
+          "feedback": "The final sentence gives the cancellation condition.",
+          "ar": "توضح الجملة الأخيرة شرط إلغاء النشاط.",
+          "skill": "reading"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-READING-PRACTICE",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Shopping email – reading practice",
+      "pages": "Teacher’s Book printed pp.6–7 (unit scope)",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary passage; no textbook reproduction or verified lesson-page mapping.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify main ideas and specific information.",
+        "Support answers with textual evidence."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Hi Layla, I bought a school bag online last week, but it arrived with a broken zip. I contacted the shop and sent a photo of the problem. The shop assistant offered a replacement or a refund. I chose a replacement because I still needed the bag. It should arrive on Monday. See you soon, Huda.\n\nWhat was wrong with the bag?",
+          "options": [
+            "It was too expensive",
+            "It was the wrong colour",
+            "Its zip was broken"
+          ],
+          "answer": 2,
+          "feedback": "Huda describes the problem in the opening sentence.",
+          "ar": "تذكر هدى مشكلة السحاب في الجملة الأولى.",
+          "skill": "reading"
+        },
+        {
+          "q": "Hi Layla, I bought a school bag online last week, but it arrived with a broken zip. I contacted the shop and sent a photo of the problem. The shop assistant offered a replacement or a refund. I chose a replacement because I still needed the bag. It should arrive on Monday. See you soon, Huda.\n\nWhat did Huda send the shop?",
+          "options": [
+            "A photo",
+            "A new bag",
+            "A bank card"
+          ],
+          "answer": 0,
+          "feedback": "She explicitly says she sent a photo.",
+          "ar": "تذكر هدى صراحة أنها أرسلت صورة.",
+          "skill": "reading"
+        },
+        {
+          "q": "Hi Layla, I bought a school bag online last week, but it arrived with a broken zip. I contacted the shop and sent a photo of the problem. The shop assistant offered a replacement or a refund. I chose a replacement because I still needed the bag. It should arrive on Monday. See you soon, Huda.\n\nWhy did she choose a replacement?",
+          "options": [
+            "She wanted a refund",
+            "She still needed the bag",
+            "The shop was closed"
+          ],
+          "answer": 1,
+          "feedback": "The reason follows because.",
+          "ar": "يأتي السبب بعد because.",
+          "skill": "reading"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-READING-PRACTICE",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Identity – reading practice",
+      "pages": "Student’s Book printed pp.8–9 (unit scope)",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary passage; no textbook reproduction or verified lesson-page mapping.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify main ideas and specific information.",
+        "Support answers with textual evidence."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "When Nasser joined his new school, he thought that making friends meant sharing exactly the same interests. During a science project, however, he worked with classmates who enjoyed different activities. One was interested in art and another loved coding. Their different skills helped them create a clear and creative presentation. Nasser realised that friendship does not require everyone to be the same.\n\nWhat did Nasser initially believe?",
+          "options": [
+            "Friends should have similar interests",
+            "Art was more useful than science",
+            "School projects should be individual"
+          ],
+          "answer": 0,
+          "feedback": "The opening sentence states his original belief.",
+          "ar": "توضح الجملة الأولى اعتقاده في البداية.",
+          "skill": "reading"
+        },
+        {
+          "q": "When Nasser joined his new school, he thought that making friends meant sharing exactly the same interests. During a science project, however, he worked with classmates who enjoyed different activities. One was interested in art and another loved coding. Their different skills helped them create a clear and creative presentation. Nasser realised that friendship does not require everyone to be the same.\n\nHow did the different interests affect the project?",
+          "options": [
+            "They prevented cooperation",
+            "They helped the group produce a creative presentation",
+            "They made the group stop working"
+          ],
+          "answer": 1,
+          "feedback": "The fourth sentence describes their contribution.",
+          "ar": "توضح الجملة الرابعة أثر تنوع المهارات.",
+          "skill": "reading"
+        },
+        {
+          "q": "When Nasser joined his new school, he thought that making friends meant sharing exactly the same interests. During a science project, however, he worked with classmates who enjoyed different activities. One was interested in art and another loved coding. Their different skills helped them create a clear and creative presentation. Nasser realised that friendship does not require everyone to be the same.\n\nWhich statement best summarises the text?",
+          "options": [
+            "Coding is the only useful skill",
+            "Students should avoid unfamiliar activities",
+            "Different interests can support friendship and teamwork"
+          ],
+          "answer": 2,
+          "feedback": "Nasser changes his view after working with classmates.",
+          "ar": "تغيرت نظرة ناصر بعد العمل مع زملائه.",
+          "skill": "reading"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-READING-PRACTICE",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Technology and entertainment – reading practice",
+      "pages": "Student’s Book printed pp.8–9 (unit scope)",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary passage; no textbook reproduction or verified lesson-page mapping.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify main ideas and specific information.",
+        "Support answers with textual evidence."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "A school media club tested a new digital exhibition. Instead of watching a presentation silently, visitors could choose short videos and answer interactive questions. The club noticed that some visitors explored more topics than before. However, several students preferred printed explanations because they could read at their own pace. The club decided to offer both formats next term.\n\nWhat was different about the digital exhibition?",
+          "options": [
+            "Visitors could interact with the content",
+            "Visitors could not choose anything",
+            "It contained only printed texts"
+          ],
+          "answer": 0,
+          "feedback": "The second sentence describes the interactive choices.",
+          "ar": "توضح الجملة الثانية الاختيارات التفاعلية.",
+          "skill": "reading"
+        },
+        {
+          "q": "A school media club tested a new digital exhibition. Instead of watching a presentation silently, visitors could choose short videos and answer interactive questions. The club noticed that some visitors explored more topics than before. However, several students preferred printed explanations because they could read at their own pace. The club decided to offer both formats next term.\n\nWhy did some students prefer printed explanations?",
+          "options": [
+            "They disliked school clubs",
+            "They could read at their own pace",
+            "They wanted longer videos"
+          ],
+          "answer": 1,
+          "feedback": "The fourth sentence provides their reason.",
+          "ar": "تقدم الجملة الرابعة سبب تفضيل النصوص المطبوعة.",
+          "skill": "reading"
+        },
+        {
+          "q": "A school media club tested a new digital exhibition. Instead of watching a presentation silently, visitors could choose short videos and answer interactive questions. The club noticed that some visitors explored more topics than before. However, several students preferred printed explanations because they could read at their own pace. The club decided to offer both formats next term.\n\nWhat can be inferred from the final decision?",
+          "options": [
+            "The club will stop using technology",
+            "Printed materials are always better",
+            "The club wants to accommodate different preferences"
+          ],
+          "answer": 2,
+          "feedback": "Offering both formats responds to different preferences.",
+          "ar": "تقديم الصيغتين يلبي تفضيلات مختلفة.",
+          "skill": "reading"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
