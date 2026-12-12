@@ -2795,6 +2795,252 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-LISTENING-PRACTICE",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Natural disasters – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Yesterday, heavy rain flooded a road near our town. Our teacher told us to stay away from moving water. We listened to official safety advice and waited at home until the road reopened.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "What did the teacher tell the students to avoid?",
+          "options": [
+            "Moving water",
+            "School books",
+            "Weather reports"
+          ],
+          "answer": 0,
+          "feedback": "The teacher told them to stay away from moving water.",
+          "ar": "طلب المعلم منهم الابتعاد عن المياه المتحركة.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-LISTENING-PRACTICE",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Camping plans – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "We planned to camp on Friday, but the weather forecast predicted strong winds. We decided to go on Saturday instead. Before leaving, we checked our tents and packed enough drinking water.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "Why did they change the day?",
+          "options": [
+            "They lost their tents",
+            "Strong winds were expected",
+            "They had no water"
+          ],
+          "answer": 1,
+          "feedback": "The forecast predicted strong winds.",
+          "ar": "توقع تقرير الطقس رياحًا قوية.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-LISTENING-PRACTICE",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Future wishes – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "I would like to save money for a bicycle. If I save two rials every week, I will have enough money in a few months. I will repair my old bag instead of buying a new one.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "What is the speaker saving for?",
+          "options": [
+            "A new bag",
+            "A phone",
+            "A bicycle"
+          ],
+          "answer": 2,
+          "feedback": "The speaker says they want to save for a bicycle.",
+          "ar": "يذكر المتحدث أنه يدخر لشراء دراجة.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-LISTENING-PRACTICE",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "City life – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "I enjoy living near the library because I can walk there after school. My cousin prefers a quieter neighbourhood outside the city. We both agree that safe public spaces are important.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "What do the speaker and the cousin agree on?",
+          "options": [
+            "Safe public spaces are important",
+            "All neighbourhoods should be quiet",
+            "Everyone needs a car"
+          ],
+          "answer": 0,
+          "feedback": "The speaker says both agree about safe public spaces.",
+          "ar": "يذكر المتحدث أنهما يتفقان على أهمية الأماكن العامة الآمنة.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-LISTENING-PRACTICE",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Animal communication – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "During a science lesson, we learned that some animals communicate through sounds and movements. A bee can use a dance to share information about food. Our group made a poster to explain this behaviour.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "How does the bee share information in the example?",
+          "options": [
+            "By changing colour",
+            "By dancing",
+            "By building a nest"
+          ],
+          "answer": 1,
+          "feedback": "The passage describes a bee using a dance.",
+          "ar": "يذكر النص أن النحلة تستخدم حركة تشبه الرقص.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-LISTENING-PRACTICE",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Technology – listening practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary script; synthetic browser speech, not official audio.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Listen for specific information."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Our club tested a new study app last week. Some students liked the short quizzes, while others preferred printed notes. We decided to use the app for revision but keep printed materials available.",
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "questions": [
+        {
+          "q": "What did the club decide?",
+          "options": [
+            "Stop using printed notes",
+            "Use only the app",
+            "Offer both the app and printed materials"
+          ],
+          "answer": 2,
+          "feedback": "The club decided to keep both options.",
+          "ar": "قرر النادي الإبقاء على الخيارين.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
