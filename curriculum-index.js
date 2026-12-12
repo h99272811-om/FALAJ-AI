@@ -909,15 +909,130 @@ window.FalajCurriculum={
       "pages": "SB 25–27; WB 20–21 (teacher resource references)",
       "status": "teacher_review_required",
       "grounding": "secondary_teacher_resource",
-      "source": "Gold_Experience_Reading_SB_WB_Final_Visual_Base.pptx; original textbook not independently checked.",
+      "source": "Gold_Experience_Reading_SB_WB_Final_Visual_Base.pptx; original textbook not independently checked.; vocabulary from SB p.27 exercise 9 as recorded in teacher slides.",
       "objectives": [
         "Identify main ideas in reading texts.",
         "Locate evidence to justify answers."
       ],
-      "vocabulary": [],
+      "vocabulary": [
+        "slightly",
+        "occurred",
+        "realised",
+        "allowed me",
+        "discovered",
+        "alive",
+        "at risk",
+        "original"
+      ],
       "grammar": [],
-      "questions": [],
+      "questions": [
+        {
+          "q": "The language may disappear. It is ___.",
+          "options": [
+            "original",
+            "at risk",
+            "alive"
+          ],
+          "answer": 1,
+          "feedback": "At risk means in danger.",
+          "ar": "تعني at risk معرض للخطر.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The event ___ yesterday.",
+          "options": [
+            "occurred",
+            "allowed me",
+            "slightly"
+          ],
+          "answer": 0,
+          "feedback": "Occurred means happened.",
+          "ar": "تعني occurred حدث.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "I changed the design a little. I changed it ___.",
+          "options": [
+            "alive",
+            "original",
+            "slightly"
+          ],
+          "answer": 2,
+          "feedback": "Slightly means a little.",
+          "ar": "تعني slightly قليلاً.",
+          "skill": "vocabulary"
+        }
+      ],
       "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-OVERVIEW",
+      "course": "en8a",
+      "title": "Spend or save? – unit overview",
+      "unit": 3,
+      "lessonNumber": null,
+      "pages": "Class Book p.66; Teacher’s Book p.146",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "cls8_TB_8A(3).pdf, Teacher’s Book p.146, Class Book p.66 unit overview. Vocabulary list incomplete in retrieved excerpt; no claim of full coverage.",
+      "objectives": [
+        "Discuss shopping and hypothetical situations.",
+        "Use zero, first and second conditionals.",
+        "Read a poem, practise shop complaints and write emails.",
+        "Plan a tourist leaflet about a market."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Zero conditional",
+        "First conditional",
+        "Second conditional"
+      ],
+      "questions": [
+        {
+          "q": "If you heat ice, it ___.",
+          "options": [
+            "melts",
+            "would melt",
+            "melted"
+          ],
+          "answer": 0,
+          "feedback": "Zero conditional describes general facts.",
+          "ar": "الشرط الصفري يعبر عن الحقائق العامة.",
+          "skill": "grammar"
+        },
+        {
+          "q": "If I save enough money, I ___ a new bag tomorrow.",
+          "options": [
+            "bought",
+            "will buy",
+            "would have bought"
+          ],
+          "answer": 1,
+          "feedback": "First conditional: if + present simple, will + base verb.",
+          "ar": "الشرط الأول يعبر عن احتمال مستقبلي.",
+          "skill": "grammar"
+        },
+        {
+          "q": "If I had a million rials, I ___ a library.",
+          "options": [
+            "build",
+            "will build",
+            "would build"
+          ],
+          "answer": 2,
+          "feedback": "Second conditional: if + past simple, would + base verb.",
+          "ar": "الشرط الثاني يعبر عن موقف افتراضي.",
+          "skill": "grammar"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
         "publisher"
       ],
       "version": "1.0"
