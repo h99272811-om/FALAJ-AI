@@ -68,7 +68,66 @@ window.FalajCurriculum={
       "subject": "اللغة الإنجليزية",
       "term": 1,
       "title": "Gold Experience Oman 9A",
-      "reference": "https://home.moe.gov.om/ar/manaheg/180/show/196"
+      "reference": "https://home.moe.gov.om/ar/manaheg/180/show/196",
+      "references": {
+        "studentBook": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf",
+        "workbook": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-workbook-9a.pdf"
+      },
+      "scope": [
+        {
+          "unit": 1,
+          "title": "Identity",
+          "page": 13,
+          "grammar": [
+            "Present simple",
+            "Present continuous",
+            "Adverbs of frequency"
+          ],
+          "skills": {
+            "reading": "Identity and matching information",
+            "listening": "Cities and agreement",
+            "speaking": "Personal information with reasons",
+            "writing": "Personal profile email"
+          },
+          "source": "Official Student’s Book, printed pp.8–9"
+        },
+        {
+          "unit": 2,
+          "title": "Connections",
+          "page": 25,
+          "grammar": [
+            "Past simple",
+            "Past continuous",
+            "-ing form"
+          ],
+          "skills": {
+            "reading": "Language and main ideas",
+            "listening": "Animal communication",
+            "speaking": "Organised photo description",
+            "writing": "Story with atmosphere"
+          },
+          "source": "Official Student’s Book, printed pp.8–9"
+        },
+        {
+          "unit": 3,
+          "title": "The future is now",
+          "page": 37,
+          "grammar": [
+            "will",
+            "be going to",
+            "Present continuous for arrangements",
+            "Present simple for timetables",
+            "Advice and suggestions"
+          ],
+          "skills": {
+            "reading": "Entertainment and skimming",
+            "listening": "Technology and differences",
+            "speaking": "Opinions and agreement",
+            "writing": "Email with advice"
+          },
+          "source": "Official Student’s Book, printed pp.8–9"
+        }
+      ]
     }
   ],
   "lessons": [
@@ -1827,7 +1886,147 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-SCOPE",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Identity – unit scope",
+      "pages": "Student’s Book printed pp.8–9; unit begins p.13",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf",
+      "objectives": [
+        "Practise the unit grammar and skills using original supplementary tasks."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Present simple",
+        "Present continuous",
+        "Adverbs of frequency"
+      ],
+      "skills": {
+        "reading": "Identity and matching information",
+        "listening": "Cities and agreement",
+        "speaking": "Personal information with reasons",
+        "writing": "Personal profile email"
+      },
+      "questions": [
+        {
+          "q": "My brother usually ___ to school by bus.",
+          "options": [
+            "go",
+            "goes",
+            "going"
+          ],
+          "answer": 1,
+          "feedback": "Present simple third-person singular takes -s.",
+          "ar": "يضاف s للفعل في المضارع البسيط مع المفرد الغائب.",
+          "skill": "grammar"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-SCOPE",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Connections – unit scope",
+      "pages": "Student’s Book printed pp.8–9; unit begins p.25",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf",
+      "objectives": [
+        "Practise the unit grammar and skills using original supplementary tasks."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Past simple",
+        "Past continuous",
+        "-ing form"
+      ],
+      "skills": {
+        "reading": "Language and main ideas",
+        "listening": "Animal communication",
+        "speaking": "Organised photo description",
+        "writing": "Story with atmosphere"
+      },
+      "questions": [
+        {
+          "q": "While I was reading, the phone ___.",
+          "options": [
+            "rang",
+            "ring",
+            "rings"
+          ],
+          "answer": 0,
+          "feedback": "Past simple describes the interrupting event.",
+          "ar": "الماضي البسيط يصف الحدث الذي قطع الحدث المستمر.",
+          "skill": "grammar"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-SCOPE",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "The future is now – unit scope",
+      "pages": "Student’s Book printed pp.8–9; unit begins p.37",
+      "status": "teacher_review_required",
+      "grounding": "primary_source_unit_scope",
+      "source": "https://home.moe.gov.om/files/manaheg/ict-g09-gold-gxperience-oman-studentbook-9a.pdf",
+      "objectives": [
+        "Practise the unit grammar and skills using original supplementary tasks."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "will",
+        "be going to",
+        "Present continuous for arrangements",
+        "Present simple for timetables",
+        "Advice and suggestions"
+      ],
+      "skills": {
+        "reading": "Entertainment and skimming",
+        "listening": "Technology and differences",
+        "speaking": "Opinions and agreement",
+        "writing": "Email with advice"
+      },
+      "questions": [
+        {
+          "q": "Look at those dark clouds! It ___ rain.",
+          "options": [
+            "raining",
+            "rain",
+            "is going to"
+          ],
+          "answer": 2,
+          "feedback": "Going to expresses a prediction based on evidence.",
+          "ar": "تستخدم going to للتوقع المبني على دليل.",
+          "skill": "grammar"
+        }
+      ],
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
-  "coverage": "Grade 8 semester one unit scope verified, individual lesson coverage partial. Grade 9 partial secondary-source grounding. No official approval."
+  "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
 };
