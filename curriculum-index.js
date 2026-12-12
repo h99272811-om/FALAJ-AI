@@ -503,7 +503,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Caving means exploring caves.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "استكشاف الكهوف يسمى caving."
         },
         {
           "q": "You ride a board down a sand dune. Which sport is it?",
@@ -515,7 +516,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Sandboarding takes place on sand dunes.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "التزلج على الكثبان الرملية يسمى sandboarding."
         },
         {
           "q": "Which sport involves going down a rock face using a rope?",
@@ -527,7 +529,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "Abseiling involves descending with a rope.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "النزول بالحبل على واجهة صخرية يسمى abseiling."
         },
         {
           "q": "Which sport uses a bicycle on rough trails?",
@@ -539,7 +542,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "Mountain biking uses a bicycle on rough ground.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "ركوب الدراجة في المسارات الوعرة يسمى mountain biking."
         },
         {
           "q": "Which activity takes you below the surface of the sea?",
@@ -551,7 +555,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Diving takes place underwater.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "الغوص يعني النزول تحت سطح الماء."
         },
         {
           "q": "Which sport involves climbing a steep rock face?",
@@ -563,7 +568,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Rock climbing involves climbing rocks.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "تسلق الصخور يسمى rock climbing."
         },
         {
           "q": "The sun rises in the ___.",
@@ -575,7 +581,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "The sun rises in the east.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "تشرق الشمس من الشرق."
         },
         {
           "q": "The opposite of north is ___.",
@@ -587,7 +594,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "North and south are opposite directions.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "الجنوب عكس الشمال."
         },
         {
           "q": "Low land between hills or mountains is a ___.",
@@ -599,7 +607,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "A valley is low land between hills or mountains.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "الوادي أرض منخفضة بين المرتفعات."
         },
         {
           "q": "The regular rise and fall of the sea is the ___.",
@@ -611,7 +620,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Tide describes the regular rise and fall of sea level.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "المد والجزر تغير دوري في مستوى البحر."
         },
         {
           "q": "The natural views of a place are its ___.",
@@ -623,7 +633,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "Scenery refers to the natural views around you.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "تعني scenery المناظر الطبيعية."
         },
         {
           "q": "An area of sea partly surrounded by land is a ___.",
@@ -635,7 +646,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "A bay is an area of sea partly enclosed by land.",
-          "skill": "vocabulary"
+          "skill": "vocabulary",
+          "ar": "الخليج جزء من البحر تحيط به اليابسة جزئيًا."
         },
         {
           "q": "I packed my bag by ___.",
@@ -647,7 +659,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "I → myself.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الضمير الانعكاسي مع I هو myself."
         },
         {
           "q": "She taught ___ to ride a bike.",
@@ -659,7 +672,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "She → herself.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الضمير الانعكاسي مع she هو herself."
         },
         {
           "q": "We enjoyed ___ on the adventure trip.",
@@ -671,7 +685,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "We → ourselves.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الضمير الانعكاسي مع we هو ourselves."
         },
         {
           "q": "The boys prepared the equipment ___.",
@@ -683,7 +698,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "The boys / they → themselves.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الضمير الانعكاسي مع they هو themselves."
         },
         {
           "q": "Ali hurt ___ while climbing.",
@@ -695,7 +711,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Ali / he → himself.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الضمير الانعكاسي مع he هو himself."
         },
         {
           "q": "Children, did you make this poster ___?",
@@ -707,7 +724,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Use yourselves when speaking to more than one person.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "نستخدم yourselves عند مخاطبة أكثر من شخص."
         },
         {
           "q": "Before we left, we ___ our helmets.",
@@ -719,7 +737,8 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "Past perfect: had + past participle. The checking happened first.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الماضي التام يتكون من had والتصريف الثالث."
         },
         {
           "q": "When we arrived, the race ___ already started.",
@@ -731,7 +750,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "The race had already started before we arrived.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "بدأ السباق قبل وصولنا، لذا نستخدم had started."
         },
         {
           "q": "Choose the correct past perfect form of “go”.",
@@ -743,7 +763,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Go → went → gone. Past perfect: had gone.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "التصريف الثالث من go هو gone."
         },
         {
           "q": "They were hungry because they ___ breakfast.",
@@ -755,7 +776,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Negative past perfect: had not + past participle.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "نفي الماضي التام: had not والتصريف الثالث."
         },
         {
           "q": "“After Sara had packed, she left.” What happened first?",
@@ -767,10 +789,11 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "Packing happened before leaving.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "حدث تجهيز الحقيبة قبل المغادرة."
         },
         {
-          "q": "___ you tried caving before you visited Oman?",
+          "q": "Choose the past perfect question: ___ you tried caving before you visited Oman?",
           "options": [
             "Have",
             "Did",
@@ -779,7 +802,8 @@ window.FalajCurriculum={
           ],
           "answer": 3,
           "feedback": "Past perfect question: Had + subject + past participle?",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "يبدأ سؤال الماضي التام بـ Had ثم الفاعل والتصريف الثالث."
         },
         {
           "q": "I’d rather ___ sandboarding.",
@@ -791,7 +815,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "Would rather + base verb.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "بعد would rather نستخدم المصدر دون to."
         },
         {
           "q": "I’d prefer ___ horse riding.",
@@ -803,7 +828,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Would prefer + to + base verb.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "بعد would prefer نستخدم to والمصدر."
         },
         {
           "q": "Would you rather go caving ___ diving?",
@@ -815,19 +841,21 @@ window.FalajCurriculum={
           ],
           "answer": 2,
           "feedback": "Use or to offer a choice.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "نستخدم or لعرض خيارين."
         },
         {
           "q": "Choose the correct sentence.",
           "options": [
             "I’d rather to go diving.",
-            "I’d prefer go diving.",
+            "I’d prefer going to diving.",
             "I’d rather going diving.",
             "I’d prefer to go diving."
           ],
           "answer": 3,
           "feedback": "Would prefer is followed by to + base verb.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "الصيغة الصحيحة هي would prefer to go."
         },
         {
           "q": "“Would you rather go caving or diving?” Choose a correct reply.",
@@ -839,7 +867,8 @@ window.FalajCurriculum={
           ],
           "answer": 0,
           "feedback": "I’d rather + base verb.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "بعد would rather نستخدم المصدر دون to."
         },
         {
           "q": "Complete: I’d rather go climbing ___ go diving.",
@@ -851,7 +880,8 @@ window.FalajCurriculum={
           ],
           "answer": 1,
           "feedback": "Use rather ... than ... to compare preferences.",
-          "skill": "grammar"
+          "skill": "grammar",
+          "ar": "نستخدم than للمقارنة بين تفضيلين."
         }
       ],
       "engines": [
@@ -1136,7 +1166,7 @@ window.FalajCurriculum={
           "q": "People waited in a ___ to pay.",
           "options": [
             "queue",
-            "refund",
+            "shop assistant",
             "bank card"
           ],
           "answer": 0,
@@ -1221,7 +1251,7 @@ window.FalajCurriculum={
           "skill": "grammar"
         },
         {
-          "q": "Giving money to help people in need means ___.",
+          "q": "I want to give money to help people in need. I want to ___.",
           "options": [
             "win a cup",
             "donate to a charity",
@@ -1299,7 +1329,7 @@ window.FalajCurriculum={
           "skill": "grammar"
         },
         {
-          "q": "She asked me where I ___.",
+          "q": "Convert ‘Where do you live?’ into reported speech: She asked me where I ___.",
           "options": [
             "lived",
             "do live",
