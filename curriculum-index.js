@@ -1036,6 +1036,155 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L1",
+      "title": "Shopping",
+      "lessonNumber": 1,
+      "pages": "Teacher’s Book p.146; Class Book p.66",
+      "objectives": [
+        "Use shopping vocabulary in everyday contexts."
+      ],
+      "vocabulary": [
+        "on sale",
+        "queue",
+        "till",
+        "pay with contactless",
+        "get a refund",
+        "exchange",
+        "shop assistant",
+        "bank card",
+        "customer",
+        "second-hand",
+        "receipt",
+        "online shopping"
+      ],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Keep your ___ as proof of purchase.",
+          "options": [
+            "queue",
+            "receipt",
+            "customer"
+          ],
+          "answer": 1,
+          "feedback": "A receipt shows that you paid.",
+          "ar": "الإيصال يثبت الدفع.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "People waited in a ___ to pay.",
+          "options": [
+            "queue",
+            "refund",
+            "bank card"
+          ],
+          "answer": 0,
+          "feedback": "A queue is a line of people.",
+          "ar": "الطابور صف من الأشخاص.",
+          "skill": "vocabulary"
+        },
+        {
+          "q": "The jacket is too small. I want to ___ it for a larger one.",
+          "options": [
+            "pay with contactless",
+            "get a refund",
+            "exchange"
+          ],
+          "answer": 2,
+          "feedback": "Exchange means replace one item with another.",
+          "ar": "الاستبدال يعني تبديل سلعة بأخرى.",
+          "skill": "vocabulary"
+        }
+      ],
+      "course": "en8a",
+      "unit": 3,
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 1 parts 1–2; supplementary original questions.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L5",
+      "title": "Imaginary situations",
+      "lessonNumber": 5,
+      "pages": "Teacher’s Book p.162; Class Book page pending",
+      "objectives": [
+        "Use phrases about imaginary situations.",
+        "Use the second conditional to describe hypothetical choices."
+      ],
+      "vocabulary": [
+        "go into space",
+        "become a school principal",
+        "travel the world",
+        "donate to a charity",
+        "have a lot of money",
+        "have a wish",
+        "travel back in time",
+        "pass exams",
+        "be an inventor",
+        "become a book or film character",
+        "be invisible",
+        "win a cup"
+      ],
+      "grammar": [
+        "Second conditional"
+      ],
+      "questions": [
+        {
+          "q": "If I were invisible, I ___ a secret place.",
+          "options": [
+            "visit",
+            "visited",
+            "would visit"
+          ],
+          "answer": 2,
+          "feedback": "Use would + base verb in the result clause.",
+          "ar": "نستخدم would مع المصدر في جملة النتيجة.",
+          "skill": "grammar"
+        },
+        {
+          "q": "If I ___ an inventor, I would design a robot.",
+          "options": [
+            "were",
+            "will be",
+            "am"
+          ],
+          "answer": 0,
+          "feedback": "Use a past form in the if clause.",
+          "ar": "نستخدم صيغة الماضي في جملة الشرط.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Giving money to help people in need means ___.",
+          "options": [
+            "win a cup",
+            "donate to a charity",
+            "pass exams"
+          ],
+          "answer": 1,
+          "feedback": "Donating means giving to a charitable cause.",
+          "ar": "التبرع للجمعية الخيرية يعني تقديم المساعدة.",
+          "skill": "vocabulary"
+        }
+      ],
+      "course": "en8a",
+      "unit": 3,
+      "status": "teacher_review_required",
+      "grounding": "primary_source_excerpt",
+      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 5 parts 1–2; supplementary original questions.",
+      "engines": [
+        "games",
+        "assessment",
+        "publisher"
+      ],
+      "version": "1.0"
     }
   ],
   "coverage": "Partial primary-source grounding for Grade 8; Grade 9 reading reference from teacher resource. Full lesson coverage and academic approval pending."
