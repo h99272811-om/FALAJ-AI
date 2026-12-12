@@ -1057,7 +1057,7 @@ window.FalajCurriculum={
       "pages": "SB 25–27; WB 20–21 (teacher resource references)",
       "status": "teacher_review_required",
       "grounding": "secondary_teacher_resource",
-      "source": "Gold_Experience_Reading_SB_WB_Final_Visual_Base.pptx; original textbook not independently checked.; vocabulary from SB p.27 exercise 9 as recorded in teacher slides.",
+      "source": "Gold_Experience_Reading_SB_WB_Final_Visual_Base.pptx; original textbook not independently checked.; vocabulary from SB p.27 exercise 9 as recorded in teacher slides. Original supplementary reading passage, not a reproduction of textbook content.",
       "objectives": [
         "Identify main ideas in reading texts.",
         "Locate evidence to justify answers."
@@ -1109,6 +1109,42 @@ window.FalajCurriculum={
           "feedback": "Slightly means a little.",
           "ar": "تعني slightly قليلاً.",
           "skill": "vocabulary"
+        },
+        {
+          "q": "At a school language club, Mariam interviewed her grandmother about old local expressions. She recorded their meanings with permission and shared a short list with her classmates. Some students began asking their own families about expressions they rarely heard. The club decided to create a small class dictionary so that these expressions would not be lost.\n\nWhat is the main purpose of the club's project?",
+          "options": [
+            "To replace local expressions",
+            "To preserve local expressions",
+            "To teach only grammar"
+          ],
+          "answer": 1,
+          "feedback": "The dictionary is intended to prevent the expressions from being lost.",
+          "ar": "الهدف من المعجم هو المحافظة على التعبيرات من الاندثار.",
+          "skill": "reading"
+        },
+        {
+          "q": "At a school language club, Mariam interviewed her grandmother about old local expressions. She recorded their meanings with permission and shared a short list with her classmates. Some students began asking their own families about expressions they rarely heard. The club decided to create a small class dictionary so that these expressions would not be lost.\n\nWhat did students do after Mariam shared her list?",
+          "options": [
+            "Asked their families about expressions",
+            "Stopped attending the club",
+            "Deleted the recordings"
+          ],
+          "answer": 0,
+          "feedback": "The third sentence provides the evidence.",
+          "ar": "الدليل في الجملة الثالثة من النص.",
+          "skill": "reading"
+        },
+        {
+          "q": "At a school language club, Mariam interviewed her grandmother about old local expressions. She recorded their meanings with permission and shared a short list with her classmates. Some students began asking their own families about expressions they rarely heard. The club decided to create a small class dictionary so that these expressions would not be lost.\n\nWhat did Mariam do before recording the meanings?",
+          "options": [
+            "Published a dictionary",
+            "Bought a new phone",
+            "Obtained permission"
+          ],
+          "answer": 2,
+          "feedback": "The passage explicitly says she recorded with permission.",
+          "ar": "يذكر النص صراحة أنها سجلت بعد الحصول على الإذن.",
+          "skill": "reading"
         }
       ],
       "engines": [
@@ -1924,6 +1960,42 @@ window.FalajCurriculum={
           "feedback": "Present simple third-person singular takes -s.",
           "ar": "يضاف s للفعل في المضارع البسيط مع المفرد الغائب.",
           "skill": "grammar"
+        },
+        {
+          "q": "Listen! Someone ___ at the door.",
+          "options": [
+            "knocks every day",
+            "is knocking",
+            "knock"
+          ],
+          "answer": 1,
+          "feedback": "Listen signals an action happening now.",
+          "ar": "يدل Listen على حدث يقع الآن؛ نستخدم المضارع المستمر.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Choose the usual routine.",
+          "options": [
+            "I am reading right now.",
+            "I read every evening.",
+            "I was reading yesterday."
+          ],
+          "answer": 1,
+          "feedback": "Every evening indicates a regular habit.",
+          "ar": "تشير every evening إلى عادة متكررة.",
+          "skill": "grammar"
+        },
+        {
+          "q": "My sister ___ late for school; she is always on time.",
+          "options": [
+            "is never",
+            "never is being",
+            "is always"
+          ],
+          "answer": 0,
+          "feedback": "Never follows the verb be in this sentence.",
+          "ar": "يأتي ظرف التكرار never بعد فعل be هنا.",
+          "skill": "grammar"
         }
       ],
       "engines": [
@@ -1969,6 +2041,42 @@ window.FalajCurriculum={
           "answer": 0,
           "feedback": "Past simple describes the interrupting event.",
           "ar": "الماضي البسيط يصف الحدث الذي قطع الحدث المستمر.",
+          "skill": "grammar"
+        },
+        {
+          "q": "While we ___ dinner, the phone rang.",
+          "options": [
+            "have",
+            "are having",
+            "were having"
+          ],
+          "answer": 2,
+          "feedback": "Past continuous gives the background action.",
+          "ar": "الماضي المستمر يصف الحدث الذي كان جاريًا.",
+          "skill": "grammar"
+        },
+        {
+          "q": "I enjoy ___ stories in English.",
+          "options": [
+            "read",
+            "reading",
+            "to reading"
+          ],
+          "answer": 1,
+          "feedback": "Enjoy is followed by the -ing form.",
+          "ar": "يأتي بعد enjoy فعل منتهٍ بـ ing.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Yesterday, we ___ a message to our teacher.",
+          "options": [
+            "sent",
+            "send",
+            "are sending"
+          ],
+          "answer": 0,
+          "feedback": "Yesterday calls for the past simple in this context.",
+          "ar": "تدل yesterday هنا على الماضي البسيط.",
           "skill": "grammar"
         }
       ],
@@ -2017,6 +2125,42 @@ window.FalajCurriculum={
           "answer": 2,
           "feedback": "Going to expresses a prediction based on evidence.",
           "ar": "تستخدم going to للتوقع المبني على دليل.",
+          "skill": "grammar"
+        },
+        {
+          "q": "The timetable says the bus ___ at seven tomorrow.",
+          "options": [
+            "leave",
+            "leaves",
+            "leaving"
+          ],
+          "answer": 1,
+          "feedback": "Present simple is used for fixed timetables.",
+          "ar": "يستخدم المضارع البسيط للمواعيد المجدولة.",
+          "skill": "grammar"
+        },
+        {
+          "q": "We have booked a table. We ___ our friends tonight.",
+          "options": [
+            "met yesterday",
+            "are meeting",
+            "meets"
+          ],
+          "answer": 1,
+          "feedback": "Present continuous can express a confirmed arrangement.",
+          "ar": "يمكن استخدام المضارع المستمر للترتيبات المستقبلية المؤكدة.",
+          "skill": "grammar"
+        },
+        {
+          "q": "Your eyes are tired. You ___ take a short break.",
+          "options": [
+            "should",
+            "should to",
+            "are should"
+          ],
+          "answer": 0,
+          "feedback": "Should is followed by a base verb.",
+          "ar": "يأتي بعد should مصدر الفعل دون to.",
           "skill": "grammar"
         }
       ],
