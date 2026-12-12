@@ -1,0 +1,82 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>سباق الصواريخ | استوديو الدروس</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#07152b;color:#edf5ff;font:17px/1.6 system-ui,sans-serif}main{width:min(100% - 28px,1080px);margin:auto;padding-bottom:3rem}header,.bar,.teams,.actions{display:flex;align-items:center;flex-wrap:wrap;gap:.6rem}header,.bar{justify-content:space-between}header{padding:20px 0;border-bottom:1px solid #37516d}header b{color:#9df3db;letter-spacing:.1em}h1{font-size:clamp(30px,5vw,52px);margin:24px 0 4px}h2,h3{margin:.25rem 0 .7rem}p{margin:.4rem 0 1rem}section,details{margin:16px 0;background:#102440;border:1px solid #365271;border-radius:18px;padding:clamp(14px,3vw,26px)}button,select,input,textarea{font:inherit}button,select,input,textarea{border:1px solid #7890ae;border-radius:10px;background:#192f50;color:white;padding:.48rem .8rem}button,select,summary{cursor:pointer}button{min-height:44px;touch-action:manipulation}button[aria-pressed=true],.primary{background:#a1eed7;color:#0a2a28;font-weight:750}button[aria-pressed=true]::before{content:'✓ ';font-weight:800}button:disabled{opacity:.55;cursor:default}:focus-visible{outline:3px solid #ffd48c;outline-offset:2px}.minor{color:#b8cde1}.grid{display:grid;grid-template-columns:1fr 1.2fr;gap:14px}.grid section{margin:0}.track{margin:.65rem 0}.rail{background:#213954;border-radius:20px;padding:2px 5px;direction:ltr}.flight{display:block;width:fit-content;margin-left:calc(var(--p) * (100% - 2em));transition:margin .4s}.opt{display:grid;gap:8px;margin:12px 0}.opt button{text-align:start}.opt button[aria-pressed=true]:disabled{opacity:1}.answer{background:#18443f;border-radius:10px;padding:10px}.actions{margin-top:14px}fieldset{border:0;padding:0;margin:8px 0}label{display:block;margin:8px 0}textarea,input[type=text]{width:100%}textarea{min-height:140px}summary{font-weight:bold}dialog{color:#fff;background:#142b48;border:1px solid #7294af;border-radius:14px;max-width:90vw}dialog::backdrop{background:#07152bd9}[hidden]{display:none!important}@media(max-width:720px){.grid{display:flex;flex-direction:column}.board{order:2}}@media(prefers-reduced-motion:reduce){.flight{transition:none}}
+</style>
+<main><header><a href="./" style="color:#9df3db">العودة إلى فَلَج AI</a><b dir="ltr">ENGLISH QUEST</b><button id="screen">ملء الشاشة</button></header><h1>سباق الصواريخ</h1><p class="minor" id="subtitle"></p>
+<section><div class="bar"><label>الدرس <select id="lessons"></select></label><fieldset><legend>عدد اللاعبين أو الفرق</legend><div class="teams" id="counts"></div></fieldset></div></section>
+<div class="grid"><section class="board"><h2>مضمار السباق</h2><p class="minor">يتقدّم الصاروخ محطة لكل إجابة صحيحة.</p><div id="tracks"></div></section>
+<section><div class="bar"><b id="progress"></b><button id="timer"></button></div><p id="team"></p><h2 id="question" dir="auto"></h2><div class="opt" id="options"></div><div id="feedback" hidden class="answer" aria-live="polite"></div><div class="actions" id="play"></div></section></div>
+<details id="studio"><summary>إعداد درس لأي مادة</summary><p>اكتب العنوان، ثم أدخل كل سؤال أو مهمة في سطر مستقل. يبدأ السباق الجديد عند حفظ الدرس.</p><label>عنوان الدرس<input id="title" type="text" placeholder="مثال: العلوم · دورة الماء"></label><p>للاختيار من متعدد، افصل السؤال والإجابات بالرمز | وضع * قبل الإجابة الصحيحة. للمهمة الشفهية أو العملية، اكتب نص المهمة وحده ليقيّمها المعلم.</p><label>الأسئلة والمهام<textarea dir="auto" id="draft" placeholder="ما ناتج ٣ × ٤؟ | ٧ | *١٢ | ١٦&#10;اشرح كيف توصلت إلى الناتج."></textarea></label><button id="store" class="primary">حفظ الدرس وتشغيله</button><p id="error" role="alert"></p></details>
+<button id="reset">إعادة السباق</button><p id="notice" role="status"></p></main>
+<dialog id="confirm"><p id="msg"></p><div class="actions"><button id="yes" class="primary">تأكيد</button><button id="no">إلغاء</button></div></dialog>
+<script>
+const english=[
+['Sports','Which sport involves exploring caves?',['Caving','Water skiing','Motor racing','Paragliding'],0,'Caving means exploring caves.'],
+['Sports','You ride a board down a sand dune. Which sport is it?',['Diving','Sandboarding','Horse riding','Go-karting'],1,'Sandboarding takes place on sand dunes.'],
+['Sports','Which sport involves going down a rock face using a rope?',['Mountain biking','Surfboarding','Abseiling','Motor racing'],2,'Abseiling involves descending with a rope.'],
+['Sports','Which sport uses a bicycle on rough trails?',['Diving','Caving','Water skiing','Mountain biking'],3,'Mountain biking uses a bicycle on rough ground.'],
+['Sports','Which activity takes you below the surface of the sea?',['Diving','Rock climbing','Horse riding','Sandboarding'],0,'Diving takes place underwater.'],
+['Sports','Which sport involves climbing a steep rock face?',['Go-karting','Rock climbing','Water skiing','Surfboarding'],1,'Rock climbing involves climbing rocks.'],
+['Geography','The sun rises in the ___.',['west','south','east','north'],2,'The sun rises in the east.'],
+['Geography','The opposite of north is ___.',['west','east','sunset','south'],3,'North and south are opposite directions.'],
+['Geography','Low land between hills or mountains is a ___.',['valley','tide','bay','sunrise'],0,'A valley is low land between hills or mountains.'],
+['Geography','The regular rise and fall of the sea is the ___.',['field','tide','wood','scenery'],1,'Tide describes the regular rise and fall of sea level.'],
+['Geography','The natural views of a place are its ___.',['sunrise','north','scenery','tide'],2,'Scenery refers to the natural views around you.'],
+['Geography','An area of sea partly surrounded by land is a ___.',['field','wood','valley','bay'],3,'A bay is an area of sea partly enclosed by land.'],
+['Reflexive pronouns','I packed my bag by ___.',['myself','himself','yourself','itself'],0,'I → myself.'],
+['Reflexive pronouns','She taught ___ to ride a bike.',['himself','herself','itself','themselves'],1,'She → herself.'],
+['Reflexive pronouns','We enjoyed ___ on the adventure trip.',['themselves','yourselves','ourselves','myself'],2,'We → ourselves.'],
+['Reflexive pronouns','The boys prepared the equipment ___.',['ourselves','himself','itself','themselves'],3,'The boys / they → themselves.'],
+['Reflexive pronouns','Ali hurt ___ while climbing.',['himself','herself','myself','yourself'],0,'Ali / he → himself.'],
+['Reflexive pronouns','Children, did you make this poster ___?',['yourself','yourselves','themselves','ourselves'],1,'Use yourselves when speaking to more than one person.'],
+['Past perfect','Before we left, we ___ our helmets.',['check','have checked','had checked','checking'],2,'Past perfect: had + past participle. The checking happened first.'],
+['Past perfect','When we arrived, the race ___ already started.',['has','was','have','had'],3,'The race had already started before we arrived.'],
+['Past perfect','Choose the correct past perfect form of “go”.',['had gone','had went','has go','was gone'],0,'Go → went → gone. Past perfect: had gone.'],
+['Past perfect','They were hungry because they ___ breakfast.',['haven’t eat','hadn’t eaten','didn’t ate','hadn’t ate'],1,'Negative past perfect: had not + past participle.'],
+['Past perfect','“After Sara had packed, she left.” What happened first?',['She left.','Both happened together.','She packed.','We cannot tell.'],2,'Packing happened before leaving.'],
+['Past perfect','___ you tried caving before you visited Oman?',['Have','Did','Were','Had'],3,'Past perfect question: Had + subject + past participle?'],
+['Preferences','I’d rather ___ sandboarding.',['go','to go','going','went'],0,'Would rather + base verb.'],
+['Preferences','I’d prefer ___ horse riding.',['go','to go','going','gone'],1,'Would prefer + to + base verb.'],
+['Preferences','Would you rather go caving ___ diving?',['than','and','or','but'],2,'Use or to offer a choice.'],
+['Preferences','Choose the correct sentence.',['I’d rather to go diving.','I’d prefer go diving.','I’d rather going diving.','I’d prefer to go diving.'],3,'Would prefer is followed by to + base verb.'],
+['Preferences','“Would you rather go caving or diving?” Choose a correct reply.',['I’d rather go diving.','I’d rather to diving.','I’d prefer go diving.','I rather going diving.'],0,'I’d rather + base verb.'],
+['Preferences','Complete: I’d rather go climbing ___ go diving.',['or','than','to','from'],1,'Use rather ... than ... to compare preferences.']
+];
+const built=[{id:'english',name:'English · Adventure Sports',qs:english.map(q=>({t:q[1],o:q[2],a:q[3],why:q[4]}))},{id:'math',name:'الرياضيات · الحساب الذهني',qs:[{t:'ما ناتج ٦ × ٧؟',o:['٣٦','٤٢','٤٨'],a:1},{t:'اشرح طريقتين لإيجاد ناتج ٥ × ١٢.'}]},{id:'science',name:'العلوم · دورة الماء',qs:[{t:'ما العملية التي يتحول فيها الماء السائل إلى بخار؟',o:['التجمّد','التكاثف','التبخّر'],a:2},{t:'ارسم دورة الماء واشرح أين يحدث التكاثف.'}]}];
+const $=id=>document.getElementById(id),names=['الأول','الثاني','الثالث','الرابع','الخامس','السادس'];
+let custom=[],s,interval,pending;
+function fresh(id,n){return {id,n,i:0,turn:0,scores:Array(6).fill(0),picks:Array(6).fill(null),graded:Array(6).fill(null),reveal:false,done:false,sec:30}}
+try{const saved=JSON.parse(localStorage.getItem('eqUniversalRace1'));if(saved&&Array.isArray(saved.custom)){custom=saved.custom.filter(l=>l&&typeof l.id==='string'&&typeof l.name==='string'&&Array.isArray(l.qs)&&l.qs.length&&l.qs.every(q=>q&&typeof q.t==='string'&&(!q.o||(Array.isArray(q.o)&&Number.isInteger(q.a)&&q.a>=0&&q.a<q.o.length))));s=saved.s}}catch{}
+function lessons(){return [...built,...custom]}
+function lesson(){return lessons().find(l=>l.id===s.id)}
+if(!s||!lesson()||!Number.isInteger(s.n)||s.n<1||s.n>6||!Number.isInteger(s.i)||s.i<0||s.i>=lesson().qs.length||!['scores','picks','graded'].every(k=>Array.isArray(s[k])&&s[k].length===6))s=fresh('english',4);
+function save(){try{localStorage.setItem('eqUniversalRace1',JSON.stringify({custom,s}))}catch{}}
+function stop(){clearInterval(interval);interval=null}
+function btn(text,fn,pressed){const b=document.createElement('button');b.type='button';b.textContent=text;b.onclick=fn;if(pressed!==undefined)b.setAttribute('aria-pressed',String(pressed));return b}
+function confirmAction(msg,fn){pending=fn;$('msg').textContent=msg;$('confirm').showModal()}
+$('yes').onclick=()=>{$('confirm').close();const fn=pending;pending=null;fn()};
+$('no').onclick=()=>$('confirm').close();
+function timerLabel(){$('timer').textContent=(interval?'إيقاف المؤقت':'تشغيل المؤقت')+' · '+s.sec+' ث';$('timer').disabled=s.reveal||s.done}
+$('timer').onclick=()=>{if(interval)stop();else{if(!s.sec)s.sec=30;interval=setInterval(()=>{if(--s.sec<=0)stop();timerLabel();save()},1000)}timerLabel();save()};
+function resetRound(){stop();s.sec=30;s.turn=0;s.picks.fill(null);s.graded.fill(null);s.reveal=false}
+function switchLesson(id){stop();s=fresh(id,s.n);render()}
+function chooseLesson(){const id=$('lessons').value;$('lessons').value=s.id;if(id!==s.id)confirmAction('بدء سباق للدرس المختار؟',()=>switchLesson(id))}
+$('lessons').onchange=chooseLesson;
+function setCount(n){if(s.reveal||s.done)return;s.n=n;s.turn=Math.min(n-1,s.turn);render()}
+function render(){const l=lesson(),q=l.qs[s.i];$('subtitle').textContent=l.name;$('lessons').replaceChildren(...lessons().map(l=>new Option(l.name,l.id)));$('lessons').value=s.id;
+$('counts').replaceChildren(...[1,2,3,4,5,6].map(n=>{const b=btn(n===1?'فردي':String(n),()=>setCount(n),s.n===n);b.setAttribute('aria-label',n===1?'لعب فردي':n+' فرق');b.disabled=s.reveal||s.done;return b}));
+$('tracks').replaceChildren(...s.scores.slice(0,s.n).map((v,i)=>{const el=document.createElement('div');el.className='track';const label=document.createElement('b');label.textContent='الفريق '+names[i]+' · '+v+' / '+l.qs.length;const rail=document.createElement('div');rail.className='rail';const ship=document.createElement('span');ship.className='flight';ship.textContent='🚀';ship.style.setProperty('--p',v/l.qs.length);rail.append(ship);el.append(label,rail);return el}));
+$('progress').textContent=s.done?'نهاية السباق':'الجولة '+(s.i+1)+' من '+l.qs.length;$('team').replaceChildren();$('options').replaceChildren();$('play').replaceChildren();$('feedback').hidden=true;timerLabel();
+if(s.done){const best=Math.max(...s.scores.slice(0,s.n));$('question').textContent='🏆 '+(best?'أعلى رصيد: '+s.scores.slice(0,s.n).flatMap((v,i)=>v===best?['الفريق '+names[i]]:[]).join('، ')+' ('+best+')':'اكتمل السباق دون نقاط');save();return}
+$('question').textContent=q.t;
+if(!s.reveal){$('team').textContent=q.o?'اختر فريقًا ثم سجّل إجابته قبل الكشف.':'تنفّذ الفرق المهمة ثم يقيّم المعلم أداءها.';if(q.o){const tabs=document.createElement('div');tabs.className='teams';s.picks.slice(0,s.n).forEach((pick,i)=>tabs.append(btn('الفريق '+names[i]+(pick!==null?' •':''),()=>{s.turn=i;render()},s.turn===i)));$('team').append(tabs);
+q.o.forEach((o,i)=>{const b=btn(String.fromCharCode(65+i)+'. '+o,()=>{s.picks[s.turn]=i;render()},s.picks[s.turn]===i);b.dir='auto';$('options').append(b)})}
+const reveal=btn(q.o?'كشف الإجابة واحتساب النقاط':'تقييم أداء الفرق',()=>{const apply=()=>{stop();s.reveal=true;if(q.o)s.picks.slice(0,s.n).forEach((x,i)=>{if(x===q.a)s.scores[i]++});render()};if(q.o&&s.picks.slice(0,s.n).includes(null))confirmAction('بعض الفرق لم تُجب. كشف الإجابة واحتساب الإجابات المسجلة فقط؟',apply);else apply()});reveal.className='primary';$('play').append(reveal)
+}else{if(q.o){$('feedback').hidden=false;$('feedback').dir='auto';$('feedback').textContent=q.o[q.a]+(q.why?' — '+q.why:'');$('team').textContent='تم احتساب نقاط هذه الجولة.'}else{s.graded.slice(0,s.n).forEach((v,i)=>{const row=document.createElement('div');row.className='actions';row.append('الفريق '+names[i]+' ',...[true,false].map(value=>btn(value?'أتقن':'يحتاج تدريبًا',()=>{s.scores[i]+=Number(value)-Number(s.graded[i]);s.graded[i]=value;render()},v===value)));$('options').append(row)})}
+const next=btn(s.i===l.qs.length-1?'عرض النتيجة':'الجولة التالية',()=>{resetRound();if(s.i+1===l.qs.length)s.done=true;else s.i++;render()});next.disabled=!q.o&&s.graded.slice(0,s.n).includes(null);next.className='primary';$('play').append(next)}save()}
+$('reset').onclick=()=>confirmAction('إعادة هذا السباق وتصفير نقاط الفرق؟',()=>switchLesson(s.id));
+$('store').onclick=()=>{try{const name=$('title').value.trim();if(!name)throw Error('أدخل عنوان الدرس.');const lines=$('draft').value.split(/\r?\n/).map(x=>x.trim()).filter(Boolean);if(!lines.length)throw Error('أدخل سؤالًا أو مهمة واحدة على الأقل.');const qs=lines.map((line,i)=>{const [t,...opts]=line.split('|').map(x=>x.trim());if(!opts.length)return {t};const keys=opts.flatMap((o,k)=>o.startsWith('*')?[k]:[]);if(!t||opts.length<2||opts.length>8||keys.length!==1||opts.some(x=>!x.replace(/^\*/,'').trim()))throw Error('راجع السطر '+(i+1)+' وحدّد إجابة صحيحة واحدة بالنجمة من بين خيارين إلى ثمانية.');return {t,o:opts.map(x=>x.replace(/^\*/,'').trim()),a:keys[0]}});const l={id:'lesson-'+Date.now(),name,qs};$('error').textContent='';confirmAction('حفظ الدرس وبدء سباق جديد؟',()=>{custom.push(l);$('studio').open=false;$('draft').value='';$('title').value='';switchLesson(l.id)})}catch(e){$('error').textContent=e.message}};
+$('screen').onclick=async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{$('notice').textContent='عرض ملء الشاشة غير متاح في هذه النافذة.'}};
+document.addEventListener('fullscreenchange',()=>{$('screen').textContent=document.fullscreenElement?'إنهاء ملء الشاشة':'ملء الشاشة'});
+render();
+</script></html>
