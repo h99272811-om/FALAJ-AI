@@ -62,9 +62,9 @@ function resetRound(){stop();s.sec=30;s.turn=0;s.picks.fill(null);s.graded.fill(
 function switchLesson(id){stop();s=fresh(id,s.n);render()}
 function chooseLesson(){const id=$('lessons').value;$('lessons').value=s.id;if(id!==s.id)confirmAction('بدء سباق للدرس المختار؟',()=>switchLesson(id))}
 $('lessons').onchange=chooseLesson;
-function setCount(n){if(s.reveal||s.done)return;s.n=n;s.turn=Math.min(n-1,s.turn);render()}
+function setCount(n){if(s.reveal||s.done||s.i>0||s.picks.some(x=>x!==null))return;s.n=n;s.turn=Math.min(n-1,s.turn);render()}
 function render(){const l=lesson(),q=l.qs[s.i];$('subtitle').textContent=l.name;$('lessons').replaceChildren(...lessons().map(l=>new Option(l.name,l.id)));$('lessons').value=s.id;
-$('counts').replaceChildren(...[1,2,3,4,5,6].map(n=>{const b=btn(n===1?'فردي':String(n),()=>setCount(n),s.n===n);b.setAttribute('aria-label',n===1?'لعب فردي':n+' فرق');b.disabled=s.reveal||s.done;return b}));
+$('counts').replaceChildren(...[1,2,3,4,5,6].map(n=>{const b=btn(n===1?'فردي':String(n),()=>setCount(n),s.n===n);b.setAttribute('aria-label',n===1?'لعب فردي':n+' فرق');b.disabled=s.reveal||s.done||s.i>0||s.picks.some(x=>x!==null);return b}));
 $('tracks').replaceChildren(...s.scores.slice(0,s.n).map((v,i)=>{const el=document.createElement('div');el.className='track';const label=document.createElement('b');label.textContent='الفريق '+names[i]+' · '+v+' / '+l.qs.length;const rail=document.createElement('div');rail.className='rail';const ship=document.createElement('span');ship.className='flight';ship.textContent='🚀';ship.style.setProperty('--p',v/l.qs.length);rail.append(ship);el.append(label,rail);return el}));
 $('progress').textContent=s.done?'نهاية السباق':'الجولة '+(s.i+1)+' من '+l.qs.length;$('team').replaceChildren();$('options').replaceChildren();$('play').replaceChildren();$('feedback').hidden=true;timerLabel();
 if(s.done){const best=Math.max(...s.scores.slice(0,s.n));$('question').textContent='🏆 '+(best?'أعلى رصيد: '+s.scores.slice(0,s.n).flatMap((v,i)=>v===best?['الفريق '+names[i]]:[]).join('، ')+' ('+best+')':'اكتمل السباق دون نقاط');save();return}
