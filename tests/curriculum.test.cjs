@@ -28,4 +28,34 @@ check(writing.includes('id="writingTopic"')&&writing.includes("$('writingTopic')
 check(writing.includes("['no','يحتاج تحسينًا']"),'explicit negative review');
 check(writing.includes('M.id,M.version,S.answers[11],score'),'lesson-specific evidence');
 check(read('curriculum-browser.html').includes('a.unit-b.unit'),'unit ordering');
+// Durable academic coverage gates: these verify structural coverage, not human academic approval.
+const targetGroups=['FALAJ-EN-G8-U1-L1','FALAJ-EN-G8-U1-SCOPE','FALAJ-EN-G8-U2-REVIEW','FALAJ-EN-G8-U2-SCOPE','FALAJ-EN-G8-U3-L1','FALAJ-EN-G8-U3-L5','FALAJ-EN-G9-U2-READING'];
+for(const id of targetGroups){
+ const l=api.get(id).lesson;
+ check(l.vocabulary.length===(id.includes('G9')?8:12),id+' expected target count');
+ check(new Set(l.vocabulary).size===l.vocabulary.length,id+' unique vocabulary');
+ for(const target of l.vocabulary){
+  const matches=l.questions.filter(q=>q.targetVocabulary===target);
+  check(matches.length===1,id+' unique practice '+target);
+  check(matches[0].options[matches[0].answer]===target,id+' answer '+target);
+ }
+}
+for(const l of d.lessons){
+ for(const q of l.questions){
+  check(typeof q.feedback==='string'&&q.feedback.trim().length>0,l.id+' English explanation');
+  check(typeof q.ar==='string'&&/[\u0600-\u06ff]/.test(q.ar),l.id+' Arabic explanation');
+  check(q.options.every(o=>typeof o==='string'&&o.trim())&&new Set(q.options.map(o=>o.trim().toLowerCase())).size===q.options.length,l.id+' distinct options');
+  if(q.targetGrammar)check(l.grammar.includes(q.targetGrammar),l.id+' grammar target');
+  if(q.targetVocabulary)check(l.vocabulary.includes(q.targetVocabulary),l.id+' vocabulary target');
+ }
+ if(l.speaking){const s=l.speaking;for(const k of ['prompt','ar','support','core','stretch'])check(typeof s[k]==='string'&&s[k].trim().length>0,l.id+' speaking '+k);check(s.criteria.length===4,l.id+' speaking criteria')}
+ if(l.audio?.type==='browser_speech'){check(l.audio.script.trim().length>0&&l.audio.maxPlays===2,l.id+' audio metadata');check(api.questions(l.id,'assessment').length===l.questions.length,l.id+' linked audio questions');check(api.questions(l.id,'games').length===0,l.id+' listening excluded from games')}
+}
+for(const c of d.courses)for(const u of [1,2,3]){
+ const ls=d.lessons.filter(l=>l.course===c.id&&l.unit===u&&l.status==='teacher_review_required');
+ check(ls.some(l=>l.speaking),c.id+' U'+u+' speaking');
+ check(ls.some(l=>l.audio?.type==='browser_speech'),c.id+' U'+u+' listening');
+ check(ls.some(l=>l.questions.some(q=>q.skill==='reading')),c.id+' U'+u+' reading');
+ check(ls.some(l=>l.master),c.id+' U'+u+' writing');
+}
 console.log(checks+' curriculum checks passed');
