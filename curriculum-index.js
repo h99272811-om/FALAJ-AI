@@ -5992,6 +5992,280 @@ window.FalajCurriculum={
       },
       "examComponent": "L1",
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-W1",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Survey Report",
+      "pages": "SAH September 2026, printed pp.51, 26",
+      "source": "Original supplementary writing prompt. Holistic rubric paraphrased from the September 2026 Student Assessment Handbook; teacher review required.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Produce an independent text appropriate to the specified genre."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "survey_report",
+        "part": "W1",
+        "prompt": "Your class surveyed 40 students about their favourite ways to protect the environment. Write a survey report describing and comparing the results. What is the best way to encourage students to protect the environment?",
+        "ar": "اكتب تقريرًا يصف نتائج الاستبيان ويقارنها ويقدم اقتراحًا مناسبًا.",
+        "minimumWords": 80,
+        "marks": 5,
+        "review": "teacher",
+        "chart": {
+          "title": "Favourite ways to protect the environment",
+          "total": 40,
+          "values": [
+            [
+              "Recycle materials",
+              16
+            ],
+            [
+              "Save water",
+              10
+            ],
+            [
+              "Plant trees",
+              8
+            ],
+            [
+              "Save energy",
+              6
+            ]
+          ]
+        },
+        "rubric": {
+          "page": 26,
+          "scale": 5,
+          "levels": [
+            {
+              "score": 1,
+              "en": "Very little relevant information; no supporting details; confused text and serious errors.",
+              "ar": "معلومات ذات صلة قليلة جدًا دون تفاصيل، ونص مضطرب وأخطاء جسيمة."
+            },
+            {
+              "score": 2,
+              "en": "Inadequate information and details; weak structure and frequent errors.",
+              "ar": "معلومات وتفاصيل غير كافية وتنظيم ضعيف وأخطاء متكررة."
+            },
+            {
+              "score": 3,
+              "en": "Some relevant information with minimal detail; reasonably understandable; limited language range.",
+              "ar": "بعض المعلومات ذات الصلة وتفاصيل محدودة ووضوح مقبول ومدى لغوي محدود."
+            },
+            {
+              "score": 4,
+              "en": "Relevant information with good details; generally coherent structure and good accuracy.",
+              "ar": "معلومات مناسبة وتفاصيل جيدة وتنظيم متماسك غالبًا ودقة جيدة."
+            },
+            {
+              "score": 5,
+              "en": "Clear relevant information with effective details; strong structure and varied accurate language.",
+              "ar": "معلومات واضحة وتفاصيل فعالة وتنظيم قوي ولغة متنوعة ودقيقة."
+            }
+          ],
+          "note": "Paraphrased holistic guidance; no automatic formal grade."
+        }
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-W2",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Email",
+      "pages": "SAH September 2026, printed pp.51, 25",
+      "source": "Original supplementary writing prompt. Holistic rubric paraphrased from the September 2026 Student Assessment Handbook; teacher review required.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Produce an independent text appropriate to the specified genre."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "email",
+        "part": "W2",
+        "prompt": "Your friend wants to visit Oman and try an outdoor activity. Write an email suggesting an activity and a place, explaining what to bring and giving safety advice.",
+        "ar": "اكتب بريدًا إلكترونيًا تقترح فيه نشاطًا ومكانًا وتوضح المستلزمات ونصائح السلامة.",
+        "minimumWords": 80,
+        "marks": 5,
+        "review": "teacher",
+        "rubric": {
+          "page": 25,
+          "scale": 4,
+          "levels": [
+            {
+              "score": 1,
+              "en": "Message unclear; purpose not achieved; confused organisation; serious language errors.",
+              "ar": "الرسالة غير واضحة والغرض غير محقق، والتنظيم مضطرب والأخطاء اللغوية جسيمة."
+            },
+            {
+              "score": 2,
+              "en": "Message mostly unclear; limited achievement; weak organisation and frequent errors.",
+              "ar": "الرسالة غير واضحة غالبًا، وتحقيق الغرض محدود والتنظيم ضعيف والأخطاء متكررة."
+            },
+            {
+              "score": 3,
+              "en": "Message and purpose partly achieved; understandable despite weak organisation; limited but reasonably accurate language.",
+              "ar": "تحقيق جزئي للرسالة والغرض، مع وضوح مقبول رغم ضعف التنظيم ومحدودية اللغة."
+            },
+            {
+              "score": 4,
+              "en": "Fairly clear message; reasonable achievement of purpose; generally coherent and good language accuracy.",
+              "ar": "رسالة واضحة نسبيًا وغرض محقق بدرجة جيدة وتنظيم متماسك غالبًا ودقة لغوية جيدة."
+            },
+            {
+              "score": 5,
+              "en": "Very clear message and successful purpose; coherent organisation; varied and accurate language.",
+              "ar": "رسالة واضحة جدًا وغرض محقق وتنظيم مترابط ولغة متنوعة ودقيقة."
+            }
+          ],
+          "note": "Paraphrased holistic guidance; no automatic formal grade."
+        }
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-W1",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Story",
+      "pages": "SAH September 2026, printed pp.53, 27",
+      "source": "Original supplementary writing prompt. Holistic rubric paraphrased from the September 2026 Student Assessment Handbook; teacher review required.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Produce an independent text appropriate to the specified genre."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "narrative",
+        "part": "W1",
+        "prompt": "Write a story about a day when an unexpected problem changed your plans. Describe the setting, explain what happened and how the problem was solved, and include a suitable ending.",
+        "ar": "اكتب قصة عن مشكلة غير متوقعة غيّرت خططك، موضحًا المكان والأحداث والحل والنهاية.",
+        "minimumWords": 100,
+        "marks": 5,
+        "review": "teacher",
+        "rubric": {
+          "page": 27,
+          "scale": 6,
+          "levels": [
+            {
+              "score": 1,
+              "en": "Fails to engage the reader; little relevant detail; confused structure and serious errors.",
+              "ar": "لا يجذب القارئ وتفاصيل قليلة وتنظيم مضطرب وأخطاء جسيمة."
+            },
+            {
+              "score": 2,
+              "en": "Very limited reader engagement; inadequate details; weak structure and frequent errors.",
+              "ar": "جذب محدود جدًا للقارئ وتفاصيل غير كافية وتنظيم ضعيف وأخطاء متكررة."
+            },
+            {
+              "score": 3,
+              "en": "Partly engaging narrative; limited detail; reasonably understandable with restricted language.",
+              "ar": "قصة جاذبة جزئيًا وتفاصيل محدودة ووضوح مقبول ولغة محدودة."
+            },
+            {
+              "score": 4,
+              "en": "Reasonably engaging narrative; good details; generally coherent and accurate language.",
+              "ar": "قصة جاذبة بدرجة جيدة وتفاصيل مناسبة وتنظيم مترابط غالبًا ولغة دقيقة."
+            },
+            {
+              "score": 5,
+              "en": "Engaging narrative with lively relevant details, strong coherence and varied accurate language.",
+              "ar": "قصة جاذبة بتفاصيل حيوية مناسبة وترابط قوي ولغة متنوعة ودقيقة."
+            }
+          ],
+          "note": "Paraphrased holistic guidance; no automatic formal grade."
+        }
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-W2",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Email",
+      "pages": "SAH September 2026, printed pp.53, 25",
+      "source": "Original supplementary writing prompt. Holistic rubric paraphrased from the September 2026 Student Assessment Handbook; teacher review required.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Produce an independent text appropriate to the specified genre."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "email",
+        "part": "W2",
+        "prompt": "Your friend is finding it difficult to manage revision time because of distractions from technology. Write an email giving practical advice, explaining your reasons and encouraging your friend.",
+        "ar": "اكتب بريدًا إلكترونيًا تقدم فيه نصائح عملية لتنظيم المراجعة وتقليل التشتت مع الأسباب والتشجيع.",
+        "minimumWords": 100,
+        "marks": 5,
+        "review": "teacher",
+        "rubric": {
+          "page": 25,
+          "scale": 4,
+          "levels": [
+            {
+              "score": 1,
+              "en": "Message unclear; purpose not achieved; confused organisation; serious language errors.",
+              "ar": "الرسالة غير واضحة والغرض غير محقق، والتنظيم مضطرب والأخطاء اللغوية جسيمة."
+            },
+            {
+              "score": 2,
+              "en": "Message mostly unclear; limited achievement; weak organisation and frequent errors.",
+              "ar": "الرسالة غير واضحة غالبًا، وتحقيق الغرض محدود والتنظيم ضعيف والأخطاء متكررة."
+            },
+            {
+              "score": 3,
+              "en": "Message and purpose partly achieved; understandable despite weak organisation; limited but reasonably accurate language.",
+              "ar": "تحقيق جزئي للرسالة والغرض، مع وضوح مقبول رغم ضعف التنظيم ومحدودية اللغة."
+            },
+            {
+              "score": 4,
+              "en": "Fairly clear message; reasonable achievement of purpose; generally coherent and good language accuracy.",
+              "ar": "رسالة واضحة نسبيًا وغرض محقق بدرجة جيدة وتنظيم متماسك غالبًا ودقة لغوية جيدة."
+            },
+            {
+              "score": 5,
+              "en": "Very clear message and successful purpose; coherent organisation; varied and accurate language.",
+              "ar": "رسالة واضحة جدًا وغرض محقق وتنظيم مترابط ولغة متنوعة ودقيقة."
+            }
+          ],
+          "note": "Paraphrased holistic guidance; no automatic formal grade."
+        }
+      },
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
