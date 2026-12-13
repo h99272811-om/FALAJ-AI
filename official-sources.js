@@ -1,0 +1,1 @@
+window.FalajOfficialSources=Object.freeze({en8a:[{title:"Class Book",url:"https://home.moe.gov.om/files/manaheg/ict-g08-cls8-cb-8a.pdf"},{title:"Activity Book",url:"https://home.moe.gov.om/ar/manaheg/158/show/177"}],en9a:[{title:"Student’s Book",url:"https://home.moe.gov.om/ar/manaheg/180/show/196"},{title:"Workbook",url:"https://home.moe.gov.om/ar/manaheg/180/show/198"}]});
