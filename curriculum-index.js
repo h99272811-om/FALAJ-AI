@@ -5165,6 +5165,298 @@ window.FalajCurriculum={
         ]
       },
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-GV",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Grammar & Vocabulary (Cloze)",
+      "pages": "SAH September 2026, printed p.51",
+      "source": "Original supplementary cloze practice based on the September 2026 Student Assessment Handbook; not an official exam.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Select appropriate grammar and vocabulary in a connected text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "cloze_mcq",
+        "part": "GV",
+        "segments": [
+          "Our class visited a nature reserve. Before we left, our teacher ",
+          " checked the forecast. She told us ",
+          " bring water bottles and said we ",
+          " leave rubbish behind. We saw a ",
+          " between two mountains. Students collected litter by ",
+          ". If people recycle more, they ",
+          " reduce waste. I enjoyed the walk, ",
+          " I felt tired. My friend bought a backpack and kept the ",
+          ". If I had more money, I ",
+          " buy walking shoes. We promised to ",
+          " water at home."
+        ],
+        "items": [
+          {
+            "options": [
+              "has",
+              "had",
+              "will"
+            ],
+            "answer": 1,
+            "feedback": "Past perfect shows an earlier past action.",
+            "ar": "الماضي التام يصف حدثًا سبق حدثًا آخر في الماضي."
+          },
+          {
+            "options": [
+              "to",
+              "for",
+              "at"
+            ],
+            "answer": 0,
+            "feedback": "Use tell + object + to-infinitive.",
+            "ar": "نستخدم tell ثم المفعول ثم to والمصدر."
+          },
+          {
+            "options": [
+              "needn't",
+              "may",
+              "mustn't"
+            ],
+            "answer": 2,
+            "feedback": "Mustn't indicates prohibition.",
+            "ar": "تعبر mustn't عن المنع."
+          },
+          {
+            "options": [
+              "valley",
+              "till",
+              "receipt"
+            ],
+            "answer": 0,
+            "feedback": "A valley is low land between mountains.",
+            "ar": "الوادي أرض منخفضة بين الجبال."
+          },
+          {
+            "options": [
+              "ourselves",
+              "themselves",
+              "itself"
+            ],
+            "answer": 1,
+            "feedback": "Themselves agrees with students.",
+            "ar": "تعود themselves على الطلاب."
+          },
+          {
+            "options": [
+              "reduced",
+              "would have",
+              "will"
+            ],
+            "answer": 2,
+            "feedback": "First conditional: if + present, will + base verb.",
+            "ar": "الشرط الأول: if مع المضارع ثم will والمصدر."
+          },
+          {
+            "options": [
+              "so",
+              "although",
+              "because"
+            ],
+            "answer": 1,
+            "feedback": "Although introduces contrast.",
+            "ar": "تستخدم although للتعبير عن التباين."
+          },
+          {
+            "options": [
+              "receipt",
+              "tide",
+              "cyclone"
+            ],
+            "answer": 0,
+            "feedback": "A receipt shows proof of payment.",
+            "ar": "الإيصال دليل على الدفع."
+          },
+          {
+            "options": [
+              "will",
+              "am",
+              "would"
+            ],
+            "answer": 2,
+            "feedback": "Second conditional uses would in the result.",
+            "ar": "نستخدم would في نتيجة الشرط الثاني."
+          },
+          {
+            "options": [
+              "waste",
+              "save",
+              "release"
+            ],
+            "answer": 1,
+            "feedback": "Save water means use less water.",
+            "ar": "تعني save water ترشيد استهلاك الماء."
+          }
+        ]
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-GV",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Grammar & Vocabulary (Cloze)",
+      "pages": "SAH September 2026, printed p.53",
+      "source": "Original supplementary cloze practice based on the September 2026 Student Assessment Handbook; not an official exam.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Select appropriate grammar and vocabulary in a connected text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "cloze_mcq",
+        "part": "GV",
+        "segments": [
+          "Maha usually ",
+          " her homework after school. Right now, she is ",
+          " on a project. Yesterday, while her friends were ",
+          " their ideas, the computer stopped working. They ",
+          " a loose cable and fixed it. Maha enjoys ",
+          " new skills. She is ",
+          " to present the project tomorrow. The programme ",
+          " at nine. Her friend asked, 'Why don't we ",
+          " together?' They are ",
+          " again tonight; their meeting is confirmed. Maha believes teamwork ",
+          " help them succeed."
+        ],
+        "items": [
+          {
+            "options": [
+              "do",
+              "does",
+              "doing",
+              "done"
+            ],
+            "answer": 1,
+            "feedback": "She takes does in the present simple.",
+            "ar": "مع she نستخدم does في المضارع البسيط."
+          },
+          {
+            "options": [
+              "works",
+              "worked",
+              "working",
+              "work"
+            ],
+            "answer": 2,
+            "feedback": "Is + -ing shows an action in progress.",
+            "ar": "نستخدم is مع صيغة ing لوصف نشاط جارٍ."
+          },
+          {
+            "options": [
+              "discussing",
+              "discuss",
+              "discussed",
+              "discussion"
+            ],
+            "answer": 0,
+            "feedback": "Were + -ing shows an ongoing past action.",
+            "ar": "نستخدم were وصيغة ing لوصف حدث مستمر في الماضي."
+          },
+          {
+            "options": [
+              "discovering",
+              "discovers",
+              "discover",
+              "discovered"
+            ],
+            "answer": 3,
+            "feedback": "Past simple describes a completed past action.",
+            "ar": "يصف الماضي البسيط حدثًا مكتملًا في الماضي."
+          },
+          {
+            "options": [
+              "learn",
+              "learning",
+              "to learn",
+              "learns"
+            ],
+            "answer": 1,
+            "feedback": "Enjoy is followed by the -ing form.",
+            "ar": "يأتي بعد enjoy الفعل بصيغة ing."
+          },
+          {
+            "options": [
+              "go",
+              "gone",
+              "going",
+              "goes"
+            ],
+            "answer": 2,
+            "feedback": "Be going to expresses a future intention.",
+            "ar": "تستخدم be going to للتعبير عن نية مستقبلية."
+          },
+          {
+            "options": [
+              "starts",
+              "start",
+              "starting",
+              "started"
+            ],
+            "answer": 0,
+            "feedback": "Present simple expresses a fixed timetable.",
+            "ar": "يستخدم المضارع البسيط للجداول الزمنية."
+          },
+          {
+            "options": [
+              "working",
+              "worked",
+              "to work",
+              "work"
+            ],
+            "answer": 3,
+            "feedback": "Why don't we takes a base verb.",
+            "ar": "يأتي بعد Why don't we مصدر الفعل."
+          },
+          {
+            "options": [
+              "met",
+              "meeting",
+              "meet",
+              "meets"
+            ],
+            "answer": 1,
+            "feedback": "Present continuous describes a confirmed future arrangement.",
+            "ar": "يستخدم المضارع المستمر للترتيبات المستقبلية المؤكدة."
+          },
+          {
+            "options": [
+              "was",
+              "has",
+              "will",
+              "did"
+            ],
+            "answer": 2,
+            "feedback": "Will expresses a future prediction.",
+            "ar": "تستخدم will للتنبؤ بالمستقبل."
+          }
+        ]
+      },
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
