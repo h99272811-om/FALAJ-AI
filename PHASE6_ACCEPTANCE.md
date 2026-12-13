@@ -1,0 +1,8 @@
+# Phase 6 — Publishing & Noor Integration: software acceptance
+Date: 2026-12-13
+Verified baseline: eb57d575bf9034f879c1fefc7369e6317f56aa65
+Evidence: https://github.com/h99272811-om/FALAJ-AI/actions/runs/49110576373
+Conclusion: SUCCESS.
+Accepted software scope: teacher-reviewed student-only resource handoff to lesson publisher; file categorization, SHA-256 matching, duplicate handling, editable publication metadata, mixed-batch rejection of malformed ZIP, SCORM ZIP central/local structure and root manifest preflight, local recovery manifest availability, explicit approval gate for extension transfer. 300 generated SCORM ZIP preflights and four negative tests passed; 300 production variants and six negative quality scenarios passed; 2094 curriculum checks and desktop/mobile-viewport regression including 120 downloads passed.
+Decision: close the tested Phase 6 software scope and permit Phase 7 field acceptance.
+Limits: ZIP preflight is not full SCORM conformance certification or CRC/decompression/XML semantic validation. Recovery manifest requires original matching files; it is not a backup of file bytes. Local staging and extension receipt are not evidence of live Noor upload or publication. Actual extension installation, authenticated Noor upload to a hidden test course, routing, launch, completion recording, failed-transfer recovery and results inspection remain field acceptance gates. SCORM completion is not graded mastery. Native Office and real device testing, independent academic review, and remaining Phase 3.2/4/5 gates also remain. No production deployment or change to main is certified.
