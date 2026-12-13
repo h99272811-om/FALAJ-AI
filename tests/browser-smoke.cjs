@@ -19,6 +19,7 @@ const assert = require('node:assert/strict');
  await page.locator('#prev').click();
  assert.equal(await page.locator('#answer').inputValue(),'My original practice email.');
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G8-U3-L9');
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const expected=await page.evaluate(()=>FalajContent.questions('FALAJ-EN-G8-U3-L9','assessment'));
  assert.ok(expected.length>=2);
  assert.equal(await page.locator('#check').isDisabled(),true);
@@ -148,6 +149,7 @@ const assert = require('node:assert/strict');
   page.locator('a[href^="curriculum-assessment.html?"]').click()
  ]);
  await page.locator('#exam-answer-0').waitFor({state:'visible'});
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const t=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson.examTask);
  assert.equal(await page.locator('#items select').count(),grade===8?5:4);
  assert.equal(await page.locator('.exam-choices li').count(),grade===8?6:5);
@@ -166,6 +168,7 @@ const assert = require('node:assert/strict');
  await page.locator('#check').click();
  assert.ok((await page.locator('#result').innerText()).startsWith('0 / '+t.answers.length));
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-R2');
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const u=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson.examTask);
  assert.equal(await page.locator('#items input[type=text]').count(),grade===8?5:6);
  assert.equal(await page.locator('#check').isDisabled(),true);
@@ -185,6 +188,7 @@ const assert = require('node:assert/strict');
  }
  for(const grade of [8,9]){
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-GV');
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const t=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson.examTask);
  assert.equal(await page.locator('.gap-marker').count(),10);
  assert.equal(await page.locator('#items input[type=radio]').count(),grade===8?30:40);
@@ -207,6 +211,7 @@ const assert = require('node:assert/strict');
  await page.addInitScript(()=>{window.testSpeech=[];window.failTurn=false;Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices(){return [{name:'Test A',lang:'en-GB'},{name:'Test B',lang:'en-GB'}]},speak(u){window.testSpeech.push({text:u.text,voice:u.voice?.name});setTimeout(()=>{if(window.failTurn){window.failTurn=false;u.onerror?.()}else u.onend?.()},5)},cancel(){}}})});
  for(const grade of [8,9]){
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-L2');
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const task=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
  assert.equal(await page.locator('#items article').count(),5);
  for(const [i,q] of task.questions.entries())await page.locator('input[name=q'+i+'][value="'+q.answer+'"]').check();
@@ -234,6 +239,7 @@ const assert = require('node:assert/strict');
  }
  for(const grade of [8,9]){
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-L1');
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const task=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
  assert.equal(await page.locator('.picture-options').count(),5);
  assert.equal(await page.locator('.picture-options img').count(),15);
@@ -271,6 +277,7 @@ const assert = require('node:assert/strict');
  assert.equal(await page.locator('#parts article').count(),7);
  for(const part of ['L1','L2','GV','R1','R2','W1','W2']){
  await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-'+part);
+ await page.waitForFunction(()=>typeof window.FalajContent==='object');
  const l=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
  if(part.startsWith('W')){await page.locator('#writing-response').fill('My independent practice response.');assert.match(await page.locator('#progress').innerText(),/4 /)}
  else if(part==='R1'){for(const [i,v] of l.examTask.answers.entries())await page.locator('#exam-answer-'+i).selectOption(String(v))}
