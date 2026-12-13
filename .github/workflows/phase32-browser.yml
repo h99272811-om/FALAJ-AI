@@ -20,4 +20,13 @@ jobs:
       - run: |
           python3 -m http.server 8000 &
           for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
-          node tests/browser-smoke.cjs
+          mkdir -p "$RUNNER_TEMP/falaj-samples"
+          FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
+          cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
+      - name: Save acceptance samples
+        uses: actions/upload-artifact@v4
+        with:
+          name: FALAJ-AI-Acceptance-Samples
+          path: ${{ runner.temp }}/falaj-samples
+          if-no-files-found: error
+          retention-days: 30
