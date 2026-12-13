@@ -260,7 +260,7 @@ const assert = require('node:assert/strict');
  for(const grade of [8,9]){
  await page.goto(base+'exam-centre.html');
  await page.locator('#grade').selectOption(String(grade));
- page.once('dialog',d=>d.accept());
+ if(await page.evaluate(()=>!!(FalajExam.active(8)||FalajExam.active(9))))page.once('dialog',d=>d.accept());
  await page.locator('#start').click();
  assert.equal(await page.locator('#parts article').count(),7);
  for(const part of ['L1','L2','GV','R1','R2','W1','W2']){
