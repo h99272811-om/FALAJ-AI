@@ -60,7 +60,107 @@ window.FalajCurriculum={
           "project": "Tourist leaflet about a market",
           "source": "Teacher’s Book 8A, Scope and sequence, printed pp.6–7"
         }
-      ]
+      ],
+      "examBlueprint": {
+        "source": {
+          "title": "Student Assessment Handbook, English Language, Grades 5–10",
+          "edition": "September 2026",
+          "printedPage": 51,
+          "file": "Sah2026.5_10.pdf",
+          "verification": "primary_handbook_text_reviewed"
+        },
+        "semester": 1,
+        "durationMinutes": 120,
+        "totalMarks": 40,
+        "status": "reference_verified_implementation_partial",
+        "components": [
+          {
+            "id": "L1",
+            "marks": 5,
+            "items": 5,
+            "format": "picture_mcq",
+            "options": 3,
+            "textCount": 5,
+            "speakers": 1,
+            "words": [
+              40,
+              50
+            ],
+            "plays": 2
+          },
+          {
+            "id": "L2",
+            "marks": 5,
+            "items": 5,
+            "format": "true_false",
+            "options": 2,
+            "textCount": 1,
+            "speakers": 2,
+            "words": [
+              150,
+              200
+            ],
+            "plays": 2,
+            "textType": "dialogue"
+          },
+          {
+            "id": "GV",
+            "marks": 10,
+            "items": 10,
+            "format": "cloze_mcq",
+            "options": 3,
+            "textCount": 1,
+            "words": [
+              80,
+              90
+            ]
+          },
+          {
+            "id": "R1",
+            "marks": 5,
+            "items": 5,
+            "format": "matching",
+            "options": 6,
+            "words": {
+              "combinedPair": [
+                40,
+                50
+              ]
+            }
+          },
+          {
+            "id": "R2",
+            "marks": 5,
+            "items": 5,
+            "format": "short_answer",
+            "textCount": 1,
+            "textType": "narrative",
+            "words": [
+              200,
+              250
+            ]
+          },
+          {
+            "id": "W1",
+            "marks": 5,
+            "items": 1,
+            "format": "survey_report",
+            "minimumWords": 80,
+            "marking": "five_level_rating_scale",
+            "review": "teacher"
+          },
+          {
+            "id": "W2",
+            "marks": 5,
+            "items": 1,
+            "format": "email",
+            "minimumWords": 80,
+            "marking": "five_level_rating_scale",
+            "review": "teacher"
+          }
+        ],
+        "note": "Reference requirements only. Existing supplementary practice is not a complete exam. No automatic formal writing grade."
+      }
     },
     {
       "id": "en9a",
@@ -127,7 +227,111 @@ window.FalajCurriculum={
           },
           "source": "Official Student’s Book, printed pp.8–9"
         }
-      ]
+      ],
+      "examBlueprint": {
+        "source": {
+          "title": "Student Assessment Handbook, English Language, Grades 5–10",
+          "edition": "September 2026",
+          "printedPage": 53,
+          "file": "Sah2026.5_10.pdf",
+          "verification": "primary_handbook_text_reviewed"
+        },
+        "semester": 1,
+        "durationMinutes": 120,
+        "totalMarks": 40,
+        "status": "reference_verified_implementation_partial",
+        "components": [
+          {
+            "id": "L1",
+            "marks": 5,
+            "items": 5,
+            "format": "picture_mcq",
+            "options": 3,
+            "textCount": 5,
+            "speakers": 1,
+            "words": [
+              40,
+              50
+            ],
+            "plays": 2
+          },
+          {
+            "id": "L2",
+            "marks": 5,
+            "items": 5,
+            "format": "mcq",
+            "options": 3,
+            "textCount": 1,
+            "speakers": 2,
+            "words": [
+              200,
+              250
+            ],
+            "plays": 2,
+            "textType": "interview"
+          },
+          {
+            "id": "GV",
+            "marks": 10,
+            "items": 10,
+            "format": "cloze_mcq",
+            "options": 4,
+            "textCount": 1,
+            "words": [
+              70,
+              80
+            ]
+          },
+          {
+            "id": "R1",
+            "marks": 4,
+            "items": 4,
+            "format": "matching",
+            "options": 5,
+            "words": {
+              "people": [
+                30,
+                35
+              ],
+              "choices": [
+                50,
+                55
+              ]
+            }
+          },
+          {
+            "id": "R2",
+            "marks": 6,
+            "items": 6,
+            "format": "short_answer",
+            "textCount": 1,
+            "textType": "evaluative",
+            "words": [
+              250,
+              300
+            ]
+          },
+          {
+            "id": "W1",
+            "marks": 5,
+            "items": 1,
+            "format": "narrative",
+            "minimumWords": 100,
+            "marking": "five_level_rating_scale",
+            "review": "teacher"
+          },
+          {
+            "id": "W2",
+            "marks": 5,
+            "items": 1,
+            "format": "email",
+            "minimumWords": 100,
+            "marking": "five_level_rating_scale",
+            "review": "teacher"
+          }
+        ],
+        "note": "Reference requirements only. Existing supplementary practice is not a complete exam. No automatic formal writing grade."
+      }
     }
   ],
   "lessons": [
