@@ -1109,6 +1109,32 @@ window.FalajCurriculum={
           "ar": "paragliding تعني: الطيران الشراعي.",
           "skill": "vocabulary",
           "targetVocabulary": "paragliding"
+        },
+        {
+          "q": "The machine switches ___ off automatically.",
+          "options": [
+            "himself",
+            "ourselves",
+            "itself"
+          ],
+          "answer": 2,
+          "feedback": "A singular thing takes itself.",
+          "ar": "نستخدم itself مع الشيء المفرد.",
+          "skill": "grammar",
+          "targetGrammar": "Reflexive pronouns"
+        },
+        {
+          "q": "Mariam, did you make the model by ___?",
+          "options": [
+            "yourself",
+            "yourselves",
+            "herself"
+          ],
+          "answer": 0,
+          "feedback": "Use yourself when addressing one person.",
+          "ar": "نستخدم yourself عند مخاطبة شخص واحد.",
+          "skill": "grammar",
+          "targetGrammar": "Reflexive pronouns"
         }
       ],
       "engines": [
@@ -2028,6 +2054,19 @@ window.FalajCurriculum={
           "ar": "win a cup تعني: الفوز بكأس.",
           "skill": "vocabulary",
           "targetVocabulary": "win a cup"
+        },
+        {
+          "q": "If I ___ more free time, I would learn another language.",
+          "options": [
+            "had",
+            "will have",
+            "have"
+          ],
+          "answer": 0,
+          "feedback": "Use past simple in the if-clause of a second conditional.",
+          "ar": "نستخدم الماضي البسيط في جملة if في الشرط الثاني.",
+          "skill": "grammar",
+          "targetGrammar": "Second conditional"
         }
       ],
       "course": "en8a",
@@ -2047,7 +2086,8 @@ window.FalajCurriculum={
       "title": "Extreme weather – Lesson 5",
       "grammar": [
         "Reported questions",
-        "Reported commands"
+        "Reported commands",
+        "Modal verbs of obligation"
       ],
       "skills": {
         "reading": "Marine plastic pollution",
@@ -2274,6 +2314,71 @@ window.FalajCurriculum={
           "ar": "snowstorm تعني: عاصفة ثلجية.",
           "skill": "vocabulary",
           "targetVocabulary": "snowstorm"
+        },
+        {
+          "q": "Visitors ___ follow the safety instructions. It is compulsory.",
+          "options": [
+            "might",
+            "must",
+            "could"
+          ],
+          "answer": 1,
+          "feedback": "Must expresses a strong obligation.",
+          "ar": "تستخدم must للتعبير عن الإلزام القوي.",
+          "skill": "grammar",
+          "targetGrammar": "Modal verbs of obligation"
+        },
+        {
+          "q": "You ___ enter the flooded road. Entry is prohibited.",
+          "options": [
+            "mustn't",
+            "don't have to",
+            "should"
+          ],
+          "answer": 0,
+          "feedback": "Mustn't expresses prohibition, not lack of obligation.",
+          "ar": "تستخدم mustn't للمنع وليس لعدم الإلزام.",
+          "skill": "grammar",
+          "targetGrammar": "Modal verbs of obligation"
+        },
+        {
+          "q": "The activity is optional. You ___ attend.",
+          "options": [
+            "must",
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 2,
+          "feedback": "Don't have to means there is no obligation.",
+          "ar": "تعني don't have to أن الأمر غير إلزامي.",
+          "skill": "grammar",
+          "targetGrammar": "Modal verbs of obligation"
+        },
+        {
+          "q": "‘Are you ready?’ She asked me ___ I was ready.",
+          "options": [
+            "where",
+            "if",
+            "what"
+          ],
+          "answer": 1,
+          "feedback": "Use if or whether for reported yes/no questions.",
+          "ar": "نستخدم if أو whether عند نقل سؤال إجابته نعم أو لا.",
+          "skill": "grammar",
+          "targetGrammar": "Reported questions"
+        },
+        {
+          "q": "‘Close the door,’ he said to me. He told me ___ the door.",
+          "options": [
+            "to close",
+            "closing",
+            "closed"
+          ],
+          "answer": 0,
+          "feedback": "Use tell + object + to-infinitive to report a command.",
+          "ar": "لنقل الأمر نستخدم tell ثم المفعول ثم to والمصدر.",
+          "skill": "grammar",
+          "targetGrammar": "Reported commands"
         }
       ],
       "id": "FALAJ-EN-G8-U1-SCOPE",
@@ -2571,6 +2676,19 @@ window.FalajCurriculum={
           "feedback": "However introduces a contrast.",
           "ar": "تستخدم however لبيان التباين.",
           "skill": "grammar"
+        },
+        {
+          "q": "Most students recycle paper, ___ only a few recycle glass.",
+          "options": [
+            "because",
+            "while",
+            "so"
+          ],
+          "answer": 1,
+          "feedback": "While contrasts the two findings here.",
+          "ar": "تستخدم while هنا للمقارنة بين نتيجتين مختلفتين.",
+          "skill": "grammar",
+          "targetGrammar": "while"
         }
       ],
       "id": "FALAJ-EN-G8-U1-L9",
@@ -2801,6 +2919,19 @@ window.FalajCurriculum={
           "feedback": "Unless means if not; present simple follows unless here.",
           "ar": "تعني unless إذا لم، ويأتي بعدها المضارع البسيط هنا.",
           "skill": "grammar"
+        },
+        {
+          "q": "Unless it rains, we will go outside. This means ___.",
+          "options": [
+            "We will go outside if it does not rain.",
+            "We will go outside only if it rains.",
+            "We went outside yesterday."
+          ],
+          "answer": 0,
+          "feedback": "Unless means if not.",
+          "ar": "تعني unless إذا لم.",
+          "skill": "grammar",
+          "targetGrammar": "unless"
         }
       ],
       "id": "FALAJ-EN-G8-U3-L9",
@@ -2916,6 +3047,32 @@ window.FalajCurriculum={
           "feedback": "First conditional describes a possible future outcome.",
           "ar": "الشرط الأول يصف نتيجة مستقبلية محتملة.",
           "skill": "grammar"
+        },
+        {
+          "q": "If water reaches 0°C under normal conditions, it generally ___.",
+          "options": [
+            "froze yesterday",
+            "freezes",
+            "would have frozen"
+          ],
+          "answer": 1,
+          "feedback": "Use present simple in both clauses for a general fact.",
+          "ar": "نستخدم المضارع البسيط في الجملتين للتعبير عن حقيقة عامة.",
+          "skill": "grammar",
+          "targetGrammar": "Zero conditional"
+        },
+        {
+          "q": "If the shop closes early, we ___ there tomorrow instead.",
+          "options": [
+            "went",
+            "would have gone",
+            "will go"
+          ],
+          "answer": 2,
+          "feedback": "Use will + base verb for a possible future result.",
+          "ar": "نستخدم will والمصدر للتعبير عن نتيجة مستقبلية محتملة.",
+          "skill": "grammar",
+          "targetGrammar": "First conditional"
         }
       ],
       "id": "FALAJ-EN-G8-U3-L3",
@@ -3004,6 +3161,45 @@ window.FalajCurriculum={
           "feedback": "Never follows the verb be in this sentence.",
           "ar": "يأتي ظرف التكرار never بعد فعل be هنا.",
           "skill": "grammar"
+        },
+        {
+          "q": "My parents ___ coffee every morning.",
+          "options": [
+            "drinks",
+            "are drink",
+            "drink"
+          ],
+          "answer": 2,
+          "feedback": "Use the base verb with a plural subject in present simple.",
+          "ar": "نستخدم المصدر مع الفاعل الجمع في المضارع البسيط.",
+          "skill": "grammar",
+          "targetGrammar": "Present simple"
+        },
+        {
+          "q": "At the moment, I ___ for my English test.",
+          "options": [
+            "am revising",
+            "revise yesterday",
+            "revises"
+          ],
+          "answer": 0,
+          "feedback": "Am + -ing describes an activity in progress.",
+          "ar": "نستخدم am مع الفعل المنتهي بـ ing لوصف حدث جارٍ.",
+          "skill": "grammar",
+          "targetGrammar": "Present continuous"
+        },
+        {
+          "q": "Choose the normal word order.",
+          "options": [
+            "I go usually to school early.",
+            "I usually go to school early.",
+            "I go to usually school early."
+          ],
+          "answer": 1,
+          "feedback": "Frequency adverbs usually precede the main verb.",
+          "ar": "تأتي ظروف التكرار عادة قبل الفعل الرئيسي.",
+          "skill": "grammar",
+          "targetGrammar": "Adverbs of frequency"
         }
       ],
       "engines": [
@@ -3086,6 +3282,45 @@ window.FalajCurriculum={
           "feedback": "Yesterday calls for the past simple in this context.",
           "ar": "تدل yesterday هنا على الماضي البسيط.",
           "skill": "grammar"
+        },
+        {
+          "q": "We ___ the museum last Saturday.",
+          "options": [
+            "visit tomorrow",
+            "are visiting",
+            "visited"
+          ],
+          "answer": 2,
+          "feedback": "A completed event at a specified past time takes past simple.",
+          "ar": "نستخدم الماضي البسيط لحدث مكتمل في وقت ماضٍ محدد.",
+          "skill": "grammar",
+          "targetGrammar": "Past simple"
+        },
+        {
+          "q": "At eight yesterday evening, they ___ their homework.",
+          "options": [
+            "were doing",
+            "are doing",
+            "do"
+          ],
+          "answer": 0,
+          "feedback": "Were + -ing describes an ongoing past action.",
+          "ar": "نستخدم were مع الفعل المنتهي بـ ing لوصف حدث كان مستمرًا.",
+          "skill": "grammar",
+          "targetGrammar": "Past continuous"
+        },
+        {
+          "q": "She is interested in ___ new languages.",
+          "options": [
+            "learn",
+            "learning",
+            "to learn"
+          ],
+          "answer": 1,
+          "feedback": "A verb after the preposition in takes the -ing form.",
+          "ar": "يأتي الفعل بعد حرف الجر in بصيغة ing.",
+          "skill": "grammar",
+          "targetGrammar": "-ing form"
         }
       ],
       "engines": [
@@ -3170,6 +3405,84 @@ window.FalajCurriculum={
           "feedback": "Should is followed by a base verb.",
           "ar": "يأتي بعد should مصدر الفعل دون to.",
           "skill": "grammar"
+        },
+        {
+          "q": "The phone is ringing. I ___ answer it.",
+          "options": [
+            "answered",
+            "am answer",
+            "will"
+          ],
+          "answer": 2,
+          "feedback": "Will can express a spontaneous decision.",
+          "ar": "تستخدم will للتعبير عن قرار لحظي.",
+          "skill": "grammar",
+          "targetGrammar": "will"
+        },
+        {
+          "q": "I have decided to study medicine. I ___ apply next year.",
+          "options": [
+            "am going to",
+            "applied",
+            "going"
+          ],
+          "answer": 0,
+          "feedback": "Be going to expresses a prior intention.",
+          "ar": "تستخدم be going to للتعبير عن نية مسبقة.",
+          "skill": "grammar",
+          "targetGrammar": "be going to"
+        },
+        {
+          "q": "The appointment is confirmed. I ___ the dentist at ten tomorrow.",
+          "options": [
+            "met",
+            "am seeing",
+            "sees"
+          ],
+          "answer": 1,
+          "feedback": "Present continuous can describe a confirmed future arrangement.",
+          "ar": "يستخدم المضارع المستمر للترتيبات المستقبلية المؤكدة.",
+          "skill": "grammar",
+          "targetGrammar": "Present continuous for arrangements"
+        },
+        {
+          "q": "According to the schedule, the film ___ at six.",
+          "options": [
+            "starting",
+            "start",
+            "starts"
+          ],
+          "answer": 2,
+          "feedback": "Present simple describes a fixed schedule.",
+          "ar": "يستخدم المضارع البسيط للمواعيد الثابتة.",
+          "skill": "grammar",
+          "targetGrammar": "Present simple for timetables"
+        },
+        {
+          "q": "Why don't you ___ your teacher for help?",
+          "options": [
+            "ask",
+            "asking",
+            "to ask"
+          ],
+          "answer": 0,
+          "feedback": "Why don't you is followed by a base verb.",
+          "ar": "يأتي بعد Why don't you مصدر الفعل.",
+          "skill": "grammar",
+          "targetGrammar": "Advice and suggestions"
+        },
+        {
+          "q": "You could ___ a weekly revision plan.",
+          "options": [
+            "making",
+            "make",
+            "to make"
+          ],
+          "answer": 1,
+          "feedback": "Could is followed by a base verb.",
+          "ar": "يأتي بعد could مصدر الفعل دون to.",
+          "skill": "grammar",
+          "targetGrammar": "Advice and suggestions"
         }
       ],
       "engines": [
