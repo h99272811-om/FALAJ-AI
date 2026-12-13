@@ -5457,6 +5457,265 @@ window.FalajCurriculum={
         ]
       },
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-L2",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Listening 2 (True/False)",
+      "pages": "SAH September 2026, printed p.51",
+      "source": "Original supplementary listening task based on the September 2026 Student Assessment Handbook. Browser-generated speech is not an official or human recording.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify specific information in a two-speaker listening text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "The camping trip is on Saturday.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "feedback": "Maha says the trip is on Saturday.",
+          "ar": "تذكر مها أن الرحلة يوم السبت.",
+          "skill": "listening"
+        },
+        {
+          "q": "Salim has already bought a sleeping bag.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "feedback": "He bought a torch and still needs a sleeping bag.",
+          "ar": "اشترى مصباحًا ولا يزال بحاجة إلى كيس نوم.",
+          "skill": "listening"
+        },
+        {
+          "q": "The bus leaves at seven fifteen.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "feedback": "They meet at seven and leave fifteen minutes later.",
+          "ar": "يتجمعون الساعة السابعة وتغادر الحافلة بعد ربع ساعة.",
+          "skill": "listening"
+        },
+        {
+          "q": "The students will go mountain biking.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 1,
+          "feedback": "The wet trail means they will take a guided walk instead.",
+          "ar": "سيذهبون للمشي مع مرشد بدلًا من ركوب الدراجات.",
+          "skill": "listening"
+        },
+        {
+          "q": "The students must stay away from the animals.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "feedback": "Maha tells Salim to keep a distance from wildlife.",
+          "ar": "تطلب مها المحافظة على مسافة آمنة من الحيوانات.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Hi Salim. Are you ready for our school camping trip on Saturday?\nAlmost. I bought a new torch yesterday, but I still need a sleeping bag. Did the teacher give us a list of things to bring?\nYes. We need warm clothes, drinking water and a reusable food container. We must not bring disposable plastic cups.\nThat's a good idea. What time are we meeting at school?\nAt seven in the morning. The bus leaves fifteen minutes later. Remember to eat breakfast before you arrive.\nWill we go mountain biking when we get there?\nNo. The instructor changed the plan because the cycling trail is wet. We are going on a guided walk instead.\nThat sounds fun. Shall we take photographs of the wildlife?\nOf course, but we must keep our distance from the animals. We will also collect any litter we find along the path.\nGreat. I'll borrow my brother's sleeping bag tonight and check my equipment before I go to bed.",
+        "turns": [
+          {
+            "speaker": "Maha",
+            "text": "Hi Salim. Are you ready for our school camping trip on Saturday?"
+          },
+          {
+            "speaker": "Salim",
+            "text": "Almost. I bought a new torch yesterday, but I still need a sleeping bag. Did the teacher give us a list of things to bring?"
+          },
+          {
+            "speaker": "Maha",
+            "text": "Yes. We need warm clothes, drinking water and a reusable food container. We must not bring disposable plastic cups."
+          },
+          {
+            "speaker": "Salim",
+            "text": "That's a good idea. What time are we meeting at school?"
+          },
+          {
+            "speaker": "Maha",
+            "text": "At seven in the morning. The bus leaves fifteen minutes later. Remember to eat breakfast before you arrive."
+          },
+          {
+            "speaker": "Salim",
+            "text": "Will we go mountain biking when we get there?"
+          },
+          {
+            "speaker": "Maha",
+            "text": "No. The instructor changed the plan because the cycling trail is wet. We are going on a guided walk instead."
+          },
+          {
+            "speaker": "Salim",
+            "text": "That sounds fun. Shall we take photographs of the wildlife?"
+          },
+          {
+            "speaker": "Maha",
+            "text": "Of course, but we must keep our distance from the animals. We will also collect any litter we find along the path."
+          },
+          {
+            "speaker": "Salim",
+            "text": "Great. I'll borrow my brother's sleeping bag tonight and check my equipment before I go to bed."
+          }
+        ],
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "examComponent": "L2",
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-L2",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Listening 2 (Interview MCQ)",
+      "pages": "SAH September 2026, printed p.53",
+      "source": "Original supplementary listening task based on the September 2026 Student Assessment Handbook. Browser-generated speech is not an official or human recording.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify specific information in a two-speaker listening text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Why did the team start the project?",
+          "options": [
+            "To organise revision materials",
+            "To replace teachers",
+            "To sell computers"
+          ],
+          "answer": 0,
+          "feedback": "Classmates had too many notes and needed manageable tasks.",
+          "ar": "احتاج الطلبة إلى تنظيم مواد المراجعة.",
+          "skill": "listening"
+        },
+        {
+          "q": "How many students were in the team?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 2,
+          "feedback": "Aisha says there were four students.",
+          "ar": "تذكر عائشة أن الفريق يتكون من أربعة طلاب.",
+          "skill": "listening"
+        },
+        {
+          "q": "What was the biggest initial problem?",
+          "options": [
+            "The screens were too small",
+            "The tool required constant internet access",
+            "There were no questions"
+          ],
+          "answer": 1,
+          "feedback": "The tool originally required an internet connection.",
+          "ar": "كان التطبيق يحتاج إلى اتصال دائم بالإنترنت.",
+          "skill": "listening"
+        },
+        {
+          "q": "How long did classmates try the tool?",
+          "options": [
+            "One day",
+            "One week",
+            "One month"
+          ],
+          "answer": 1,
+          "feedback": "Ten classmates tried it for a week.",
+          "ar": "جرّب عشرة طلاب الأداة لمدة أسبوع.",
+          "skill": "listening"
+        },
+        {
+          "q": "What will the team improve next?",
+          "options": [
+            "The price",
+            "The school radio",
+            "The feedback"
+          ],
+          "answer": 2,
+          "feedback": "The team plans to improve explanations.",
+          "ar": "يخطط الفريق لتحسين تعليلات الإجابات.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Welcome to our school radio programme. Today, we're talking to Aisha, a student who helped design a digital study tool. What inspired your team to start the project?\nWe noticed that some classmates found revision difficult because they had too many notes and did not know where to begin. We wanted to organise the materials into small, manageable tasks.\nDid you design the application on your own?\nNo, there were four of us. One student designed the screens, another wrote practice questions, and two of us tested the activities. Our English teacher helped us check the language.\nWhat was the biggest problem during the project?\nAt first, the application required a permanent internet connection. Some students could not use it at home. We decided to make the revision activities available offline, and we also prepared printed versions.\nHow did you find out whether the tool was useful?\nWe invited ten classmates to try it for a week. They completed a short quiz before and after practising. We also asked them which activities were clear and which needed improvement.\nAnd what are you planning to do next?\nWe are going to improve the feedback. We want learners to understand why an answer is wrong, not just see a score. We will ask our teacher to review the new explanations before sharing them.",
+        "turns": [
+          {
+            "speaker": "Interviewer",
+            "text": "Welcome to our school radio programme. Today, we're talking to Aisha, a student who helped design a digital study tool. What inspired your team to start the project?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We noticed that some classmates found revision difficult because they had too many notes and did not know where to begin. We wanted to organise the materials into small, manageable tasks."
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "Did you design the application on your own?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "No, there were four of us. One student designed the screens, another wrote practice questions, and two of us tested the activities. Our English teacher helped us check the language."
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "What was the biggest problem during the project?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "At first, the application required a permanent internet connection. Some students could not use it at home. We decided to make the revision activities available offline, and we also prepared printed versions."
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "How did you find out whether the tool was useful?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We invited ten classmates to try it for a week. They completed a short quiz before and after practising. We also asked them which activities were clear and which needed improvement."
+          },
+          {
+            "speaker": "Interviewer",
+            "text": "And what are you planning to do next?"
+          },
+          {
+            "speaker": "Aisha",
+            "text": "We are going to improve the feedback. We want learners to understand why an answer is wrong, not just see a score. We will ask our teacher to review the new explanations before sharing them."
+          }
+        ],
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "examComponent": "L2",
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
