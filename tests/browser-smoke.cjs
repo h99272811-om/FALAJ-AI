@@ -284,6 +284,18 @@ const assert = require('node:assert/strict');
  const downloaded=page.waitForEvent('download');await page.locator('#export').click();const file=await downloaded;assert.match(file.suggestedFilename(),/falaj-exam-review-grade/);
  console.log('Grade '+grade+' all seven exam components, pending writing marks, session reload and report export passed');
  }
+ for(const grade of [8,9]){
+ await page.goto(base+'production-centre.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-GV');
+ for(const kind of ['plan','worksheet','cards','quiz','slides','activity']){
+ await page.locator('#kind').selectOption(kind);await page.locator('#build').click();assert.equal(await page.locator('#preview').isVisible(),true);
+ for(const [button,ext] of [['docx','docx'],['pptx','pptx'],['scorm','zip'],['json','json'],['html','html']]){
+ const event=page.waitForEvent('download');await page.locator('#'+button).click();const f=await event;assert.ok(f.suggestedFilename().endsWith('.'+ext));const path=await f.path(),buf=require('node:fs').readFileSync(path);assert.ok(buf.length>100);
+ if(['docx','pptx','zip'].includes(ext)){assert.equal(buf.readUInt32LE(0),0x04034b50);const entries={};let p=0;while(buf.readUInt32LE(p)===0x04034b50){const size=buf.readUInt32LE(p+18),nl=buf.readUInt16LE(p+26),xl=buf.readUInt16LE(p+28),name=buf.subarray(p+30,p+30+nl).toString();entries[name]=buf.subarray(p+30+nl+xl,p+30+nl+xl+size).toString();p+=30+nl+xl+size}assert.equal(buf.readUInt32LE(p),0x02014b50);assert.ok(entries[ext==='docx'?'word/document.xml':ext==='pptx'?'ppt/presentation.xml':'imsmanifest.xml']);for(const [name,value] of Object.entries(entries)){if(name.endsWith('.xml')||name.endsWith('.rels'))assert.equal(await page.evaluate(s=>!new DOMParser().parseFromString(s,'application/xml').querySelector('parsererror'),value),true)}}
+ if(ext==='json')assert.equal(Object.hasOwn(JSON.parse(buf.toString()),'keys'),false);
+ }
+ }
+ console.log('Grade '+grade+' six production types and five downloadable formats passed');
+ }
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
