@@ -3041,6 +3041,216 @@ window.FalajCurriculum={
         "publisher"
       ],
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-SPEAKING-PRACTICE",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Protect an endangered animal – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Explain an action plan to protect an endangered animal."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Explain an action plan to protect an endangered animal.",
+        "ar": "اتفق مع زميلك على حيوان مهدد بالخطر، واشرح المشكلة واقترح إجراءين لحمايته.",
+        "support": "We must protect ___. It is at risk because ___. We should ___.",
+        "core": "Explain a threat, propose two actions, and respond to one question.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-SPEAKING-PRACTICE",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Plan a camping trip – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Agree on a safe camping plan with a partner."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Agree on a safe camping plan with a partner.",
+        "ar": "ناقش مكان التخييم والمعدات والطقس، واتفق مع زميلك على خطة آمنة.",
+        "support": "I'd rather ___. We need ___. What do you think?",
+        "core": "Explain your preference, suggest equipment, and agree on a plan.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-SPEAKING-PRACTICE",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Shopping role-play – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/158/show/176 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Ask a shop assistant to exchange an item politely."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Ask a shop assistant to exchange an item politely.",
+        "ar": "مثّل حوارًا بين زبون ومساعد متجر لاستبدال سلعة، مع توضيح المشكلة.",
+        "support": "Excuse me. I'd like to exchange ___. Do you have ___?",
+        "core": "Explain the problem, ask a polite question, and agree on a solution.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-SPEAKING-PRACTICE",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Introduce yourself – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Give personal information and explain your interests."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Give personal information and explain your interests.",
+        "ar": "عرّف بنفسك دون ذكر بيانات خاصة، وتحدث عن اهتمامين مع بيان السبب.",
+        "support": "I usually ___. I enjoy ___ because ___. At the moment, I'm ___.",
+        "core": "Describe two interests, give reasons, and ask your partner a question.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-SPEAKING-PRACTICE",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": null,
+      "title": "Describe a scene – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Describe an imagined scene at a school language club in an organised way."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Describe an imagined scene at a school language club in an organised way.",
+        "ar": "تخيل مشهدًا لنادي اللغة في المدرسة. صف المكان والأشخاص وما يفعلونه، ثم اذكر استنتاجًا مع سبب.",
+        "support": "In the foreground, ___. In the background, ___. They might be ___ because ___.",
+        "core": "Describe the setting and actions, organise details, and support one inference.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-SPEAKING-PRACTICE",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": null,
+      "title": "Discuss technology – speaking practice",
+      "pages": "Unit scope; exact lesson page pending",
+      "source": "https://home.moe.gov.om/ar/manaheg/180/show/196 | Original supplementary oral task, not an official speaking test.",
+      "grounding": "primary_source_unit_scope",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Exchange opinions on using technology for learning."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "speaking": {
+        "prompt": "Exchange opinions on using technology for learning.",
+        "ar": "ناقش مع زميلك استخدام التقنية للتعلم. قدم رأيك وسببًا ورد على رأيه بأدب.",
+        "support": "In my opinion, ___. I agree because ___. However, ___.",
+        "core": "State an opinion, justify it, respond politely and suggest an alternative.",
+        "stretch": "Repeat with a new example, add a reason and answer an unexpected follow-up question.",
+        "criteria": [
+          "Completes the communicative task.",
+          "Uses understandable English.",
+          "Organises ideas and gives relevant details.",
+          "Responds to a partner or follow-up question."
+        ],
+        "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
+      },
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
