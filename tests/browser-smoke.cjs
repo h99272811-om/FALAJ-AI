@@ -4,7 +4,8 @@ const assert = require('node:assert/strict');
  const browser=await chromium.launch({headless:true});
  try{
  for(const mobile of [false,true]){
- const context=await browser.newContext(mobile?{viewport:{width:390,height:844},isMobile:true,hasTouch:true}:{viewport:{width:1280,height:800}});
+ const contextOptions=mobile?{viewport:{width:390,height:844},isMobile:true,hasTouch:true}:{viewport:{width:1280,height:800}};
+ const context=await browser.newContext(contextOptions);
  const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
  const base='http://127.0.0.1:8000/';
  await page.goto(base+'curriculum-browser.html');
@@ -141,7 +142,12 @@ const assert = require('node:assert/strict');
  await page.goto(base+'curriculum-browser.html');
  await page.locator('#course').selectOption('en'+grade+'a');
  await page.locator('#lesson').selectOption('FALAJ-EN-G'+grade+'-EXAM-R1');
- await page.locator('a[href^="curriculum-assessment.html?"]').click();
+ const readingUrl=base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-R1';
+ await Promise.all([
+  page.waitForURL(readingUrl,{waitUntil:'load'}),
+  page.locator('a[href^="curriculum-assessment.html?"]').click()
+ ]);
+ await page.locator('#exam-answer-0').waitFor({state:'visible'});
  const t=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson.examTask);
  assert.equal(await page.locator('#items select').count(),grade===8?5:4);
  assert.equal(await page.locator('.exam-choices li').count(),grade===8?6:5);
@@ -285,8 +291,12 @@ const assert = require('node:assert/strict');
  console.log('Grade '+grade+' all seven exam components, pending writing marks, session reload and report export passed');
  }
  for(const grade of [8,9]){
- await page.goto(base+'production-centre.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-GV');
  for(const kind of ['plan','worksheet','cards','quiz','slides','activity']){
+ // New browser context per user download batch. Chrome limits repeated downloads in one context.
+ const exportContext=await browser.newContext({...contextOptions,acceptDownloads:true});
+ try{
+ const page=await exportContext.newPage();
+ page.on('pageerror',e=>errors.push(e.message));
  await page.goto(base+'production-centre.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-GV');
  await page.locator('#kind').selectOption(kind);await page.locator('#build').click();assert.equal(await page.locator('#preview').isVisible(),true);
  for(const [button,ext] of [['docx','docx'],['pptx','pptx'],['scorm','zip'],['json','json'],['html','html']]){
@@ -294,13 +304,39 @@ const assert = require('node:assert/strict');
  if(['docx','pptx','zip'].includes(ext)){assert.equal(buf.readUInt32LE(0),0x04034b50);const entries={};let p=0;while(buf.readUInt32LE(p)===0x04034b50){const size=buf.readUInt32LE(p+18),nl=buf.readUInt16LE(p+26),xl=buf.readUInt16LE(p+28),name=buf.subarray(p+30,p+30+nl).toString();entries[name]=buf.subarray(p+30+nl+xl,p+30+nl+xl+size).toString();p+=30+nl+xl+size}assert.equal(buf.readUInt32LE(p),0x02014b50);assert.ok(entries[ext==='docx'?'word/document.xml':ext==='pptx'?'ppt/presentation.xml':'imsmanifest.xml']);for(const [name,value] of Object.entries(entries)){if(name.endsWith('.xml')||name.endsWith('.rels'))assert.equal(await page.evaluate(s=>!new DOMParser().parseFromString(s,'application/xml').querySelector('parsererror'),value),true)}}
  if(ext==='zip'){
  const entries={};let p=0;while(buf.readUInt32LE(p)===0x04034b50){const n=buf.readUInt16LE(p+26),x=buf.readUInt16LE(p+28),size=buf.readUInt32LE(p+18);entries[buf.subarray(p+30,p+30+n).toString()]=buf.subarray(p+30+n+x,p+30+n+x+size).toString();p+=30+n+x+size}
- const player=await context.newPage();await player.addInitScript(()=>{window.calls=[];window.API={LMSInitialize(){calls.push('init');return 'true'},LMSGetValue(){return 'not attempted'},LMSSetValue(k,v){calls.push([k,v]);return 'true'},LMSCommit(){calls.push('commit');return 'true'},LMSFinish(){calls.push('finish');return 'true'}}});await player.route('http://127.0.0.1:8000/__scorm_test__',route=>route.fulfill({contentType:'text/html',body:entries['index.html']}));await player.goto('http://127.0.0.1:8000/__scorm_test__');await player.locator('#done').click();assert.match(await player.locator('#status').innerText(),/Write your response first/);await player.locator('#response').fill('Independent practice');await player.locator('#done').click();assert.match(await player.locator('#status').innerText(),/Completion saved/);assert.deepEqual(await player.evaluate(()=>window.calls),['init',['cmi.core.lesson_status','incomplete'],['cmi.core.lesson_status','completed'],'commit']);await player.close();
+ const player=await exportContext.newPage();await player.addInitScript(()=>{window.calls=[];window.API={LMSInitialize(){calls.push('init');return 'true'},LMSGetValue(){return 'not attempted'},LMSSetValue(k,v){calls.push([k,v]);return 'true'},LMSCommit(){calls.push('commit');return 'true'},LMSFinish(){calls.push('finish');return 'true'}}});await player.route('http://127.0.0.1:8000/__scorm_test__',route=>route.fulfill({contentType:'text/html',body:entries['index.html']}));await player.goto('http://127.0.0.1:8000/__scorm_test__');await player.locator('#done').click();assert.match(await player.locator('#status').innerText(),/Write your response first/);await player.locator('#response').fill('Independent practice');await player.locator('#done').click();assert.match(await player.locator('#status').innerText(),/Completion saved/);assert.deepEqual(await player.evaluate(()=>window.calls),['init',['cmi.core.lesson_status','incomplete'],['cmi.core.lesson_status','completed'],'commit']);await player.close();
  }
  if(ext==='json')assert.equal(Object.hasOwn(JSON.parse(buf.toString()),'keys'),false);
+ if(process.env.FALAJ_EXPORT_DIR&&!mobile&&['docx','pptx','zip'].includes(ext))await f.saveAs(require('node:path').join(process.env.FALAJ_EXPORT_DIR,f.suggestedFilename()));
  }
+ }finally{await exportContext.close()}
  }
  console.log('Grade '+grade+' six production types and five downloadable formats passed');
  }
+ await page.goto(base+'production-centre.html?curriculum=FALAJ-EN-G8-EXAM-L2');
+ await page.locator('#kind').selectOption('worksheet');
+ await page.locator('#build').click();
+ assert.match(await page.locator('#preview').innerText(),/Teacher-led listening/);
+ assert.match(await page.locator('#keys').textContent(),/Listening script/);
+ assert.equal(await page.locator('#sendPublisher').isDisabled(),true);
+ await page.locator('#edit').click();
+ await page.locator('#fields textarea').first().fill('Reviewed listening worksheet');
+ await page.locator('#apply').click();
+ assert.match(await page.locator('#preview').innerText(),/Reviewed listening worksheet/);
+ assert.equal(await page.locator('#sendPublisher').isDisabled(),true);
+ await page.locator('#reviewed').check();
+ await Promise.all([page.waitForURL('**/lesson-to-noor.html?*'),page.locator('#sendPublisher').click()]);
+ await page.waitForFunction(()=>document.querySelector('#files').files.length===3);
+ const staged=await page.locator('#files').evaluate(async el=>Promise.all([...el.files].map(async f=>[f.name,await f.text()])));
+ assert.deepEqual(staged.map(([name])=>name.split('.').pop()),['docx','pptx','zip']);
+ for(const [,bytes] of staged){assert.match(bytes,/Reviewed listening worksheet/);assert.doesNotMatch(bytes,/Listening script — read twice|Hi Salim\. Are you ready/)}
+ await page.locator('#build').click();
+ await page.locator('#save').waitFor({state:'visible'});
+ await page.waitForFunction(()=>!document.querySelector('#save').disabled);
+ assert.equal(await page.locator('#directSend').isDisabled(),true);
+ await page.reload();
+ assert.equal(await page.locator('#files').evaluate(el=>el.files.length),0);
+ console.log('Edited resource reached publisher locally with three student files and no live send');
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
