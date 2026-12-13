@@ -198,6 +198,34 @@ const assert = require('node:assert/strict');
  assert.ok((await page.locator('#result').innerText()).startsWith('0 / 10'));
  console.log('Grade '+grade+' cloze completion, score, feedback and retry passed');
  }
+ await page.addInitScript(()=>{window.testSpeech=[];window.failTurn=false;Object.defineProperty(window,'speechSynthesis',{configurable:true,value:{getVoices(){return [{name:'Test A',lang:'en-GB'},{name:'Test B',lang:'en-GB'}]},speak(u){window.testSpeech.push({text:u.text,voice:u.voice?.name});setTimeout(()=>{if(window.failTurn){window.failTurn=false;u.onerror?.()}else u.onend?.()},5)},cancel(){}}})});
+ for(const grade of [8,9]){
+ await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-L2');
+ const task=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
+ assert.equal(await page.locator('#items article').count(),5);
+ for(const [i,q] of task.questions.entries())await page.locator('input[name=q'+i+'][value="'+q.answer+'"]').check();
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ await page.evaluate(()=>window.failTurn=true);
+ await page.locator('#listen').click();
+ await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('تعذر'));
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ assert.equal(await page.locator('#listen').isDisabled(),false);
+ await page.evaluate(()=>window.testSpeech=[]);
+ await page.locator('#listen').click();
+ await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('1 / 2'));
+ const played=await page.evaluate(()=>window.testSpeech);
+ assert.deepEqual(played.map(x=>x.text),task.audio.turns.map(x=>x.text));
+ assert.equal(new Set(played.map(x=>x.voice)).size,2);
+ await page.locator('#listen').click();
+ await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('2 / 2'));
+ assert.equal(await page.locator('#listen').isDisabled(),true);
+ await page.locator('#check').click();
+ assert.ok((await page.locator('#result').innerText()).startsWith('5 / 5'));
+ await page.locator('#retry').click();
+ assert.equal(await page.locator('#listen').isDisabled(),false);
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ console.log('Grade '+grade+' dialogue turn order, simulated voices, failure recovery and scoring passed');
+ }
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
