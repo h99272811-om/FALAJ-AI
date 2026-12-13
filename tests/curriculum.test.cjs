@@ -90,4 +90,5 @@ for(const c of d.courses)for(const part of ['L1','L2']){
  if(part==='L1'){check(a.numberedTexts===true&&a.turns.length===5,'numbered texts');for(const t of a.turns)check(within(t.text,b.words),'individual listening word range')}
  else check(within(a.turns.map(t=>t.text).join(' '),b.words),'dialogue or interview word range');
 }
+for(const c of d.courses)for(const part of ['W1','W2']){const l=api.get('FALAJ-EN-G'+c.grade+'-EXAM-'+part).lesson,t=l.examTask,b=c.examBlueprint.components.find(x=>x.id===part);check(t.format===b.format&&t.minimumWords===b.minimumWords&&t.marks===5&&t.review==='teacher','writing exam specification');check(t.rubric.levels.length===5&&t.rubric.levels.every((v,i)=>v.score===i+1&&v.en.trim()&&v.ar.trim()),'writing rubric levels');check(!!api.available(l.id,'assessment'),'writing assessment available');if(t.chart)check(t.chart.values.reduce((n,v)=>n+v[1],0)===t.chart.total,'survey totals')}
 console.log(checks+' curriculum checks passed');
