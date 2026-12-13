@@ -59,4 +59,22 @@ for(const c of d.courses)for(const u of [1,2,3]){
  check(ls.some(l=>l.master),c.id+' U'+u+' writing');
 }
 for(const c of d.courses){const b=c.examBlueprint,n=c.grade===8;check(b.source.edition==='September 2026'&&b.source.printedPage===(n?51:53),'handbook provenance');check(b.durationMinutes===120&&b.totalMarks===40,'exam timing and marks');check(b.components.length===7&&b.components.reduce((s,x)=>s+x.marks,0)===40,'exam sections');const get=id=>b.components.find(x=>x.id===id);check(get('R1').options===(n?6:5)&&get('R1').items===(n?5:4),'matching specification');check(get('R2').items===(n?5:6)&&get('R2').format==='short_answer','reading response format');check(get('GV').options===(n?3:4)&&get('GV').items===10,'cloze specification');check(get('W1').format===(n?'survey_report':'narrative'),'writing genre');check(['W1','W2'].every(id=>get(id).minimumWords===(n?80:100)&&get(id).review==='teacher'),'writing assessment boundary');check(get('L2').format===(n?'true_false':'mcq')&&get('L1').plays===2&&get('L2').plays===2,'listening specification');check(b.status==='reference_verified_implementation_partial','no premature exam approval')}
+const wc=s=>s.trim().split(/\s+/).length,within=(s,range)=>wc(s)>=range[0]&&wc(s)<=range[1];
+for(const c of d.courses){
+ for(const part of ['R1','R2']){
+ const l=api.get('FALAJ-EN-G'+c.grade+'-EXAM-'+part).lesson,t=l.examTask,b=c.examBlueprint.components.find(x=>x.id===part);
+ check(t.format===b.format&&l.status==='teacher_review_required','reading format and review boundary');
+ check(!!api.available(l.id,'assessment'),'reading assessment available');
+ if(part==='R1'){
+ check(t.prompts.length===b.items&&t.choices.length===b.options,'matching item count');
+ check(t.answers.length===b.items&&new Set(t.answers).size===b.items&&t.answers.every(a=>Number.isInteger(a)&&a>=0&&a<t.choices.length),'matching answer validity');
+ check(t.feedback.length===b.items&&t.ar.length===b.items,'matching feedback');
+ for(const [i,p] of t.prompts.entries())check(c.grade===8?within(p+' '+t.choices[t.answers[i]],b.words.combinedPair):within(p,b.words.people),'matching prompt length');
+ if(c.grade===9)for(const o of t.choices)check(within(o,b.words.choices),'matching option length');
+ }else{
+ check(t.items.length===b.items&&within(t.passage,b.words),'short answer length and count');
+ for(const item of t.items)check(item.q.trim()&&item.answers.length>=2&&item.answers.every(a=>typeof a==='string'&&a.trim())&&item.ar.trim(),'short answer alternatives and feedback');
+ }
+ }
+}
 console.log(checks+' curriculum checks passed');
