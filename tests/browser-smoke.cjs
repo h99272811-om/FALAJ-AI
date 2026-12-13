@@ -177,6 +177,27 @@ const assert = require('node:assert/strict');
  assert.ok((await page.locator('#result').innerText()).startsWith(u.items.length+' / '+u.items.length));
  console.log('Grade '+grade+' matching and short-answer review, normalization, scoring and retry passed');
  }
+ for(const grade of [8,9]){
+ await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-GV');
+ const t=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson.examTask);
+ assert.equal(await page.locator('.gap-marker').count(),10);
+ assert.equal(await page.locator('#items input[type=radio]').count(),grade===8?30:40);
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ for(const [i,q] of t.items.entries())await page.locator('input[name=cloze'+i+'][value="'+q.answer+'"]').check();
+ assert.equal(await page.locator('#check').isDisabled(),false);
+ await page.locator('#check').click();
+ assert.ok((await page.locator('#result').innerText()).startsWith('10 / 10'));
+ assert.equal(await page.locator('.feedback').count(),10);
+ assert.equal(await page.locator('#cloze-gap-0').innerText(),t.items[0].options[t.items[0].answer]);
+ await page.locator('#retry').click();
+ assert.equal(await page.locator('#items input:checked').count(),0);
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ assert.match(await page.locator('#cloze-gap-0').innerText(),/_____/);
+ for(const [i,q] of t.items.entries())await page.locator('input[name=cloze'+i+'][value="'+((q.answer+1)%q.options.length)+'"]').check();
+ await page.locator('#check').click();
+ assert.ok((await page.locator('#result').innerText()).startsWith('0 / 10'));
+ console.log('Grade '+grade+' cloze completion, score, feedback and retry passed');
+ }
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
