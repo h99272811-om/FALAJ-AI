@@ -1507,6 +1507,118 @@ window.FalajCurriculum={
           "feedback": "The passage explicitly says she recorded with permission.",
           "ar": "يذكر النص صراحة أنها سجلت بعد الحصول على الإذن.",
           "skill": "reading"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: To a small degree.",
+          "options": [
+            "slightly",
+            "realised",
+            "allowed me",
+            "alive"
+          ],
+          "answer": 0,
+          "feedback": "slightly — To a small degree.",
+          "ar": "slightly تعني: قليلاً.",
+          "skill": "vocabulary",
+          "targetVocabulary": "slightly"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Happened or took place.",
+          "options": [
+            "allowed me",
+            "discovered",
+            "at risk",
+            "occurred"
+          ],
+          "answer": 3,
+          "feedback": "occurred — Happened or took place.",
+          "ar": "occurred تعني: حدث.",
+          "skill": "vocabulary",
+          "targetVocabulary": "occurred"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Became aware of or understood something.",
+          "options": [
+            "discovered",
+            "alive",
+            "realised",
+            "original"
+          ],
+          "answer": 2,
+          "feedback": "realised — Became aware of or understood something.",
+          "ar": "realised تعني: أدرك.",
+          "skill": "vocabulary",
+          "targetVocabulary": "realised"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Gave me permission or made it possible for me.",
+          "options": [
+            "alive",
+            "allowed me",
+            "at risk",
+            "slightly"
+          ],
+          "answer": 1,
+          "feedback": "allowed me — Gave me permission or made it possible for me.",
+          "ar": "allowed me تعني: سمح لي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "allowed me"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Found out something previously unknown.",
+          "options": [
+            "at risk",
+            "discovered",
+            "original",
+            "occurred"
+          ],
+          "answer": 1,
+          "feedback": "discovered — Found out something previously unknown.",
+          "ar": "discovered تعني: اكتشف.",
+          "skill": "vocabulary",
+          "targetVocabulary": "discovered"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Living, not dead.",
+          "options": [
+            "alive",
+            "original",
+            "slightly",
+            "realised"
+          ],
+          "answer": 0,
+          "feedback": "alive — Living, not dead.",
+          "ar": "alive تعني: حي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "alive"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: In danger of harm or loss.",
+          "options": [
+            "slightly",
+            "occurred",
+            "allowed me",
+            "at risk"
+          ],
+          "answer": 3,
+          "feedback": "at risk — In danger of harm or loss.",
+          "ar": "at risk تعني: معرض للخطر.",
+          "skill": "vocabulary",
+          "targetVocabulary": "at risk"
+        },
+        {
+          "q": "Choose the expression that matches the meaning: Existing from the beginning, rather than a later copy.",
+          "options": [
+            "occurred",
+            "realised",
+            "original",
+            "discovered"
+          ],
+          "answer": 2,
+          "feedback": "original — Existing from the beginning, rather than a later copy.",
+          "ar": "original تعني: أصلي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "original"
         }
       ],
       "engines": [
