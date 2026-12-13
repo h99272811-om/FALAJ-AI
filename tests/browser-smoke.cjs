@@ -226,6 +226,37 @@ const assert = require('node:assert/strict');
  assert.equal(await page.locator('#check').isDisabled(),true);
  console.log('Grade '+grade+' dialogue turn order, simulated voices, failure recovery and scoring passed');
  }
+ for(const grade of [8,9]){
+ await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-L1');
+ const task=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
+ assert.equal(await page.locator('.picture-options').count(),5);
+ assert.equal(await page.locator('.picture-options img').count(),15);
+ await page.waitForFunction(()=>[...document.querySelectorAll('.picture-options img')].every(i=>i.complete&&i.naturalWidth>0));
+ assert.equal(await page.locator('.picture-options img').evaluateAll(imgs=>imgs.every(i=>i.src.startsWith('data:image/svg+xml')&&i.alt.length>0)),true);
+ for(const [i,q] of task.questions.entries()){
+ const row=page.locator('.picture-options').nth(i);
+ assert.equal(await row.locator('img').count(),3);
+ assert.equal(new Set(await row.locator('img').evaluateAll(imgs=>imgs.map(i=>i.src))).size,3);
+ await row.locator('img').nth(q.answer).click();
+ assert.equal(await row.locator('input').nth(q.answer).isChecked(),true);
+ }
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ await page.locator('#listen').click();
+ await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('1 / 2'));
+ const played=await page.evaluate(()=>window.testSpeech.map(x=>x.text));
+ assert.deepEqual(played,task.audio.turns.map((t,i)=>'Number '+(i+1)+'. '+t.text));
+ await page.locator('#listen').click();
+ await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('2 / 2'));
+ assert.equal(await page.locator('#listen').isDisabled(),true);
+ await page.locator('#check').click();
+ assert.ok((await page.locator('#result').innerText()).startsWith('5 / 5'));
+ assert.equal(await page.locator('.feedback').count(),5);
+ await page.locator('#retry').click();
+ assert.equal(await page.locator('#items input:checked').count(),0);
+ assert.equal(await page.locator('#check').isDisabled(),true);
+ assert.equal(await page.locator('#listen').isDisabled(),false);
+ console.log('Grade '+grade+' picture loading, image selection, numbered playback and retry passed');
+ }
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
