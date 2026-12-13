@@ -78,4 +78,16 @@ for(const c of d.courses){
  }
 }
 for(const c of d.courses){const l=api.get('FALAJ-EN-G'+c.grade+'-EXAM-GV').lesson,t=l.examTask,b=c.examBlueprint.components.find(x=>x.id==='GV');check(t.format===b.format&&t.items.length===10&&t.segments.length===11,'cloze structure');check(!!api.available(l.id,'assessment'),'cloze available');const full=t.segments.map((s,i)=>s+(i<t.items.length?t.items[i].options[t.items[i].answer]:'')).join('');check(within(full,b.words),'cloze restored word count');for(const q of t.items){check(q.options.length===b.options&&new Set(q.options).size===b.options,'cloze options');check(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options.length&&q.options.every(o=>wc(o)===1),'cloze single-word answer');check(q.feedback.trim()&&q.ar.trim(),'cloze bilingual feedback')}}
+const pictureCode=read('curriculum-assessment.html').match(/function pictureSource\(key\)\{const shapes=(\{[^\n]+?\});if\(/);
+check(!!pictureCode,'local picture map');const pictureMap=JSON.parse(pictureCode[1]);
+for(const c of d.courses)for(const part of ['L1','L2']){
+ const l=api.get('FALAJ-EN-G'+c.grade+'-EXAM-'+part).lesson,b=c.examBlueprint.components.find(x=>x.id===part),a=l.audio;
+ check(l.examComponent===part&&l.questions.length===b.items,'listening section count');
+ check(a.maxPlays===b.plays&&a.turns.map(t=>t.text).join('\n')===a.script,'listening script consistency');
+ check(new Set(a.turns.map(t=>t.speaker)).size===b.speakers,'listening speaker count');
+ check(api.questions(l.id,'assessment').length===b.items,'listening assessment availability');
+ for(const q of l.questions){check(q.options.length===b.options,'listening options');if(part==='L1')check(q.pictures.length===3&&new Set(q.pictures).size===3&&q.pictures.every(p=>Object.prototype.hasOwnProperty.call(pictureMap,p)),'picture references')}
+ if(part==='L1'){check(a.numberedTexts===true&&a.turns.length===5,'numbered texts');for(const t of a.turns)check(within(t.text,b.words),'individual listening word range')}
+ else check(within(a.turns.map(t=>t.text).join(' '),b.words),'dialogue or interview word range');
+}
 console.log(checks+' curriculum checks passed');
