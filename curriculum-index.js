@@ -4888,6 +4888,283 @@ window.FalajCurriculum={
         "assessment": "Teacher or peer formative observation; no automatic pronunciation score."
       },
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-R1",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Reading 1 (Matching)",
+      "pages": "SAH September 2026, printed p.51",
+      "source": "Original supplementary practice based on the exam format in the Student Assessment Handbook, September 2026; not an official examination.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Practise the specified reading response format."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "matching",
+        "part": "R1",
+        "prompts": [
+          "Our school club decided to reduce plastic waste after a beach visit. Members wanted to start with a change that every student could make during the school day.",
+          "Salim wanted to join an adventure activity during the weekend. He was a beginner and had never ridden a mountain bike, so he asked the centre for advice.",
+          "Huda bought a jacket online for a family trip. When the parcel arrived, she discovered that the size was wrong, although the colour was exactly right.",
+          "The class collected information about how pupils travelled to school. They wanted to present the findings clearly at the next assembly rather than simply read every answer aloud.",
+          "A group planned to go camping on Friday, but their teacher checked the forecast and noticed that strong winds were expected throughout the afternoon."
+        ],
+        "choices": [
+          "She contacted the shop assistant and arranged to exchange it for a larger jacket at no extra cost.",
+          "They postponed the trip until conditions improved and used the extra time to prepare their equipment and safety plan.",
+          "They encouraged everyone to bring a reusable bottle instead of buying drinks in disposable plastic containers.",
+          "The students chose a different topic because they wanted to prepare a presentation about the history of their town.",
+          "The instructor recommended a short guided walk on an easy trail before trying any more demanding activities.",
+          "They organised the results in a chart and compared the most common and least common methods of transport."
+        ],
+        "answers": [
+          2,
+          4,
+          0,
+          5,
+          1
+        ],
+        "feedback": [
+          "The reusable bottle follows the aim of reducing plastic waste.",
+          "The guided walk is appropriate for a beginner.",
+          "The exchange resolves the incorrect size.",
+          "The chart presents the survey findings.",
+          "Postponing responds to the unsafe forecast."
+        ],
+        "ar": [
+          "إعادة استخدام الزجاجة تقلل النفايات البلاستيكية.",
+          "المشي مع مرشد يناسب المبتدئ.",
+          "الاستبدال يحل مشكلة المقاس.",
+          "الرسم البياني يعرض نتائج الاستبيان.",
+          "التأجيل يستجيب لتوقعات الطقس."
+        ]
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-R1",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Reading 1 (Matching)",
+      "pages": "SAH September 2026, printed p.53",
+      "source": "Original supplementary practice based on the exam format in the Student Assessment Handbook, September 2026; not an official examination.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Practise the specified reading response format."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "matching",
+        "part": "R1",
+        "prompts": [
+          "Amal enjoys meeting people from other countries. She wants to practise speaking English in a friendly setting, learn about different traditions and ask questions without having to prepare a formal presentation.",
+          "Yusuf is interested in technology and wants to learn how to make a simple digital product. He prefers practical teamwork and would like feedback from someone who has experience designing applications.",
+          "Mariam likes creative writing but sometimes finds it difficult to organise events in a story. She wants a quiet activity where she can develop ideas and revise a short narrative with guidance.",
+          "Bilal enjoys outdoor activities and is concerned about the environment. He wants to work with other volunteers on a practical project that benefits his local community and helps him understand environmental problems."
+        ],
+        "choices": [
+          "Creative Writing Workshop: Participants begin by exploring a character and an interesting setting. A tutor helps them plan a sequence of events, develop a believable problem and write an effective ending. The group then spends time revising individual drafts and sharing constructive feedback in a calm classroom environment.",
+          "Community Beach Project: Volunteers meet a local environmental group to collect litter and record the types of waste found. They discuss what causes the problem and suggest ways to reduce it. The activity includes outdoor teamwork and a short report on how the project could benefit nearby residents.",
+          "Language Exchange Club: Members take part in informal conversations about everyday life, hobbies and cultural traditions. They work in small groups, ask each other questions and learn useful expressions. There are no speeches or formal presentations, and volunteers help new members feel comfortable when they try speaking another language.",
+          "Digital Design Lab: Small teams plan a simple application that solves an everyday problem. A mentor introduces basic design principles and helps each team build a working prototype. Participants test their ideas, explain their decisions and receive practical feedback before improving the product during the final part of the workshop.",
+          "Independent Fitness Challenge: Participants follow an individual exercise programme and record their progress over several weeks. The focus is on personal fitness goals, regular practice and healthy routines. Although a coach explains the exercises at the beginning, most sessions are completed alone and do not involve group projects or creative tasks."
+        ],
+        "answers": [
+          2,
+          3,
+          0,
+          1
+        ],
+        "feedback": [
+          "Informal language exchange meets Amal's needs.",
+          "The design lab provides practical teamwork and mentoring.",
+          "The workshop supports narrative planning and revision.",
+          "The beach project combines outdoor volunteering and environmental learning."
+        ],
+        "ar": [
+          "نادي تبادل اللغة يلبي احتياجات أمل.",
+          "مختبر التصميم يوفر العمل الجماعي والإرشاد.",
+          "ورشة الكتابة تدعم تخطيط القصة ومراجعتها.",
+          "مشروع الشاطئ يجمع التطوع وحماية البيئة."
+        ]
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-R2",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Reading 2 (Short answers)",
+      "pages": "SAH September 2026, printed p.51",
+      "source": "Original supplementary practice based on the exam format in the Student Assessment Handbook, September 2026; not an official examination.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Practise the specified reading response format."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "short_answer",
+        "part": "R2",
+        "passage": "Last Saturday, Hamad and his classmates joined a school trip to a mountain activity centre. They had planned to go cycling, but their teacher received a message from the centre early that morning. Heavy rain during the night had damaged part of the cycling trail. Instead of cancelling the visit, the instructor offered the students a guided walk through a nearby valley.\n\nBefore leaving the centre, the students checked their shoes and filled their water bottles. The instructor explained that they should stay together and never leave the marked path. At first, Hamad felt disappointed because he had been looking forward to cycling. However, as the group walked beside a stream, he noticed several birds that he had never seen before. He stopped to take photographs while the instructor explained how the animals depended on the valley's natural environment.\n\nNear the end of the walk, the group found some empty plastic bottles beside the path. They collected the rubbish and took it back to the centre for recycling. Hamad realised that an unexpected change could lead to a useful experience. When he returned home, he wrote a short report about the trip and suggested that his school organise another visit. He also decided to bring a reusable bottle on future trips.",
+        "items": [
+          {
+            "q": "What had damaged the cycling trail?",
+            "answers": [
+              "heavy rain",
+              "heavy rain during the night",
+              "rain",
+              "rain during the night"
+            ],
+            "ar": "تسببت الأمطار الغزيرة في إتلاف المسار."
+          },
+          {
+            "q": "What alternative activity did the instructor offer?",
+            "answers": [
+              "a guided walk",
+              "a guided walk through a nearby valley",
+              "guided walk"
+            ],
+            "ar": "اقترح المدرب المشي مع مرشد."
+          },
+          {
+            "q": "Why did Hamad feel disappointed at first?",
+            "answers": [
+              "he had been looking forward to cycling",
+              "he wanted to go cycling",
+              "he could not go cycling"
+            ],
+            "ar": "كان يتطلع إلى ركوب الدراجة."
+          },
+          {
+            "q": "What did the students find beside the path?",
+            "answers": [
+              "empty plastic bottles",
+              "some empty plastic bottles",
+              "plastic bottles"
+            ],
+            "ar": "وجدوا زجاجات بلاستيكية فارغة."
+          },
+          {
+            "q": "What did Hamad decide to bring on future trips?",
+            "answers": [
+              "a reusable bottle",
+              "reusable bottle",
+              "a reusable water bottle"
+            ],
+            "ar": "قرر إحضار زجاجة قابلة لإعادة الاستخدام."
+          }
+        ]
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-R2",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Reading 2 (Short answers)",
+      "pages": "SAH September 2026, printed p.53",
+      "source": "Original supplementary practice based on the exam format in the Student Assessment Handbook, September 2026; not an official examination.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Practise the specified reading response format."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "examTask": {
+        "format": "short_answer",
+        "part": "R2",
+        "passage": "Many schools are considering how digital tools can improve learning. In my view, technology is most useful when it supports a clear educational purpose rather than simply replacing traditional materials. A well-designed application can help students practise a skill, receive feedback and work at a suitable pace. However, a device does not automatically make a lesson effective.\n\nOne advantage of digital resources is that they can offer different levels of support. For example, a learner who struggles with vocabulary might receive short definitions and additional practice, while a more confident learner can attempt a challenging task. This makes it easier for teachers to respond to different needs. Interactive quizzes can also help learners identify errors before a formal assessment.\n\nThere are disadvantages to consider. Notifications and unrelated websites can distract students, especially when the task has no clear structure. Some families may have limited internet access, and not every learner has a suitable device at home. Schools should therefore avoid making essential learning depend entirely on online access. Printed alternatives and offline activities remain important.\n\nAnother issue is the quality of feedback. A computer can usually check a simple multiple-choice answer quickly, but evaluating an original story or an oral presentation requires more careful judgement. Teachers can recognise creativity, explain weaknesses and help learners improve their ideas. Digital feedback should support that professional judgement, not replace it.\n\nOverall, I believe a balanced approach offers the greatest benefits. Schools should choose technology according to the learning objective, provide accessible alternatives and review whether students are actually making progress. The aim should be better learning, not simply more screen time.",
+        "items": [
+          {
+            "q": "When does the writer think technology is most useful?",
+            "answers": [
+              "when it supports a clear educational purpose",
+              "when it supports a clear learning objective",
+              "when it supports a clear educational purpose rather than simply replacing traditional materials"
+            ],
+            "ar": "عندما تخدم هدفًا تعليميًا واضحًا."
+          },
+          {
+            "q": "What might a learner who struggles with vocabulary receive?",
+            "answers": [
+              "short definitions and additional practice",
+              "definitions and additional practice",
+              "short definitions and extra practice"
+            ],
+            "ar": "تعريفات قصيرة وتدريب إضافي."
+          },
+          {
+            "q": "What two things can distract students?",
+            "answers": [
+              "notifications and unrelated websites",
+              "unrelated websites and notifications"
+            ],
+            "ar": "الإشعارات والمواقع غير المرتبطة بالمهمة."
+          },
+          {
+            "q": "Why should schools provide alternatives to online learning?",
+            "answers": [
+              "some families may have limited internet access",
+              "not every learner has a suitable device at home",
+              "some families may have limited internet access and not every learner has a suitable device at home",
+              "limited internet access or lack of suitable devices"
+            ],
+            "ar": "لأن بعض الأسر لا تتوفر لديها شبكة إنترنت أو أجهزة مناسبة."
+          },
+          {
+            "q": "Which two examples of tasks require more careful judgement?",
+            "answers": [
+              "an original story and an oral presentation",
+              "an oral presentation and an original story",
+              "a story and an oral presentation"
+            ],
+            "ar": "القصة الأصلية والعرض الشفهي."
+          },
+          {
+            "q": "What does the writer recommend that schools review?",
+            "answers": [
+              "whether students are actually making progress",
+              "whether students are making progress",
+              "student progress"
+            ],
+            "ar": "مراجعة تقدم الطلبة الفعلي."
+          }
+        ]
+      },
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
