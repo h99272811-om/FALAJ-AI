@@ -941,6 +941,174 @@ window.FalajCurriculum={
           "feedback": "Use rather ... than ... to compare preferences.",
           "skill": "grammar",
           "ar": "نستخدم than للمقارنة بين تفضيلين."
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Climbing natural rock faces or artificial climbing walls.",
+          "options": [
+            "surfboarding",
+            "mountain biking",
+            "rock climbing",
+            "water skiing"
+          ],
+          "answer": 2,
+          "feedback": "rock climbing — Climbing natural rock faces or artificial climbing walls.",
+          "ar": "rock climbing تعني: تسلق الصخور.",
+          "skill": "vocabulary",
+          "targetVocabulary": "rock climbing"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Travelling on the back of a horse.",
+          "options": [
+            "diving",
+            "horse riding",
+            "caving",
+            "paragliding"
+          ],
+          "answer": 1,
+          "feedback": "horse riding — Travelling on the back of a horse.",
+          "ar": "horse riding تعني: ركوب الخيل.",
+          "skill": "vocabulary",
+          "targetVocabulary": "horse riding"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Competing in races using motor vehicles.",
+          "options": [
+            "motor racing",
+            "sandboarding",
+            "abseiling",
+            "rock climbing"
+          ],
+          "answer": 0,
+          "feedback": "motor racing — Competing in races using motor vehicles.",
+          "ar": "motor racing تعني: سباق المركبات.",
+          "skill": "vocabulary",
+          "targetVocabulary": "motor racing"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Racing small, low vehicles on a track.",
+          "options": [
+            "mountain biking",
+            "water skiing",
+            "horse riding",
+            "go-karting"
+          ],
+          "answer": 3,
+          "feedback": "go-karting — Racing small, low vehicles on a track.",
+          "ar": "go-karting تعني: سباق سيارات الكارت الصغيرة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "go-karting"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Riding ocean waves while standing on a board.",
+          "options": [
+            "caving",
+            "paragliding",
+            "motor racing",
+            "surfboarding"
+          ],
+          "answer": 3,
+          "feedback": "surfboarding — Riding ocean waves while standing on a board.",
+          "ar": "surfboarding تعني: ركوب الأمواج على لوح.",
+          "skill": "vocabulary",
+          "targetVocabulary": "surfboarding"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Going underwater to explore.",
+          "options": [
+            "abseiling",
+            "rock climbing",
+            "diving",
+            "go-karting"
+          ],
+          "answer": 2,
+          "feedback": "diving — Going underwater to explore.",
+          "ar": "diving تعني: الغوص.",
+          "skill": "vocabulary",
+          "targetVocabulary": "diving"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Sliding down sand dunes on a board.",
+          "options": [
+            "water skiing",
+            "sandboarding",
+            "horse riding",
+            "surfboarding"
+          ],
+          "answer": 1,
+          "feedback": "sandboarding — Sliding down sand dunes on a board.",
+          "ar": "sandboarding تعني: التزلج على الرمال.",
+          "skill": "vocabulary",
+          "targetVocabulary": "sandboarding"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Riding a bicycle on rough off-road trails.",
+          "options": [
+            "mountain biking",
+            "paragliding",
+            "motor racing",
+            "diving"
+          ],
+          "answer": 0,
+          "feedback": "mountain biking — Riding a bicycle on rough off-road trails.",
+          "ar": "mountain biking تعني: ركوب الدراجات الجبلية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "mountain biking"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Exploring underground caves.",
+          "options": [
+            "caving",
+            "rock climbing",
+            "go-karting",
+            "sandboarding"
+          ],
+          "answer": 0,
+          "feedback": "caving — Exploring underground caves.",
+          "ar": "caving تعني: استكشاف الكهوف.",
+          "skill": "vocabulary",
+          "targetVocabulary": "caving"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Descending a rock face using a rope.",
+          "options": [
+            "horse riding",
+            "surfboarding",
+            "mountain biking",
+            "abseiling"
+          ],
+          "answer": 3,
+          "feedback": "abseiling — Descending a rock face using a rope.",
+          "ar": "abseiling تعني: النزول بالحبل.",
+          "skill": "vocabulary",
+          "targetVocabulary": "abseiling"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Gliding across water on skis while being pulled by a boat.",
+          "options": [
+            "motor racing",
+            "diving",
+            "water skiing",
+            "caving"
+          ],
+          "answer": 2,
+          "feedback": "water skiing — Gliding across water on skis while being pulled by a boat.",
+          "ar": "water skiing تعني: التزلج المائي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "water skiing"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Flying through the air using a fabric wing without an engine.",
+          "options": [
+            "go-karting",
+            "paragliding",
+            "sandboarding",
+            "abseiling"
+          ],
+          "answer": 1,
+          "feedback": "paragliding — Flying through the air using a fabric wing without an engine.",
+          "ar": "paragliding تعني: الطيران الشراعي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "paragliding"
         }
       ],
       "engines": [
@@ -1039,6 +1207,174 @@ window.FalajCurriculum={
           "feedback": "Recycling makes use of used materials.",
           "ar": "إعادة التدوير تعني الاستفادة من المواد المستعملة.",
           "skill": "vocabulary"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Keep nature clean and safe from harm.",
+          "options": [
+            "protect the environment",
+            "switch off lights",
+            "pollution",
+            "use renewable energy"
+          ],
+          "answer": 0,
+          "feedback": "protect the environment — Keep nature clean and safe from harm.",
+          "ar": "protect the environment تعني: حماية البيئة من الضرر.",
+          "skill": "vocabulary",
+          "targetVocabulary": "protect the environment"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Long-term changes in weather patterns.",
+          "options": [
+            "waste energy",
+            "destroy the rainforests",
+            "global warming",
+            "climate change"
+          ],
+          "answer": 3,
+          "feedback": "climate change — Long-term changes in weather patterns.",
+          "ar": "climate change تعني: تغير المناخ على المدى الطويل.",
+          "skill": "vocabulary",
+          "targetVocabulary": "climate change"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Use less water by closing the tap.",
+          "options": [
+            "recycle",
+            "pick up rubbish",
+            "save water",
+            "protect the environment"
+          ],
+          "answer": 2,
+          "feedback": "save water — Use less water by closing the tap.",
+          "ar": "save water تعني: ترشيد استهلاك الماء.",
+          "skill": "vocabulary",
+          "targetVocabulary": "save water"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Put young trees into the ground.",
+          "options": [
+            "pollution",
+            "plant trees",
+            "use renewable energy",
+            "climate change"
+          ],
+          "answer": 1,
+          "feedback": "plant trees — Put young trees into the ground.",
+          "ar": "plant trees تعني: غرس الأشجار.",
+          "skill": "vocabulary",
+          "targetVocabulary": "plant trees"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Stop lamps from using electricity when leaving a room.",
+          "options": [
+            "destroy the rainforests",
+            "switch off lights",
+            "global warming",
+            "save water"
+          ],
+          "answer": 1,
+          "feedback": "switch off lights — Stop lamps from using electricity when leaving a room.",
+          "ar": "switch off lights تعني: إطفاء المصابيح.",
+          "skill": "vocabulary",
+          "targetVocabulary": "switch off lights"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Use electricity unnecessarily.",
+          "options": [
+            "waste energy",
+            "pick up rubbish",
+            "protect the environment",
+            "plant trees"
+          ],
+          "answer": 0,
+          "feedback": "waste energy — Use electricity unnecessarily.",
+          "ar": "waste energy تعني: هدر الطاقة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "waste energy"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Process used materials so they can be used again.",
+          "options": [
+            "use renewable energy",
+            "climate change",
+            "switch off lights",
+            "recycle"
+          ],
+          "answer": 3,
+          "feedback": "recycle — Process used materials so they can be used again.",
+          "ar": "recycle تعني: إعادة تدوير المواد.",
+          "skill": "vocabulary",
+          "targetVocabulary": "recycle"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Harmful substances in air, water or land.",
+          "options": [
+            "global warming",
+            "save water",
+            "pollution",
+            "waste energy"
+          ],
+          "answer": 2,
+          "feedback": "pollution — Harmful substances in air, water or land.",
+          "ar": "pollution تعني: التلوث.",
+          "skill": "vocabulary",
+          "targetVocabulary": "pollution"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Remove or ruin large areas of tropical forest.",
+          "options": [
+            "protect the environment",
+            "plant trees",
+            "destroy the rainforests",
+            "recycle"
+          ],
+          "answer": 2,
+          "feedback": "destroy the rainforests — Remove or ruin large areas of tropical forest.",
+          "ar": "destroy the rainforests تعني: تدمير الغابات المطيرة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "destroy the rainforests"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Collect litter from the ground.",
+          "options": [
+            "climate change",
+            "pick up rubbish",
+            "switch off lights",
+            "pollution"
+          ],
+          "answer": 1,
+          "feedback": "pick up rubbish — Collect litter from the ground.",
+          "ar": "pick up rubbish تعني: التقاط النفايات.",
+          "skill": "vocabulary",
+          "targetVocabulary": "pick up rubbish"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Get energy from sources such as sunlight and wind.",
+          "options": [
+            "use renewable energy",
+            "save water",
+            "waste energy",
+            "destroy the rainforests"
+          ],
+          "answer": 0,
+          "feedback": "use renewable energy — Get energy from sources such as sunlight and wind.",
+          "ar": "use renewable energy تعني: استخدام الطاقة المتجددة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "use renewable energy"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A long-term rise in Earth's average temperature.",
+          "options": [
+            "plant trees",
+            "recycle",
+            "pick up rubbish",
+            "global warming"
+          ],
+          "answer": 3,
+          "feedback": "global warming — A long-term rise in Earth's average temperature.",
+          "ar": "global warming تعني: الاحتباس الحراري.",
+          "skill": "vocabulary",
+          "targetVocabulary": "global warming"
         }
       ],
       "engines": [
@@ -1280,6 +1616,174 @@ window.FalajCurriculum={
           "feedback": "Exchange means replace one item with another.",
           "ar": "الاستبدال يعني تبديل سلعة بأخرى.",
           "skill": "vocabulary"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Available at a reduced price.",
+          "options": [
+            "on sale",
+            "get a refund",
+            "bank card",
+            "receipt"
+          ],
+          "answer": 0,
+          "feedback": "on sale — Available at a reduced price.",
+          "ar": "on sale تعني: معروض بسعر مخفض.",
+          "skill": "vocabulary",
+          "targetVocabulary": "on sale"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A line of people waiting for their turn.",
+          "options": [
+            "exchange",
+            "customer",
+            "online shopping",
+            "queue"
+          ],
+          "answer": 3,
+          "feedback": "queue — A line of people waiting for their turn.",
+          "ar": "queue تعني: طابور.",
+          "skill": "vocabulary",
+          "targetVocabulary": "queue"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The place or machine where a shop takes payments.",
+          "options": [
+            "shop assistant",
+            "second-hand",
+            "till",
+            "on sale"
+          ],
+          "answer": 2,
+          "feedback": "till — The place or machine where a shop takes payments.",
+          "ar": "till تعني: صندوق الدفع.",
+          "skill": "vocabulary",
+          "targetVocabulary": "till"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Make a payment by tapping a card or device near a reader.",
+          "options": [
+            "bank card",
+            "pay with contactless",
+            "receipt",
+            "queue"
+          ],
+          "answer": 1,
+          "feedback": "pay with contactless — Make a payment by tapping a card or device near a reader.",
+          "ar": "pay with contactless تعني: الدفع دون تلامس.",
+          "skill": "vocabulary",
+          "targetVocabulary": "pay with contactless"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Receive your money back after returning a purchase.",
+          "options": [
+            "customer",
+            "get a refund",
+            "online shopping",
+            "till"
+          ],
+          "answer": 1,
+          "feedback": "get a refund — Receive your money back after returning a purchase.",
+          "ar": "get a refund تعني: استرداد المبلغ.",
+          "skill": "vocabulary",
+          "targetVocabulary": "get a refund"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Replace a purchased item with another one.",
+          "options": [
+            "exchange",
+            "second-hand",
+            "on sale",
+            "pay with contactless"
+          ],
+          "answer": 0,
+          "feedback": "exchange — Replace a purchased item with another one.",
+          "ar": "exchange تعني: استبدال سلعة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "exchange"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A person who helps people buy things in a shop.",
+          "options": [
+            "receipt",
+            "queue",
+            "get a refund",
+            "shop assistant"
+          ],
+          "answer": 3,
+          "feedback": "shop assistant — A person who helps people buy things in a shop.",
+          "ar": "shop assistant تعني: مساعد متجر.",
+          "skill": "vocabulary",
+          "targetVocabulary": "shop assistant"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A plastic card issued by a bank for payments or cash withdrawals.",
+          "options": [
+            "online shopping",
+            "till",
+            "bank card",
+            "exchange"
+          ],
+          "answer": 2,
+          "feedback": "bank card — A plastic card issued by a bank for payments or cash withdrawals.",
+          "ar": "bank card تعني: بطاقة مصرفية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "bank card"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A person who buys goods or services.",
+          "options": [
+            "on sale",
+            "pay with contactless",
+            "customer",
+            "shop assistant"
+          ],
+          "answer": 2,
+          "feedback": "customer — A person who buys goods or services.",
+          "ar": "customer تعني: زبون.",
+          "skill": "vocabulary",
+          "targetVocabulary": "customer"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Previously owned or used by another person.",
+          "options": [
+            "queue",
+            "second-hand",
+            "get a refund",
+            "bank card"
+          ],
+          "answer": 1,
+          "feedback": "second-hand — Previously owned or used by another person.",
+          "ar": "second-hand تعني: مستعمل.",
+          "skill": "vocabulary",
+          "targetVocabulary": "second-hand"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A document showing that a payment was made.",
+          "options": [
+            "receipt",
+            "till",
+            "exchange",
+            "customer"
+          ],
+          "answer": 0,
+          "feedback": "receipt — A document showing that a payment was made.",
+          "ar": "receipt تعني: إيصال.",
+          "skill": "vocabulary",
+          "targetVocabulary": "receipt"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Buying products through the internet.",
+          "options": [
+            "pay with contactless",
+            "shop assistant",
+            "second-hand",
+            "online shopping"
+          ],
+          "answer": 3,
+          "feedback": "online shopping — Buying products through the internet.",
+          "ar": "online shopping تعني: التسوق عبر الإنترنت.",
+          "skill": "vocabulary",
+          "targetVocabulary": "online shopping"
         }
       ],
       "course": "en8a",
@@ -1356,6 +1860,174 @@ window.FalajCurriculum={
           "feedback": "Donating means giving to a charitable cause.",
           "ar": "التبرع للجمعية الخيرية يعني تقديم المساعدة.",
           "skill": "vocabulary"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Travel beyond Earth's atmosphere.",
+          "options": [
+            "have a lot of money",
+            "go into space",
+            "pass exams",
+            "be invisible"
+          ],
+          "answer": 1,
+          "feedback": "go into space — Travel beyond Earth's atmosphere.",
+          "ar": "go into space تعني: الذهاب إلى الفضاء.",
+          "skill": "vocabulary",
+          "targetVocabulary": "go into space"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Take charge of managing a school.",
+          "options": [
+            "become a school principal",
+            "have a wish",
+            "be an inventor",
+            "win a cup"
+          ],
+          "answer": 0,
+          "feedback": "become a school principal — Take charge of managing a school.",
+          "ar": "become a school principal تعني: أن يصبح مدير مدرسة.",
+          "skill": "vocabulary",
+          "targetVocabulary": "become a school principal"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Visit many different countries.",
+          "options": [
+            "travel back in time",
+            "become a book or film character",
+            "go into space",
+            "travel the world"
+          ],
+          "answer": 3,
+          "feedback": "travel the world — Visit many different countries.",
+          "ar": "travel the world تعني: السفر حول العالم.",
+          "skill": "vocabulary",
+          "targetVocabulary": "travel the world"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Give money to an organisation that helps people in need.",
+          "options": [
+            "pass exams",
+            "be invisible",
+            "donate to a charity",
+            "become a school principal"
+          ],
+          "answer": 2,
+          "feedback": "donate to a charity — Give money to an organisation that helps people in need.",
+          "ar": "donate to a charity تعني: التبرع لجمعية خيرية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "donate to a charity"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Possess a large amount of money.",
+          "options": [
+            "be an inventor",
+            "win a cup",
+            "have a lot of money",
+            "travel the world"
+          ],
+          "answer": 2,
+          "feedback": "have a lot of money — Possess a large amount of money.",
+          "ar": "have a lot of money تعني: امتلاك الكثير من المال.",
+          "skill": "vocabulary",
+          "targetVocabulary": "have a lot of money"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Want something to happen as a personal desire.",
+          "options": [
+            "become a book or film character",
+            "have a wish",
+            "go into space",
+            "donate to a charity"
+          ],
+          "answer": 1,
+          "feedback": "have a wish — Want something to happen as a personal desire.",
+          "ar": "have a wish تعني: امتلاك أمنية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "have a wish"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Imagine returning to an earlier period in history.",
+          "options": [
+            "travel back in time",
+            "be invisible",
+            "become a school principal",
+            "have a lot of money"
+          ],
+          "answer": 0,
+          "feedback": "travel back in time — Imagine returning to an earlier period in history.",
+          "ar": "travel back in time تعني: العودة بالزمن إلى الماضي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "travel back in time"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Achieve the required results in tests.",
+          "options": [
+            "win a cup",
+            "travel the world",
+            "have a wish",
+            "pass exams"
+          ],
+          "answer": 3,
+          "feedback": "pass exams — Achieve the required results in tests.",
+          "ar": "pass exams تعني: اجتياز الامتحانات.",
+          "skill": "vocabulary",
+          "targetVocabulary": "pass exams"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Become someone who creates new devices or ideas.",
+          "options": [
+            "go into space",
+            "donate to a charity",
+            "travel back in time",
+            "be an inventor"
+          ],
+          "answer": 3,
+          "feedback": "be an inventor — Become someone who creates new devices or ideas.",
+          "ar": "be an inventor تعني: أن يصبح مخترعًا.",
+          "skill": "vocabulary",
+          "targetVocabulary": "be an inventor"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Take the role of a fictional person from a novel or movie.",
+          "options": [
+            "become a school principal",
+            "have a lot of money",
+            "become a book or film character",
+            "pass exams"
+          ],
+          "answer": 2,
+          "feedback": "become a book or film character — Take the role of a fictional person from a novel or movie.",
+          "ar": "become a book or film character تعني: أن يصبح شخصية من كتاب أو فيلم.",
+          "skill": "vocabulary",
+          "targetVocabulary": "become a book or film character"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Become impossible to see.",
+          "options": [
+            "travel the world",
+            "be invisible",
+            "have a wish",
+            "be an inventor"
+          ],
+          "answer": 1,
+          "feedback": "be invisible — Become impossible to see.",
+          "ar": "be invisible تعني: أن يصبح غير مرئي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "be invisible"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Receive a trophy for winning a competition.",
+          "options": [
+            "win a cup",
+            "donate to a charity",
+            "travel back in time",
+            "become a book or film character"
+          ],
+          "answer": 0,
+          "feedback": "win a cup — Receive a trophy for winning a competition.",
+          "ar": "win a cup تعني: الفوز بكأس.",
+          "skill": "vocabulary",
+          "targetVocabulary": "win a cup"
         }
       ],
       "course": "en8a",
@@ -1434,6 +2106,174 @@ window.FalajCurriculum={
           "feedback": "Reported questions use statement word order.",
           "ar": "السؤال المنقول يستخدم ترتيب الجملة الخبرية.",
           "skill": "grammar"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A large rotating tropical storm with powerful winds.",
+          "options": [
+            "heatwave",
+            "cyclone",
+            "volcano",
+            "hailstorm"
+          ],
+          "answer": 1,
+          "feedback": "cyclone — A large rotating tropical storm with powerful winds.",
+          "ar": "cyclone تعني: إعصار مداري.",
+          "skill": "vocabulary",
+          "targetVocabulary": "cyclone"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A narrow rotating column of air reaching the ground.",
+          "options": [
+            "tornado",
+            "drought",
+            "tsunami",
+            "snowstorm"
+          ],
+          "answer": 0,
+          "feedback": "tornado — A narrow rotating column of air reaching the ground.",
+          "ar": "tornado تعني: إعصار قمعي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "tornado"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Flashes in the sky accompanied by loud sounds.",
+          "options": [
+            "forest fire",
+            "flood",
+            "cyclone",
+            "thunder and lightning"
+          ],
+          "answer": 3,
+          "feedback": "thunder and lightning — Flashes in the sky accompanied by loud sounds.",
+          "ar": "thunder and lightning تعني: الرعد والبرق.",
+          "skill": "vocabulary",
+          "targetVocabulary": "thunder and lightning"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Strong winds carrying large amounts of sand.",
+          "options": [
+            "volcano",
+            "hailstorm",
+            "sandstorm",
+            "tornado"
+          ],
+          "answer": 2,
+          "feedback": "sandstorm — Strong winds carrying large amounts of sand.",
+          "ar": "sandstorm تعني: عاصفة رملية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "sandstorm"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Several days of unusually high temperatures.",
+          "options": [
+            "tsunami",
+            "snowstorm",
+            "heatwave",
+            "thunder and lightning"
+          ],
+          "answer": 2,
+          "feedback": "heatwave — Several days of unusually high temperatures.",
+          "ar": "heatwave تعني: موجة حر.",
+          "skill": "vocabulary",
+          "targetVocabulary": "heatwave"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A prolonged period of unusually low rainfall.",
+          "options": [
+            "flood",
+            "drought",
+            "cyclone",
+            "sandstorm"
+          ],
+          "answer": 1,
+          "feedback": "drought — A prolonged period of unusually low rainfall.",
+          "ar": "drought تعني: جفاف.",
+          "skill": "vocabulary",
+          "targetVocabulary": "drought"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: An uncontrolled fire burning trees in a wooded area.",
+          "options": [
+            "forest fire",
+            "hailstorm",
+            "tornado",
+            "heatwave"
+          ],
+          "answer": 0,
+          "feedback": "forest fire — An uncontrolled fire burning trees in a wooded area.",
+          "ar": "forest fire تعني: حريق غابات.",
+          "skill": "vocabulary",
+          "targetVocabulary": "forest fire"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A mountain or opening that can release lava.",
+          "options": [
+            "snowstorm",
+            "thunder and lightning",
+            "drought",
+            "volcano"
+          ],
+          "answer": 3,
+          "feedback": "volcano — A mountain or opening that can release lava.",
+          "ar": "volcano تعني: بركان.",
+          "skill": "vocabulary",
+          "targetVocabulary": "volcano"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A series of large sea waves often caused by an underwater earthquake.",
+          "options": [
+            "cyclone",
+            "sandstorm",
+            "forest fire",
+            "tsunami"
+          ],
+          "answer": 3,
+          "feedback": "tsunami — A series of large sea waves often caused by an underwater earthquake.",
+          "ar": "tsunami تعني: تسونامي.",
+          "skill": "vocabulary",
+          "targetVocabulary": "tsunami"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Water covering land that is normally dry.",
+          "options": [
+            "tornado",
+            "heatwave",
+            "flood",
+            "volcano"
+          ],
+          "answer": 2,
+          "feedback": "flood — Water covering land that is normally dry.",
+          "ar": "flood تعني: فيضان.",
+          "skill": "vocabulary",
+          "targetVocabulary": "flood"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A storm in which balls of ice fall from the sky.",
+          "options": [
+            "thunder and lightning",
+            "hailstorm",
+            "drought",
+            "tsunami"
+          ],
+          "answer": 1,
+          "feedback": "hailstorm — A storm in which balls of ice fall from the sky.",
+          "ar": "hailstorm تعني: عاصفة بَرَد.",
+          "skill": "vocabulary",
+          "targetVocabulary": "hailstorm"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A storm with heavy snowfall.",
+          "options": [
+            "snowstorm",
+            "sandstorm",
+            "forest fire",
+            "flood"
+          ],
+          "answer": 0,
+          "feedback": "snowstorm — A storm with heavy snowfall.",
+          "ar": "snowstorm تعني: عاصفة ثلجية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "snowstorm"
         }
       ],
       "id": "FALAJ-EN-G8-U1-SCOPE",
@@ -1517,6 +2357,174 @@ window.FalajCurriculum={
           "feedback": "Past perfect shows the earlier past action.",
           "ar": "الماضي التام يبين الحدث الأسبق.",
           "skill": "grammar"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The compass direction opposite south.",
+          "options": [
+            "sunrise",
+            "field",
+            "tide",
+            "north"
+          ],
+          "answer": 3,
+          "feedback": "north — The compass direction opposite south.",
+          "ar": "north تعني: الشمال.",
+          "skill": "vocabulary",
+          "targetVocabulary": "north"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The compass direction opposite north.",
+          "options": [
+            "sunset",
+            "valley",
+            "south",
+            "bay"
+          ],
+          "answer": 2,
+          "feedback": "south — The compass direction opposite north.",
+          "ar": "south تعني: الجنوب.",
+          "skill": "vocabulary",
+          "targetVocabulary": "south"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The direction in which the sun generally rises.",
+          "options": [
+            "wood",
+            "east",
+            "scenery",
+            "north"
+          ],
+          "answer": 1,
+          "feedback": "east — The direction in which the sun generally rises.",
+          "ar": "east تعني: الشرق.",
+          "skill": "vocabulary",
+          "targetVocabulary": "east"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The direction in which the sun generally sets.",
+          "options": [
+            "west",
+            "field",
+            "tide",
+            "south"
+          ],
+          "answer": 0,
+          "feedback": "west — The direction in which the sun generally sets.",
+          "ar": "west تعني: الغرب.",
+          "skill": "vocabulary",
+          "targetVocabulary": "west"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The time when the sun appears above the horizon in the morning.",
+          "options": [
+            "sunrise",
+            "valley",
+            "bay",
+            "east"
+          ],
+          "answer": 0,
+          "feedback": "sunrise — The time when the sun appears above the horizon in the morning.",
+          "ar": "sunrise تعني: شروق الشمس.",
+          "skill": "vocabulary",
+          "targetVocabulary": "sunrise"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The time when the sun disappears below the horizon in the evening.",
+          "options": [
+            "scenery",
+            "north",
+            "west",
+            "sunset"
+          ],
+          "answer": 3,
+          "feedback": "sunset — The time when the sun disappears below the horizon in the evening.",
+          "ar": "sunset تعني: غروب الشمس.",
+          "skill": "vocabulary",
+          "targetVocabulary": "sunset"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: A small area of land covered with trees.",
+          "options": [
+            "tide",
+            "south",
+            "wood",
+            "sunrise"
+          ],
+          "answer": 2,
+          "feedback": "wood — A small area of land covered with trees.",
+          "ar": "wood تعني: أرض صغيرة تغطيها الأشجار.",
+          "skill": "vocabulary",
+          "targetVocabulary": "wood"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: An open area of land often used for growing crops.",
+          "options": [
+            "bay",
+            "field",
+            "east",
+            "sunset"
+          ],
+          "answer": 1,
+          "feedback": "field — An open area of land often used for growing crops.",
+          "ar": "field تعني: حقل.",
+          "skill": "vocabulary",
+          "targetVocabulary": "field"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: Low land between hills or mountains.",
+          "options": [
+            "north",
+            "valley",
+            "west",
+            "wood"
+          ],
+          "answer": 1,
+          "feedback": "valley — Low land between hills or mountains.",
+          "ar": "valley تعني: وادٍ.",
+          "skill": "vocabulary",
+          "targetVocabulary": "valley"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The natural views of an area.",
+          "options": [
+            "scenery",
+            "south",
+            "sunrise",
+            "field"
+          ],
+          "answer": 0,
+          "feedback": "scenery — The natural views of an area.",
+          "ar": "scenery تعني: المناظر الطبيعية.",
+          "skill": "vocabulary",
+          "targetVocabulary": "scenery"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: The regular rise and fall of sea level.",
+          "options": [
+            "east",
+            "sunset",
+            "valley",
+            "tide"
+          ],
+          "answer": 3,
+          "feedback": "tide — The regular rise and fall of sea level.",
+          "ar": "tide تعني: المد والجزر.",
+          "skill": "vocabulary",
+          "targetVocabulary": "tide"
+        },
+        {
+          "q": "Choose the word or phrase that matches the meaning: An area of sea partly enclosed by land.",
+          "options": [
+            "west",
+            "wood",
+            "bay",
+            "scenery"
+          ],
+          "answer": 2,
+          "feedback": "bay — An area of sea partly enclosed by land.",
+          "ar": "bay تعني: خليج.",
+          "skill": "vocabulary",
+          "targetVocabulary": "bay"
         }
       ],
       "id": "FALAJ-EN-G8-U2-SCOPE",
