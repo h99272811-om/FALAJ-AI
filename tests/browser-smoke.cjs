@@ -257,6 +257,33 @@ const assert = require('node:assert/strict');
  assert.equal(await page.locator('#listen').isDisabled(),false);
  console.log('Grade '+grade+' picture loading, image selection, numbered playback and retry passed');
  }
+ for(const grade of [8,9]){
+ await page.goto(base+'exam-centre.html');
+ await page.locator('#grade').selectOption(String(grade));
+ page.once('dialog',d=>d.accept());
+ await page.locator('#start').click();
+ assert.equal(await page.locator('#parts article').count(),7);
+ for(const part of ['L1','L2','GV','R1','R2','W1','W2']){
+ await page.goto(base+'curriculum-assessment.html?curriculum=FALAJ-EN-G'+grade+'-EXAM-'+part);
+ const l=await page.evaluate(()=>FalajContent.get(new URLSearchParams(location.search).get('curriculum')).lesson);
+ if(part.startsWith('W')){await page.locator('#writing-response').fill('My independent practice response.');assert.match(await page.locator('#progress').innerText(),/4 /)}
+ else if(part==='R1'){for(const [i,v] of l.examTask.answers.entries())await page.locator('#exam-answer-'+i).selectOption(String(v))}
+ else if(part==='R2'){for(const [i,q] of l.examTask.items.entries())await page.locator('#exam-answer-'+i).fill(q.answers[0])}
+ else if(part==='GV'){for(const [i,q] of l.examTask.items.entries())await page.locator('input[name=cloze'+i+'][value="'+q.answer+'"]').check()}
+ else{for(const [i,q] of l.questions.entries())await page.locator('input[name=q'+i+'][value="'+q.answer+'"]').check();await page.locator('#listen').click();await page.waitForFunction(()=>document.getElementById('audioStatus').textContent.includes('1 / 2'))}
+ await page.locator('#check').click();
+ if(part.startsWith('W'))assert.match(await page.locator('#result').innerText(),/لم تُحتسب درجة نهائية/);
+ }
+ await page.goto(base+'exam-centre.html');
+ assert.match(await page.locator('#summary').innerText(),/30 \/ 40/);
+ assert.match(await page.locator('#summary').innerText(),/10؛/);
+ assert.match(await page.locator('#summary').innerText(),/7 \/ 7/);
+ const summary=await page.evaluate(()=>FalajExam.summary(FalajExam.active(Number(document.getElementById('grade').value))));
+ assert.equal(summary.final,false);assert.equal(summary.pending,10);assert.equal(summary.unattempted,0);
+ await page.reload();assert.match(await page.locator('#summary').innerText(),/30 \/ 40/);
+ const downloaded=page.waitForEvent('download');await page.locator('#export').click();const file=await downloaded;assert.match(file.suggestedFilename(),/falaj-exam-review-grade/);
+ console.log('Grade '+grade+' all seven exam components, pending writing marks, session reload and report export passed');
+ }
  assert.deepEqual(errors,[]);
  console.log((mobile?'Mobile viewport':'Desktop')+' browser smoke checks passed');
  await context.close();
