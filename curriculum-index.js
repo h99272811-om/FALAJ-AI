@@ -1360,18 +1360,39 @@ window.FalajCurriculum={
     {
       "id": "FALAJ-EN-G9-U2-L5",
       "course": "en9a",
-      "title": "Speaking – lesson 5",
+      "title": "Speaking – describing a photo",
       "unit": 2,
       "lessonNumber": 5,
-      "pages": null,
-      "status": "source_pending",
-      "source": "Teacher-reported lesson position; textbook page and exact objectives not yet verified.",
-      "objectives": [],
+      "pages": "Student’s Book printed p.31 (PDF p.33); WB p.25 and PG p.85 referenced on SB page",
+      "status": "teacher_review_required",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2 Lesson 5, printed p.31; PDF supplied by teacher. Original supplementary speaking tasks; audio 2.04 not verified.",
+      "objectives": [
+        "Plan a short personal response using question words.",
+        "Describe a photo in an organised one-minute turn, covering setting, people and actions.",
+        "Give reasons for inferences and use peer timing and feedback."
+      ],
       "vocabulary": [],
       "grammar": [],
       "questions": [],
-      "engines": [],
-      "version": "1.0"
+      "engines": [
+        "publisher"
+      ],
+      "version": "1.1",
+      "grounding": "primary_source_excerpt",
+      "speaking": {
+        "prompt": "Describe a teacher-selected photo of people communicating for approximately one minute. Organise your description into four parts: introduction, setting, appearance and actions.",
+        "ar": "صف صورة يختارها المعلم لأشخاص يتواصلون لمدة دقيقة تقريبًا، ونظم وصفك إلى مقدمة ومكان ومظهر الأشخاص وأفعالهم.",
+        "support": "This scene is in ___. I can see ___. They are wearing ___. They might be ___ because ___.",
+        "core": "Plan four parts, speak for around 60 seconds and explain one inference using visible evidence.",
+        "stretch": "Describe a second photo independently, add relevant details and answer a follow-up question.",
+        "criteria": [
+          "Introduces the scene clearly.",
+          "Describes the place and people.",
+          "Describes actions and supports an inference.",
+          "Sustains an organised turn for approximately one minute."
+        ],
+        "assessment": "Peer timing and teacher formative observation; no automatic pronunciation grade."
+      }
     },
     {
       "id": "FALAJ-EN-G8-U1-L1",
