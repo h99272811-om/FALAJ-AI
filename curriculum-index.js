@@ -5256,7 +5256,7 @@ window.FalajCurriculum={
           {
             "options": [
               "reduced",
-              "would have",
+              "reduces",
               "will"
             ],
             "answer": 2,
@@ -5392,7 +5392,7 @@ window.FalajCurriculum={
             "options": [
               "learn",
               "learning",
-              "to learn",
+              "learnt",
               "learns"
             ],
             "answer": 1,
@@ -5425,7 +5425,7 @@ window.FalajCurriculum={
             "options": [
               "working",
               "worked",
-              "to work",
+              "works",
               "work"
             ],
             "answer": 3,
