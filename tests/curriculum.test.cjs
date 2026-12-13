@@ -77,4 +77,5 @@ for(const c of d.courses){
  }
  }
 }
+for(const c of d.courses){const l=api.get('FALAJ-EN-G'+c.grade+'-EXAM-GV').lesson,t=l.examTask,b=c.examBlueprint.components.find(x=>x.id==='GV');check(t.format===b.format&&t.items.length===10&&t.segments.length===11,'cloze structure');check(!!api.available(l.id,'assessment'),'cloze available');const full=t.segments.map((s,i)=>s+(i<t.items.length?t.items[i].options[t.items[i].answer]:'')).join('');check(within(full,b.words),'cloze restored word count');for(const q of t.items){check(q.options.length===b.options&&new Set(q.options).size===b.options,'cloze options');check(Number.isInteger(q.answer)&&q.answer>=0&&q.answer<q.options.length&&q.options.every(o=>wc(o)===1),'cloze single-word answer');check(q.feedback.trim()&&q.ar.trim(),'cloze bilingual feedback')}}
 console.log(checks+' curriculum checks passed');
