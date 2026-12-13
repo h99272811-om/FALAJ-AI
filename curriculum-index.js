@@ -5716,6 +5716,282 @@ window.FalajCurriculum={
       },
       "examComponent": "L2",
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-EXAM-L1",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Listening 1 (Picture MCQ)",
+      "pages": "SAH September 2026, printed p.51",
+      "source": "Original supplementary picture-based listening practice; browser speech and schematic illustrations are not official recordings or images.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify specific information in five independent spoken texts."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Where will the students meet?",
+          "options": [
+            "Library",
+            "Bus",
+            "Playground"
+          ],
+          "pictures": [
+            "library",
+            "bus",
+            "playground"
+          ],
+          "answer": 1,
+          "feedback": "They will meet near the bus.",
+          "ar": "سيكون اللقاء قرب الحافلة.",
+          "skill": "listening"
+        },
+        {
+          "q": "Which activity did Salim choose?",
+          "options": [
+            "Horse riding",
+            "Diving",
+            "Mountain biking"
+          ],
+          "pictures": [
+            "horse",
+            "diving",
+            "bike"
+          ],
+          "answer": 2,
+          "feedback": "He booked mountain biking.",
+          "ar": "حجز درسًا في ركوب الدراجات الجبلية.",
+          "skill": "listening"
+        },
+        {
+          "q": "What did Maha buy?",
+          "options": [
+            "Backpack",
+            "Shoes",
+            "Jacket"
+          ],
+          "pictures": [
+            "bag",
+            "shoes",
+            "jacket"
+          ],
+          "answer": 0,
+          "feedback": "She bought a backpack.",
+          "ar": "اشترت حقيبة ظهر.",
+          "skill": "listening"
+        },
+        {
+          "q": "Which weather event happened?",
+          "options": [
+            "Snowstorm",
+            "Sandstorm",
+            "Flood"
+          ],
+          "pictures": [
+            "snow",
+            "sand",
+            "flood"
+          ],
+          "answer": 1,
+          "feedback": "Strong winds carried sand.",
+          "ar": "حملت الرياح القوية الرمال.",
+          "skill": "listening"
+        },
+        {
+          "q": "What will Ali take to school?",
+          "options": [
+            "Lunch box",
+            "Bag",
+            "Water bottle"
+          ],
+          "pictures": [
+            "box",
+            "bag",
+            "bottle"
+          ],
+          "answer": 2,
+          "feedback": "He will take a reusable water bottle.",
+          "ar": "سيحضر زجاجة ماء قابلة لإعادة الاستخدام.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Our class is visiting a nature reserve tomorrow. We usually meet beside the school library, but the entrance is being repaired. The teacher asked us to wait near the school bus in the car park. We should arrive before seven in the morning.\nI wanted to try an adventure sport during the holiday. My brother suggested horse riding and my friend preferred diving. I enjoy cycling on rough trails, so I booked a mountain biking lesson. The instructor will provide a helmet and explain the safety rules.\nI went shopping with my mother yesterday. I looked at a pair of shoes and a lovely jacket, but both were too expensive. In the end, I bought a backpack that was on sale. I kept the receipt in case I needed to exchange it.\nLast night the weather was very unusual in our town. There was no snow, although the temperature was quite low. Strong winds carried sand across the roads and made it difficult to see. We stayed indoors until the sandstorm ended early the next morning.\nOur teacher asked us to reduce the amount of plastic we use every day. I already bring my lunch in a reusable box, and I do not need a new bag. Tomorrow I will take a reusable water bottle instead of buying a plastic one.",
+        "turns": [
+          {
+            "speaker": "Narrator",
+            "text": "Our class is visiting a nature reserve tomorrow. We usually meet beside the school library, but the entrance is being repaired. The teacher asked us to wait near the school bus in the car park. We should arrive before seven in the morning."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "I wanted to try an adventure sport during the holiday. My brother suggested horse riding and my friend preferred diving. I enjoy cycling on rough trails, so I booked a mountain biking lesson. The instructor will provide a helmet and explain the safety rules."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "I went shopping with my mother yesterday. I looked at a pair of shoes and a lovely jacket, but both were too expensive. In the end, I bought a backpack that was on sale. I kept the receipt in case I needed to exchange it."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Last night the weather was very unusual in our town. There was no snow, although the temperature was quite low. Strong winds carried sand across the roads and made it difficult to see. We stayed indoors until the sandstorm ended early the next morning."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Our teacher asked us to reduce the amount of plastic we use every day. I already bring my lunch in a reusable box, and I do not need a new bag. Tomorrow I will take a reusable water bottle instead of buying a plastic one."
+          }
+        ],
+        "numberedTexts": true,
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "examComponent": "L1",
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-EXAM-L1",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": null,
+      "title": "Exam practice – Listening 1 (Picture MCQ)",
+      "pages": "SAH September 2026, printed p.53",
+      "source": "Original supplementary picture-based listening practice; browser speech and schematic illustrations are not official recordings or images.",
+      "grounding": "primary_handbook_format",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify specific information in five independent spoken texts."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [
+        {
+          "q": "Where will the club meet?",
+          "options": [
+            "Library",
+            "Computer room",
+            "Playground"
+          ],
+          "pictures": [
+            "library",
+            "computer",
+            "playground"
+          ],
+          "answer": 1,
+          "feedback": "The teacher arranged the computer room.",
+          "ar": "رتب المعلم اللقاء في غرفة الحاسوب.",
+          "skill": "listening"
+        },
+        {
+          "q": "Which device does Aisha prefer?",
+          "options": [
+            "Phone",
+            "Desktop computer",
+            "Laptop"
+          ],
+          "pictures": [
+            "phone",
+            "computer",
+            "laptop"
+          ],
+          "answer": 2,
+          "feedback": "She decided to use a laptop.",
+          "ar": "اختارت استخدام الحاسوب المحمول.",
+          "skill": "listening"
+        },
+        {
+          "q": "How will the team travel?",
+          "options": [
+            "Bus",
+            "Train",
+            "Car"
+          ],
+          "pictures": [
+            "bus",
+            "train",
+            "car"
+          ],
+          "answer": 0,
+          "feedback": "The teacher booked a bus.",
+          "ar": "حجزت المعلمة حافلة.",
+          "skill": "listening"
+        },
+        {
+          "q": "What did the student lose?",
+          "options": [
+            "Notebook",
+            "Phone",
+            "Headphones"
+          ],
+          "pictures": [
+            "notebook",
+            "phone",
+            "headphones"
+          ],
+          "answer": 1,
+          "feedback": "The missing item was the phone.",
+          "ar": "كان الهاتف هو الشيء المفقود.",
+          "skill": "listening"
+        },
+        {
+          "q": "What will the group create?",
+          "options": [
+            "Video",
+            "Radio interview",
+            "Poster"
+          ],
+          "pictures": [
+            "video",
+            "radio",
+            "poster"
+          ],
+          "answer": 2,
+          "feedback": "They agreed to design a poster.",
+          "ar": "اتفقوا على تصميم ملصق.",
+          "skill": "listening"
+        }
+      ],
+      "engines": [
+        "assessment",
+        "publisher"
+      ],
+      "audio": {
+        "type": "browser_speech",
+        "script": "Our language club normally meets in the school library. This week, however, the library is closed for maintenance. We considered using the playground, but it will be too hot. The teacher has arranged for us to meet in the computer room after lessons instead.\nI tested several devices for my school project last week. My phone was convenient, but its screen was too small for editing documents. The desktop computer was useful at school. For working at home and carrying my project around, I decided to use a laptop.\nWe are taking part in a competition next month. Some members wanted to travel by train and others suggested going by car. Our teacher explained that travelling together would be easier. She has booked a bus, so all the students can arrive at the same time.\nYesterday I was preparing for a presentation when I noticed that something was missing from my desk. My notebook and headphones were still there. I checked my bag and remembered that I had left my phone in the science room. I returned there and found it.\nOur school environmental group wants to encourage students to recycle. We discussed making a video and recording a radio interview, but neither idea was suitable for the time available. Finally, we agreed to design a poster with clear instructions and display it near the school entrance.",
+        "turns": [
+          {
+            "speaker": "Narrator",
+            "text": "Our language club normally meets in the school library. This week, however, the library is closed for maintenance. We considered using the playground, but it will be too hot. The teacher has arranged for us to meet in the computer room after lessons instead."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "I tested several devices for my school project last week. My phone was convenient, but its screen was too small for editing documents. The desktop computer was useful at school. For working at home and carrying my project around, I decided to use a laptop."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "We are taking part in a competition next month. Some members wanted to travel by train and others suggested going by car. Our teacher explained that travelling together would be easier. She has booked a bus, so all the students can arrive at the same time."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Yesterday I was preparing for a presentation when I noticed that something was missing from my desk. My notebook and headphones were still there. I checked my bag and remembered that I had left my phone in the science room. I returned there and found it."
+          },
+          {
+            "speaker": "Narrator",
+            "text": "Our school environmental group wants to encourage students to recycle. We discussed making a video and recording a radio interview, but neither idea was suitable for the time available. Finally, we agreed to design a poster with clear instructions and display it near the school entrance."
+          }
+        ],
+        "numberedTexts": true,
+        "lang": "en-GB",
+        "maxPlays": 2
+      },
+      "examComponent": "L1",
+      "version": "1.0"
     }
   ],
   "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
