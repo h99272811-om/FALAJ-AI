@@ -1,11 +1,11 @@
 (function(root){"use strict";
 const KEY="falaj.teacher.v2.local";
-const blank=()=>({version:2,teacher:"",school:"",year:"2026/2027",classes:[],slots:[],plans:[],resources:[],evidence:[],sequences:{},rosters:{},holidays:[],drafts:[]});
+const blank=()=>({version:2,teacher:"",school:"",year:"2026/2027",classes:[],slots:[],plans:[],resources:[],evidence:[],sequences:{},rosters:{},holidays:[],drafts:[],sourceReviews:[]});
 const validDate=s=>typeof s==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(s)&&Number.isFinite(Date.parse(s))&&new Date(s).toISOString().slice(0,10)===s;
 const safeUrl=s=>{try{const u=new URL(s);return u.protocol==="https:"&&!u.username&&!u.password&&!!u.hostname}catch{return false}};
 const validId=s=>typeof s==="string"&&s.length>0&&s.length<=160;
 function validate(s){if(!s||s.version!==2||!["teacher","school","year"].every(k=>typeof s[k]==="string"&&s[k].length<=200)||!["classes","slots","plans","resources","evidence"].every(k=>Array.isArray(s[k])&&s[k].length<=10000))throw Error("Invalid workspace");
-s={...s,sequences:s.sequences??{},rosters:s.rosters??{},holidays:s.holidays??[],drafts:s.drafts??[]};
+s={...s,sequences:s.sequences??{},rosters:s.rosters??{},holidays:s.holidays??[],drafts:s.drafts??[],sourceReviews:s.sourceReviews??[]};
 const ids=new Set();for(const c of s.classes){if(!validId(c.id)||ids.has(c.id)||!root.FalajCurriculum.courses.some(x=>x.id===c.course)||!validId(c.section))throw Error("Invalid class");ids.add(c.id)}
 const belongs=(id,lesson)=>{const c=s.classes.find(x=>x.id===id);return c&&root.FalajContent.get(lesson)?.course.id===c.course};
 for(const x of s.slots)if(!ids.has(x.classId)||!validDate(x.date)||!Number.isInteger(x.period)||x.period<1||x.period>12||!Number.isInteger(x.minutes)||x.minutes<20||x.minutes>90)throw Error("Invalid slot");
@@ -18,6 +18,7 @@ if(!s.sequences||typeof s.sequences!=="object"||Array.isArray(s.sequences)||!s.r
 for(const [id,seq] of Object.entries(s.sequences))if(!ids.has(id)||!Array.isArray(seq)||new Set(seq).size!==seq.length||seq.some(l=>!belongs(id,l)||!root.FalajContent.available(l,"publisher")))throw Error("Invalid term sequence");
 for(const [id,roster] of Object.entries(s.rosters))if(!ids.has(id)||!Array.isArray(roster)||roster.length>300||new Set(roster.map(x=>x.code)).size!==roster.length||roster.some(x=>!validId(x.code)||!["support","core","stretch","unknown"].includes(x.level)))throw Error("Invalid learner roster");
 if(!Array.isArray(s.drafts)||s.drafts.length>10000||s.drafts.some(x=>!belongs(x.classId,x.lessonId)||!validId(x.id)||!["daily","model"].includes(x.kind)||typeof x.text!=="string"||!x.text.trim()||x.text.length>40000||!validDate(x.date))||new Set(s.drafts.map(x=>x.id)).size!==s.drafts.length)throw Error("Invalid saved draft");
+if(!Array.isArray(s.sourceReviews)||s.sourceReviews.length>10000||s.sourceReviews.some(x=>!root.FalajContent.get(x.lessonId)||!["teacher_guide","term_plan","student_book","skills_book","media"].includes(x.kind)||!safeUrl(x.url)||!validId(x.edition)||!validId(x.pages)||!validDate(x.date))||new Set(s.sourceReviews.map(x=>x.lessonId+"|"+x.kind)).size!==s.sourceReviews.length)throw Error("Invalid source review");
 return JSON.parse(JSON.stringify(s))}
 function load(store){const raw=store.getItem(KEY);return raw===null?blank():validate(JSON.parse(raw))}
 function save(store,s){const safe=validate(s);store.setItem(KEY,JSON.stringify(safe));return safe}
@@ -44,5 +45,6 @@ function planReport(s,classId,start,end){s=validate(s);if(!s.classes.some(c=>c.i
 function nextLesson(s,classId,today){s=validate(s);if(!validDate(today)||!s.classes.some(c=>c.id===classId))throw Error("Invalid next lesson scope");return s.plans.filter(x=>x.classId===classId&&x.status==="planned"&&x.date>=today&&!s.holidays.includes(x.date)).sort((a,b)=>a.date.localeCompare(b.date)||a.period-b.period)[0]||null}
 function saveDraft(s,d){s=validate(s);return validate({...s,drafts:[...s.drafts.filter(x=>x.id!==d.id),d]})}
 function sourceStatus(id){const x=root.FalajContent.get(id);if(!x)return null;return {lessonId:id,reference:x.lesson.source||"",pages:x.lesson.pages||"",status:x.lesson.status,verified:false,missing:["Teacher's Book edition and lesson page confirmation","Term plan confirmation","Applicable audio/video references"],note:"Indexed supplementary content; not independently verified against every official lesson."}}
-root.FalajTeacher=Object.freeze({blank,validate,load,save,lessons,schedule,prepare,needs,model,indicators,planReport,nextLesson,saveDraft,sourceStatus,KEY});
+function recordSource(s,item){s=validate(s);return validate({...s,sourceReviews:[...s.sourceReviews.filter(x=>x.lessonId!==item.lessonId||x.kind!==item.kind),item]})}
+root.FalajTeacher=Object.freeze({blank,validate,load,save,lessons,schedule,prepare,needs,model,indicators,planReport,nextLesson,saveDraft,sourceStatus,recordSource,KEY});
 })(window);
