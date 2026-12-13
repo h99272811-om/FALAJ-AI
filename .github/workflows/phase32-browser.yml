@@ -23,6 +23,10 @@ jobs:
           mkdir -p "$RUNNER_TEMP/falaj-samples"
           FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
           cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
+      - name: Independent Office and ZIP acceptance
+        run: |
+          python3 -m pip install python-docx python-pptx
+          python3 tests/office-acceptance.py "$RUNNER_TEMP/falaj-samples"
       - name: Save acceptance samples
         uses: actions/upload-artifact@v4
         with:
