@@ -1,5 +1,4 @@
-/* Supplementary curriculum index */
-window.FalajCurriculum={
+window.FalajCurriculum = {
   "schema": "falaj.curriculum.v1",
   "courses": [
     {
@@ -6287,7 +6286,851 @@ window.FalajCurriculum={
         }
       },
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L1",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 1,
+      "title": "Reading – identities and photo boards",
+      "pages": "Student’s Book printed pp.14–15; WB pp.12–13 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 1, printed pp.14–15; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Match personal information with descriptions using all relevant clues."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the profiles and match them to the photo boards in the book. Explain one match with two clues.",
+        "support": "Identify hobbies and underline key words.",
+        "core": "Explain a match using two details.",
+        "stretch": "Create a new profile and matching photo-board description.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L2",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 2,
+      "title": "Grammar – talking about the present",
+      "pages": "Student’s Book printed pp.16; WB pp.14 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 2, printed pp.16; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Distinguish habitual actions from actions in progress."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Present simple",
+        "Present continuous"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Compare everyday routines with activities happening this week.",
+        "support": "Use a two-column routine/now table.",
+        "core": "Write four contrasting sentences.",
+        "stretch": "Interview a partner and report contrasting routines and current activities.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L3",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 3,
+      "title": "Vocabulary – personality adjectives",
+      "pages": "Student’s Book printed pp.17; WB pp.15 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 3, printed pp.17; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use personality adjectives and adjective–preposition combinations."
+      ],
+      "vocabulary": [
+        "clever",
+        "confident",
+        "funny",
+        "sociable",
+        "sporty",
+        "lazy",
+        "unpleasant",
+        "noisy",
+        "rude",
+        "calm",
+        "serious",
+        "shy"
+      ],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Describe an imaginary classmate and give a reason for each adjective.",
+        "support": "Match adjectives to meanings.",
+        "core": "Write descriptions with appropriate prepositions.",
+        "stretch": "Compare two personalities using reasons.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L4",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 4,
+      "title": "Listening – cities and opinions",
+      "pages": "Student’s Book printed pp.18; WB pp.16 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 4, printed pp.18; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify agreement, disagreement and feelings in conversations about cities."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Before the original audio, predict keywords; after authorized playback, identify shared and differing opinions.",
+        "support": "Highlight opinion words in the questions.",
+        "core": "Use the book task and explain one choice.",
+        "stretch": "Summarise two viewpoints and cite a listening clue.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L5",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 5,
+      "title": "Speaking – personal information",
+      "pages": "Student’s Book printed pp.19; WB pp.17 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 5, printed pp.19; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Give personal information with reasons and examples."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Interview a partner about free-time activities and extend each answer with a reason or example.",
+        "support": "Use a question and a because starter.",
+        "core": "Answer three interview questions with details.",
+        "stretch": "Ask an unexpected follow-up and sustain the exchange.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L6",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 6,
+      "title": "Writing – personal profile email",
+      "pages": "Student’s Book printed pp.20–21; WB pp.18 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 6, printed pp.20–21; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Organise an informal personal profile email covering the required points."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "quite and very with adjectives"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Write an original email introducing yourself, your home, interests and a reason to choose you.",
+        "support": "Plan with four headings and sentence starters.",
+        "core": "Write a complete email covering each point.",
+        "stretch": "Revise for detail and suitable adjectives.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L7",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 7,
+      "title": "Switch On – learning is fun",
+      "pages": "Student’s Book printed pp.22",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 7, printed pp.22; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss lifelong learning and identify information in the source video when available."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss one skill you want to learn and prepare an information sheet about a suitable class.",
+        "support": "List skills with a partner.",
+        "core": "Explain how and why to learn one skill.",
+        "stretch": "Compare two learning opportunities and justify a recommendation.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U1-L8",
+      "course": "en9a",
+      "unit": 1,
+      "lessonNumber": 8,
+      "title": "Unit check – Identity",
+      "pages": "Student’s Book printed pp.23–24; WB pp.19 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 1, Lesson 8, printed pp.23–24; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review vocabulary and present-tense language from Unit 1."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the wordlist and review activities to identify a learning gap and produce a fresh example.",
+        "support": "Choose words to complete a personal description.",
+        "core": "Correct errors and explain two choices.",
+        "stretch": "Create a short review task and justify its answers.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L1",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 1,
+      "title": "Reading – the importance of languages",
+      "pages": "Student’s Book printed pp.26–27; WB pp.20–21 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 1, printed pp.26–27; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify the main message and relevant supporting details in short and longer texts."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source article and identify the writer’s main argument with two supporting details.",
+        "support": "Underline words relating to languages and culture.",
+        "core": "State the main idea and identify evidence.",
+        "stretch": "Explain how the writer’s experience supports the argument.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L2",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 2,
+      "title": "Grammar – talking about the past",
+      "pages": "Student’s Book printed pp.28; WB pp.22 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 2, printed pp.28; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use the past simple and past continuous and recognise relevant stative verbs."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Past simple",
+        "Past continuous",
+        "Stative verbs"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Describe an interrupted past activity using a timeline.",
+        "support": "Complete a timeline and two sentence starters.",
+        "core": "Write four linked past-tense sentences.",
+        "stretch": "Tell a short account and explain tense choices.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L3",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 3,
+      "title": "Vocabulary – language and communication",
+      "pages": "Student’s Book printed pp.29; WB pp.23 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 3, printed pp.29; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use communication verbs and verb–preposition combinations accurately."
+      ],
+      "vocabulary": [
+        "explain",
+        "mean",
+        "pronounce",
+        "repeat",
+        "say",
+        "speak",
+        "translate",
+        "understand",
+        "tell",
+        "talk",
+        "hear",
+        "listen"
+      ],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Role-play a conversation where a learner needs clarification of a word.",
+        "support": "Match verbs with meanings and practise a phrase.",
+        "core": "Create a short clarification dialogue.",
+        "stretch": "Explain differences between commonly confused communication verbs.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L4",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 4,
+      "title": "Listening – animal communication",
+      "pages": "Student’s Book printed pp.30; WB pp.24 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 4, printed pp.30; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Predict missing information in a note-completion task and use the -ing form."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "-ing form after prepositions and as subject/object"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Predict word types before authorized playback of the book audio; then discuss respectful animal communication.",
+        "support": "Label gaps by expected word type.",
+        "core": "Complete the book task after playback.",
+        "stretch": "Explain the evidence and conduct an imagined animal interview.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L6",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 6,
+      "title": "Writing – a story",
+      "pages": "Student’s Book printed pp.32–33; WB pp.26 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 6, printed pp.32–33; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Plan a story with appropriate past tenses and vivid descriptions."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Past simple",
+        "Past continuous",
+        "Strong adjectives and adverbs"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Write an original story about a memorable school event, using a setting, an event and an ending.",
+        "support": "Complete a story map and starter sentences.",
+        "core": "Write a coherent story with past-tense contrast.",
+        "stretch": "Revise for atmosphere and precise adjectives and adverbs.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L7",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 7,
+      "title": "Switch On – you and your phone",
+      "pages": "Student’s Book printed pp.34",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 7, printed pp.34; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss how a week without a phone could affect communication."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "After the source video if available, discuss benefits and difficulties of a phone-free week.",
+        "support": "List ways of keeping in touch.",
+        "core": "Compare two advantages and disadvantages.",
+        "stretch": "Propose and justify a realistic phone-free plan.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U2-L8",
+      "course": "en9a",
+      "unit": 2,
+      "lessonNumber": 8,
+      "title": "Unit check – Connections",
+      "pages": "Student’s Book printed pp.35–36; WB pp.27 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 2, Lesson 8, printed pp.35–36; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review communication vocabulary and past-tense language from Unit 2."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the wordlist and review exercises, then produce an original short account.",
+        "support": "Select useful communication verbs.",
+        "core": "Correct past-tense errors and write a short account.",
+        "stretch": "Design an error-correction challenge with explanations.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L1",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 1,
+      "title": "Reading – the future of entertainment",
+      "pages": "Student’s Book printed pp.38–39; WB pp.28–29 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 1, printed pp.38–39; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Skim an article for the main idea and use contextual clues in a gapped text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the article, identify its overall topic and justify a gap choice using context.",
+        "support": "Underline key words in opening sentences.",
+        "core": "Summarise the article and explain a gap choice.",
+        "stretch": "Compare two future entertainment ideas with evidence.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L2",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 2,
+      "title": "Grammar – future forms",
+      "pages": "Student’s Book printed pp.40; WB pp.30 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 2, printed pp.40; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Choose future forms according to meaning and context."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "will",
+        "be going to",
+        "Present continuous for arrangements",
+        "Present simple for timetables"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss future plans, predictions and timetables in an original dialogue.",
+        "support": "Sort examples by function.",
+        "core": "Write a dialogue with contrasting future forms.",
+        "stretch": "Explain why alternative forms change the meaning.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L3",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 3,
+      "title": "Vocabulary – technology in the home",
+      "pages": "Student’s Book printed pp.41; WB pp.31 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 3, printed pp.41; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use household technology vocabulary and related phrasal verbs."
+      ],
+      "vocabulary": [
+        "air conditioning",
+        "coffee maker",
+        "dishwasher",
+        "fridge-freezer",
+        "kettle",
+        "microwave",
+        "speaker",
+        "TV",
+        "washing machine"
+      ],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Explain how household devices are used and agree on which are most useful.",
+        "support": "Match devices to functions.",
+        "core": "Describe three devices using relevant verbs.",
+        "stretch": "Propose a smart-home routine and justify the choices.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L4",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 4,
+      "title": "Listening – technology and advice",
+      "pages": "Student’s Book printed pp.42; WB pp.32 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 4, printed pp.42; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Predict language from picture choices and use advice and suggestion forms."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "should",
+        "ought to",
+        "Advice and suggestions"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Identify likely words from pictures before authorized playback; then advise a partner about a device problem.",
+        "support": "Name picture items and use a should starter.",
+        "core": "Complete the book listening task and give advice.",
+        "stretch": "Compare possible solutions and justify the best one.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L5",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 5,
+      "title": "Speaking – collaborative discussion",
+      "pages": "Student’s Book printed pp.43; WB pp.33 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 5, printed pp.43; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Express opinions, respond to a partner and discuss usefulness of AI robots."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss two possible robot assistants and agree on one useful choice.",
+        "support": "Use an opinion and response starter.",
+        "core": "Respond to a partner before giving a reasoned opinion.",
+        "stretch": "Reach a joint decision and defend it against a follow-up question.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L6",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 6,
+      "title": "Writing – an email with advice",
+      "pages": "Student’s Book printed pp.44–45; WB pp.34 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 6, printed pp.44–45; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Write an informal reply covering content points and giving advice and suggestions."
+      ],
+      "vocabulary": [],
+      "grammar": [
+        "Advice and suggestions"
+      ],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Write an original reply to a friend choosing a community technology project.",
+        "support": "Plan each content point and use advice starters.",
+        "core": "Write a complete reply with extra detail.",
+        "stretch": "Revise for organisation, appropriateness and variety of advice.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L7",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 7,
+      "title": "Switch On – technology helps everyone",
+      "pages": "Student’s Book printed pp.46",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 7, printed pp.46; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss health technology and access to healthcare."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "After the source video if available, propose a technology that could help patients.",
+        "support": "Match health technologies to uses.",
+        "core": "Explain a proposed technology and its benefit.",
+        "stretch": "Present a design and consider access challenges.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G9-U3-L8",
+      "course": "en9a",
+      "unit": 3,
+      "lessonNumber": 8,
+      "title": "Unit check – The future is now",
+      "pages": "Student’s Book printed pp.47–48; WB pp.35–37 referenced in SB",
+      "source": "Gold Experience Oman 9A Student’s Book, Unit 3, Lesson 8, printed pp.47–48; teacher-supplied PDF. Original supplementary activities; referenced workbook/audio/video not independently verified.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review household technology, future forms and advice from Unit 3."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the wordlist and review tasks, then create a fresh dialogue about technology.",
+        "support": "Select words and complete advice starters.",
+        "core": "Correct future forms and give relevant advice.",
+        "stretch": "Create a technology problem-solving challenge with explanations.",
+        "criteria": [
+          "Completes the stated task.",
+          "Demonstrates the target skill independently.",
+          "Uses relevant details or evidence."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.0"
     }
   ],
-  "coverage": "Grade 8 and 9 semester one unit scope verified. Detailed lessons and academic approval remain partial."
+  "coverage": "G9 semester one numbered lessons 1–8 in units 1–3 indexed from student book; supplementary tasks require teacher review. G8 detailed coverage partial. Workbook, teacher guide, audio/video and field acceptance pending."
 };
