@@ -12,3 +12,6 @@ Source-review records capture teacher-provided URL, edition, page, kind and date
 - Local backup is not authenticated cloud storage. No actual Noor integration is certified.
 ## Decision
 Operational baseline passed within tested scope. V2.1 remains open; no release promotion, no V2.2 acceptance.
+
+## 2026-12-14 curriculum update
+Grade 9 Student's Book printed pp.14–48 (teacher-supplied PDF pp.16–50) inspected for lesson labels and task targets. All 24 numbered lessons in units 1–3 are indexed; 23 new records added, 74 total content records. Original differentiated supplementary tasks integrated. 144 resource builds and 24 model plans executed successfully in a direct JavaScript check. Full CI pending. Workbook pages are references from the Student's Book, not independently checked; original audio/video, teacher guide, term plan, Grade 8 detailed coverage and school field acceptance remain open.
