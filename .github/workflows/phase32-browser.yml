@@ -1,7 +1,7 @@
 name: Phase 3.2 browser acceptance
 on:
   push:
-    branches: [development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning]
+    branches: [main, development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning]
   workflow_dispatch:
 permissions:
   contents: read
