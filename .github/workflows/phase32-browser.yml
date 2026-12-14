@@ -24,6 +24,7 @@ jobs:
           FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
           node tests/teacher-workspace-browser.cjs
           node tests/active-followup-browser.cjs
+          node tests/home-library-browser.cjs
           cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
       - name: Independent Office and ZIP acceptance
         run: |
