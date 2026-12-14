@@ -1,0 +1,39 @@
+name: Phase 3.2 browser acceptance
+on:
+  push:
+    branches: [development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: for test in tests/*.test.cjs; do node "$test" || exit; done
+      - run: npm install --no-save --package-lock=false playwright
+      - run: npx playwright install --with-deps chromium
+      - run: |
+          python3 -m http.server 8000 &
+          for i in $(seq 1 15); do curl -fsS http://127.0.0.1:8000/ >/dev/null && break; sleep 1; done
+          mkdir -p "$RUNNER_TEMP/falaj-samples"
+          FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
+          node tests/teacher-workspace-browser.cjs
+          node tests/active-followup-browser.cjs
+          node tests/home-library-browser.cjs
+          cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
+      - name: Independent Office and ZIP acceptance
+        run: |
+          python3 -m pip install python-docx python-pptx
+          python3 tests/office-acceptance.py "$RUNNER_TEMP/falaj-samples"
+      - name: Save acceptance samples
+        uses: actions/upload-artifact@v4
+        with:
+          name: FALAJ-AI-Acceptance-Samples
+          path: ${{ runner.temp }}/falaj-samples
+          if-no-files-found: error
+          retention-days: 30

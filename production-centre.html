@@ -1,0 +1,63 @@
+<!doctype html><html lang="ar" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>فَلَج | مركز الإنتاج</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7f5;color:#123b38;font:16px system-ui}main{max-width:850px;margin:auto;padding:16px}section{background:#fff;border:1px solid #dce6df;border-radius:12px;padding:16px;margin:12px 0}textarea{width:100%;font:inherit;min-height:64px}#reviewGate{margin:10px 0}.editor-grid{display:grid;gap:8px}label{display:block;margin:10px 0 4px}select,button,a.download{font:inherit;min-height:44px;padding:10px;border-radius:8px}select{width:100%;border:1px solid #9eb3aa;background:white;color:#123b38}button,a.download{background:#17644f;color:white;border:0;margin:5px}a.download{display:inline-flex;align-items:center;text-decoration:none;box-sizing:border-box}button:disabled{opacity:.55}[hidden]{display:none!important}a{color:#17644f}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit}h2{font-size:1.2rem}@media print{body{background:white}main{padding:0;max-width:none}.controls,nav,#status,#teacher{display:none!important}section{border:0;padding:0}h2{break-after:avoid}pre{break-inside:avoid}}</style><main><nav><a href="curriculum-browser.html">العودة إلى الفهرس</a></nav><h1>مركز الإنتاج التعليمي</h1><section class="controls"><label for="course">الصف والمنهج</label><select id="course"></select><label for="lesson">الدرس أو المهمة</label><select id="lesson"></select><label for="kind">نوع المورد</label><select id="kind"><option value="plan">خطة درس</option><option value="worksheet">ورقة عمل</option><option value="cards">بطاقات تعليمية</option><option value="quiz">اختبار تدريبي</option><option value="slides">محتوى عرض شرائح</option><option value="activity">نشاط تعليمي</option></select><button id="build">إنتاج المورد</button><p id="status" role="status"></p></section><section id="preview" hidden></section><section id="quality" class="controls" hidden><h2>فحص الجودة قبل الاعتماد</h2><p id="qualityStatus" role="status"></p><ul id="findings"></ul><label><input type="checkbox" id="academic"> راجعت الأهداف والمصدر والأسئلة والإجابات.</label><label><input type="checkbox" id="visual"> راجعت التصميم وقابلية القراءة والتمايز.</label></section><section id="editor" hidden class="controls"><h2>مراجعة وتعديل المورد</h2><div id="fields" class="editor-grid"></div><button id="apply" type="button">تطبيق التعديلات</button><button id="cancel" type="button">إلغاء التعديلات</button></section><section id="teacher" hidden><details><summary>مفتاح الإجابة للمعلم فقط</summary><div id="keys" dir="ltr"></div></details></section><section class="controls" id="exports" hidden><a class="download" id="html" href="#" download>تنزيل HTML للطالب</a><a class="download" id="docx" href="#" download>تنزيل Word (.docx)</a><a class="download" id="pptx" href="#" download>تنزيل PowerPoint (.pptx)</a><a class="download" id="scorm" href="#" download>تنزيل SCORM 1.2 (.zip)</a><button id="edit" type="button">تعديل المسودة</button><button id="print">طباعة / حفظ PDF</button><a class="download" id="json" href="#" download>تنزيل بيانات المورد للطالب</a><a class="download" id="key" href="#" download>تنزيل مفتاح المعلم (TXT)</a><label id="reviewGate"><input id="reviewed" type="checkbox"> تحققت من صحة المحتوى والتعليمات ومطابقة مفتاح الإجابة إن وُجد.</label><button id="sendPublisher" type="button" disabled>تجهيز Word وPowerPoint وSCORM في ناشر الدرس</button></section><section class="controls"><h2>المحركات التفاعلية الحالية</h2><div id="links"></div></section></main><script src="curriculum-index.js"></script><script src="curriculum-api.js"></script><script src="production-engine.js"></script><script src="production-export.js"></script><script src="production-review.js"></script><script>
+const $=id=>document.getElementById(id);let resource=null,baseline=null,approved=null,quality=null;const urls=new Map(),d=FalajCurriculum;for(const c of d.courses)$('course').add(new Option(c.title,c.id));
+function el(tag,t){const n=document.createElement(tag);n.textContent=t;return n}
+function clearUrls(){for(const [id,url] of urls){URL.revokeObjectURL(url);$(id).setAttribute('href','#')}urls.clear()}
+function resetReview(){approved=null;for(const id of ['reviewed','academic','visual'])$(id).checked=false;$('sendPublisher').disabled=true}
+function clear(){clearUrls();resetReview();$('editor').hidden=true;resource=null;baseline=null;quality=null;$('quality').hidden=true;$('preview').hidden=true;$('teacher').hidden=true;$('exports').hidden=true;$('status').textContent=''}
+function links(){ $('links').replaceChildren();const id=$('lesson').value;for(const [engine,title,path] of [['assessment',FalajContent.get(id)?.lesson.audio?.type==='browser_speech'?'التقويم التفاعلي والاستماع':'التقويم التفاعلي','curriculum-assessment.html'],['games','اللعبة التعليمية','rocket-race.html'],['writing','مختبر الكتابة','smart-writing.html'],['publisher','ناشر الدرس','lesson-to-noor.html']])if(FalajContent.available(id,engine)){const p=el('p',''),a=el('a',title);a.href=path+'?curriculum='+encodeURIComponent(id);p.append(a);$('links').append(p)}}
+function populate(){clear();$('lesson').replaceChildren(...d.lessons.filter(l=>l.course===$('course').value&&FalajContent.available(l.id,'publisher')).map(l=>new Option(l.title,l.id)));links()}
+$('course').onchange=populate;$('lesson').onchange=()=>{clear();links()};$('kind').onchange=clear;
+function body(r){const box=el('div','');box.dir='ltr';box.lang='en';box.append(el('h2',r.meta.title),el('p','Grade '+r.meta.grade+' | Term '+r.meta.term+' | '+r.meta.kind),el('p',r.meta.status+' | '+r.meta.pages));for(const s of r.sections){box.append(el('h2',s.title));for(const line of s.lines)box.append(el('pre',line))}return box}
+function assess(){quality=FalajProductionReview.inspect(resource,baseline);$('quality').hidden=false;$('qualityStatus').textContent=quality.pass?'اجتاز الفحص البنيوي؛ المراجعة المهنية لازمة.':'توجد أخطاء تمنع الاعتماد.';$('findings').replaceChildren(...quality.findings.map(f=>el('li',({block:'خطأ مانع',warning:'تنبيه',manual:'مراجعة مهنية'}[f.severity])+': '+f.message)));$('reviewed').disabled=!quality.pass;gate()}
+function gate(){const ready=!!resource&&quality?.pass&&$('academic').checked&&$('visual').checked&&$('reviewed').checked;approved=ready?FalajProductionReview.snapshot(resource):null;$('sendPublisher').disabled=!ready}
+function render(){
+ $('preview').replaceChildren(body(resource));$('keys').replaceChildren(...resource.keys.map(k=>el('pre',k)));
+ $('preview').hidden=false;$('teacher').hidden=!resource.keys.length;$('exports').hidden=false;$('key').hidden=!resource.keys.length;assess();
+}
+$('build').onclick=()=>{clear();try{resource=FalajProduction.build($('lesson').value,$('kind').value);baseline=JSON.parse(JSON.stringify(resource));render();$('status').textContent='تم إعداد المسودة؛ راجعها قبل الاستخدام.'}catch(e){$('status').textContent=e.message}};
+function editField(label,value,max,apply){
+ const box=el('label',label),input=el('textarea','');input.value=value;input.maxLength=max;input.dir='auto';
+ box.append(input);$('fields').append(box);return ()=>apply(input.value.trim());
+}
+let changes=[];
+$('edit').onclick=()=>{
+ if(!resource)return;resetReview();const draft=JSON.parse(JSON.stringify(resource));$('fields').replaceChildren();
+ changes=[editField('عنوان المورد',draft.meta.title,180,v=>draft.meta.title=v)];
+ draft.sections.forEach((section,i)=>{
+  changes.push(editField('عنوان القسم '+(i+1),section.title,180,v=>section.title=v));
+  section.lines.forEach((line,j)=>changes.push(editField('القسم '+(i+1)+'، البند '+(j+1),line,6000,v=>section.lines[j]=v)));
+ });
+ draft.keys.forEach((k,i)=>changes.push(editField('ملحق المعلم '+(i+1),k,16000,v=>draft.keys[i]=v)));
+ changes.push(()=>draft);$('editor').hidden=false;$('exports').hidden=true;$('quality').hidden=true;$('fields').querySelector('textarea').focus();
+};
+$('cancel').onclick=()=>{$('editor').hidden=true;render();$('edit').focus()};
+$('apply').onclick=()=>{
+ const draft=changes.map(fn=>fn()).pop();
+ if(!FalajProductionReview.validate(draft)){$('status').textContent='أكمل العنوان والمحتوى ومفتاح المعلم قبل تطبيق التعديلات.';return}
+ resource=draft;clearUrls();resetReview();$('editor').hidden=true;render();$('status').textContent='تم تطبيق التعديلات. راجع مطابقة المهمة والمفتاح قبل النقل.';$('edit').focus();
+};
+for(const id of ['reviewed','academic','visual'])$(id).onchange=gate;
+$('sendPublisher').onclick=()=>{
+ if(!resource||!approved||approved!==FalajProductionReview.snapshot(resource)||!FalajProductionReview.inspect(resource,baseline).pass||!$('academic').checked||!$('visual').checked||!$('reviewed').checked)return;
+ try{FalajProductionReview.stage(sessionStorage,resource);location.assign('lesson-to-noor.html?curriculum='+encodeURIComponent(resource.meta.id)+'&from=production')}
+ catch(e){$('status').textContent='تعذر النقل المحلي: '+e.message}
+};
+function download(id,ext,type,produce){
+ const anchor=$(id);
+ anchor.addEventListener('click',event=>{
+  if(!resource||(id==='key'&&!resource.keys.length)){event.preventDefault();return}
+  try{
+   let url=urls.get(id);
+   if(!url){url=URL.createObjectURL(new Blob([produce(resource)],{type}));urls.set(id,url)}
+   anchor.href=url;anchor.download=resource.meta.id+'-'+resource.meta.kind+'.'+ext;
+   $('status').textContent='تم تجهيز الملف للتنزيل؛ راجع المحتوى قبل الاستخدام.';
+  }catch(e){event.preventDefault();$('status').textContent='تعذر إنشاء الملف: '+e.message}
+ });
+}
+download('html','html','text/html',r=>'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FALAJ Learning Resource</title><style>body{font:16px system-ui;max-width:850px;margin:24px auto;padding:16px;color:#123b38}pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere}</style>'+body(r).outerHTML+'</html>');
+download('json','json','application/json',r=>JSON.stringify({schema:'falaj.student.resource.v1',meta:r.meta,sections:r.sections},null,2));
+download('key','txt','text/plain;charset=utf-8',r=>r.meta.title+' — TEACHER ONLY\n\n'+r.keys.join('\n\n'));
+$('print').onclick=()=>{if(resource)window.print()};
+for(const [id,ext,mime] of [['docx','docx','application/vnd.openxmlformats-officedocument.wordprocessingml.document'],['pptx','pptx','application/vnd.openxmlformats-officedocument.presentationml.presentation'],['scorm','zip','application/zip']])download(id,ext,mime,r=>FalajExport[id](r));
+populate();const id=new URLSearchParams(location.search).get('curriculum'),x=FalajContent.available(id,'publisher');if(x){$('course').value=x.course.id;populate();$('lesson').value=id;links()}
+</script></html>

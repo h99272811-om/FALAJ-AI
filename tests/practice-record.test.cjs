@@ -1,0 +1,15 @@
+const assert=require('node:assert/strict');
+const api=require('../practice-record.js');
+const data=new Map();const store={getItem:k=>data.get(k)??null,setItem:(k,v)=>data.set(k,v)};
+const base={id:'a',learner:'demo-1',activity:'Practice',source:'writing',skill:'writing',grade:8,score:3,max:5,createdAt:'2026-12-12T12:00:00Z'};
+assert.deepEqual(api.read(store),[]);
+assert.equal(api.append(store,{...base,status:'official',verified:true}).verified,false);
+assert.equal(api.read(store)[0].status,'practice');
+api.append(store,base);assert.equal(api.read(store).length,1);
+assert.throws(()=>api.append(store,{...base,score:4}));
+for(const patch of [{score:6},{score:-1},{max:0},{grade:13},{source:'unknown'},{skill:'unknown'},{createdAt:'bad'},{learner:''},{score:NaN}])assert.throws(()=>api.validate({...base,...patch}));
+assert.equal(api.summarize(api.read(store),'demo-1').attempts,1);
+assert.equal(api.summarize(api.read(store),'demo-2').attempts,0);
+assert.equal(api.summarize(api.read(store),'demo-1').officialGrades,0);
+assert.throws(()=>api.append({getItem:()=>null,setItem:()=>{throw Error('quota')}},base));
+console.log('Practice record contract tests passed');
