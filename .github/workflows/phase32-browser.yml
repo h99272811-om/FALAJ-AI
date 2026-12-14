@@ -1,7 +1,7 @@
 name: Phase 3.2 browser acceptance
 on:
   push:
-    branches: [main, development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning, development/v2-simple-workflow, development/v3.1-motion-games, development/v3.2-immersive-games, development/v3.3.1-one-click]
+    branches: [main, development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning, development/v2-simple-workflow, development/v3.1-motion-games, development/v3.2-immersive-games, development/v3.3.1-one-click, release/v3.3.2-acceptance-rc]
   workflow_dispatch:
 permissions:
   contents: read
