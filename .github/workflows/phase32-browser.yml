@@ -1,7 +1,7 @@
 name: Phase 3.2 browser acceptance
 on:
   push:
-    branches: [development/central-learning-record, development/v2-teacher-workspace]
+    branches: [development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +23,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/falaj-samples"
           FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
           node tests/teacher-workspace-browser.cjs
+          node tests/active-followup-browser.cjs
           cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
       - name: Independent Office and ZIP acceptance
         run: |
