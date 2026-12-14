@@ -23,3 +23,16 @@ body.falaj-game main>section,body.falaj-game main>article{background:#102440;bor
 body.falaj-game main h2{color:#edf5ff}
 body.falaj-game button:not(.secondary):not([aria-pressed]):not(:disabled){background-color:#192f50;color:white}
 body.falaj-game button.primary:not(:disabled){background:#a1eed7;color:#0a2a28}
+
+/* Constrain intrinsic select/fieldset widths without hiding controls or text. */
+@media screen{
+body.falaj-game main{width:min(calc(100% - 24px),1080px);min-width:0}
+body.falaj-game main .bar>label,body.falaj-game main fieldset,body.falaj-game main .grid>section,body.falaj-game main .teams,body.falaj-game main .opt{min-width:0;max-width:100%}
+body.falaj-game main .bar>label{flex:1 1 260px}
+body.falaj-game main #lessons{display:block;width:100%;min-width:0;max-width:100%;text-overflow:ellipsis}
+body.falaj-game main fieldset{flex:1 1 240px}
+body.falaj-game main button{white-space:normal;overflow-wrap:anywhere;max-width:100%}
+body.falaj-game main .opt{grid-template-columns:minmax(0,1fr)}
+body.falaj-game main h1,body.falaj-game main h2,body.falaj-game main p,body.falaj-game main legend{overflow-wrap:anywhere}
+@media(max-width:720px){body.falaj-game main .bar>label,body.falaj-game main fieldset{flex:1 1 100%}body.falaj-game main .grid>section{width:100%}}
+}
