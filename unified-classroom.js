@@ -1,0 +1,8 @@
+(function(w){"use strict";
+const stages=[["prepare","التحضير"],["baseline","التقويم القبلي"],["teach","التعلم والتدريب"],["exit","التقويم الختامي"],["recovery","المعالجة والمتابعة"],["export","التصدير"]];
+function build(id,minutes){const x=w.FalajContent.available(id,"publisher");if(!x)throw Error("الدرس غير متاح");const bundle=w.FalajReady.build(id,minutes),missions=w.FalajActive.levels.map(level=>w.FalajActive.mission(id,level));return {id,title:x.lesson.title,bundle,missions,objectives:x.lesson.objectives,mediaRequired:missions.some(m=>m.mediaRequired),game:!!w.FalajImmersive.get(id,"core")}}
+function observation(work,classId,lessonId,date,observations){const cls=work.classes.find(c=>c.id===classId),roster=work.rosters[classId]||[];if(!cls||w.FalajContent.get(lessonId)?.course.id!==cls.course||observations.some(o=>!roster.some(r=>r.code===o.code)))throw Error("حدد شعبة ودرسًا متوافقين");if(!observations.some(o=>o.baseline!=="not_observed"||o.exit!=="not_observed"))throw Error("سجل ملاحظة فعلية واحدة على الأقل");return {id:JSON.stringify(["classroom",classId,lessonId,date]),classId,lessonId,date,level:"core",observations}}
+function save(store,work,classId,lessonId,date,observations){const row=observation(work,classId,lessonId,date,observations);w.FalajActive.save(store,w.FalajActive.record(w.FalajActive.load(store),row));return row}
+function current(store,classId,lessonId,date){return w.FalajActive.load(store).sessions.find(r=>r.id===JSON.stringify(["classroom",classId,lessonId,date]))||null}
+w.FalajClassroom=Object.freeze({stages,build,observation,save,current});
+})(window);
