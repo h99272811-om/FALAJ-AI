@@ -1396,15 +1396,15 @@ window.FalajCurriculum = {
     {
       "id": "FALAJ-EN-G8-U1-L1",
       "course": "en8a",
-      "title": "Our planet – environment vocabulary",
+      "title": "Environment vocabulary",
       "unit": 1,
       "lessonNumber": 1,
-      "pages": "Class Book p.14; Teacher’s Book Lesson 1 parts 1–2",
+      "pages": "Activity Book pp.10 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Class Book p.14; Teacher’s Book Lesson 1 parts 1–2",
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "cls8_TB_8A (1).pdf, Unit 1 Lesson 1 parts 1–2, target language; original supplementary practice questions.",
+      "source": "Team Together Oman 8A Activity Book pp.10; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "objectives": [
-        "Use environment-related vocabulary to discuss ways of protecting the planet."
+        "Describe three practical actions that help the environment."
       ],
       "vocabulary": [
         "protect the environment",
@@ -1632,7 +1632,20 @@ window.FalajCurriculum = {
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Describe three practical actions that help the environment.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Describe three practical actions that help the environment.",
+        "core": "Complete independently: Describe three practical actions that help the environment.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "id": "FALAJ-EN-G9-U2-READING",
@@ -1921,11 +1934,11 @@ window.FalajCurriculum = {
     },
     {
       "id": "FALAJ-EN-G8-U3-L1",
-      "title": "Shopping",
+      "title": "Shopping vocabulary",
       "lessonNumber": 1,
-      "pages": "Teacher’s Book p.146; Class Book p.66",
+      "pages": "Activity Book pp.42 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book p.146; Class Book p.66",
       "objectives": [
-        "Use shopping vocabulary in everyday contexts."
+        "Role-play shopping using appropriate retail vocabulary."
       ],
       "vocabulary": [
         "on sale",
@@ -2152,22 +2165,34 @@ window.FalajCurriculum = {
       "unit": 3,
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 1 parts 1–2; supplementary original questions.",
+      "source": "Team Together Oman 8A Activity Book pp.42; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Role-play shopping using appropriate retail vocabulary.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Role-play shopping using appropriate retail vocabulary.",
+        "core": "Complete independently: Role-play shopping using appropriate retail vocabulary.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "id": "FALAJ-EN-G8-U3-L5",
-      "title": "Imaginary situations",
+      "title": "Imaginary situations and second conditional",
       "lessonNumber": 5,
-      "pages": "Teacher’s Book p.162; Class Book page pending",
+      "pages": "Activity Book pp.48–49 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book p.162; Class Book page pending",
       "objectives": [
-        "Use phrases about imaginary situations.",
-        "Use the second conditional to describe hypothetical choices."
+        "Describe imaginary situations using the second conditional."
       ],
       "vocabulary": [
         "go into space",
@@ -2409,17 +2434,30 @@ window.FalajCurriculum = {
       "unit": 3,
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 5 parts 1–2; supplementary original questions.",
+      "source": "Team Together Oman 8A Activity Book pp.48–49; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Describe imaginary situations using the second conditional.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Describe imaginary situations using the second conditional.",
+        "core": "Complete independently: Describe imaginary situations using the second conditional.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "unit": 1,
-      "title": "Extreme weather – Lesson 5",
+      "title": "Extreme weather and reported speech",
       "grammar": [
         "Reported questions",
         "Reported commands",
@@ -2720,24 +2758,36 @@ window.FalajCurriculum = {
       "id": "FALAJ-EN-G8-U1-SCOPE",
       "course": "en8a",
       "lessonNumber": 5,
-      "pages": "Teacher’s Book printed p.51",
+      "pages": "Activity Book pp.16–17 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book printed p.51",
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 1, Lesson 5 parts 1–2, printed p.51. Original supplementary questions.",
+      "source": "Team Together Oman 8A Activity Book pp.16–17; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "objectives": [
-        "Use vocabulary related to extreme weather.",
-        "Use Reported questions and Reported commands in context."
+        "Report a question and a command about an extreme weather situation."
       ],
       "engines": [
         "games",
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Report a question and a command about an extreme weather situation.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Report a question and a command about an extreme weather situation.",
+        "core": "Complete independently: Report a question and a command about an extreme weather situation.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "unit": 2,
-      "title": "Geography – Lesson 5",
+      "title": "Geography and past perfect",
       "grammar": [
         "Past perfect"
       ],
@@ -2971,34 +3021,44 @@ window.FalajCurriculum = {
       "id": "FALAJ-EN-G8-U2-SCOPE",
       "course": "en8a",
       "lessonNumber": 5,
-      "pages": "Teacher’s Book printed p.107",
+      "pages": "Activity Book pp.32–33 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book printed p.107",
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 2, Lesson 5 parts 1–2, printed p.107. Original supplementary questions.",
+      "source": "Team Together Oman 8A Activity Book pp.32–33; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "objectives": [
-        "Use vocabulary related to geography.",
-        "Use Past perfect in context."
+        "Describe a journey using geography vocabulary and past perfect."
       ],
       "engines": [
         "games",
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Describe a journey using geography vocabulary and past perfect.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Describe a journey using geography vocabulary and past perfect.",
+        "core": "Complete independently: Describe a journey using geography vocabulary and past perfect.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "unit": 1,
       "lessonNumber": 9,
-      "title": "Report writing",
-      "pages": "Teacher’s Book, Unit 1 Lesson 9 parts 1–2 (page pending)",
+      "title": "Writing – survey report",
+      "pages": "Activity Book pp.21–22 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book, Unit 1 Lesson 9 parts 1–2 (page pending)",
       "grammar": [
         "while",
         "however"
       ],
       "objectives": [
-        "Organise a report using paragraphs.",
-        "Interpret data and compare findings.",
-        "Revise a report for clarity."
+        "Prepare a survey report about endangered animals from teacher-provided data."
       ],
       "questions": [
         {
@@ -3032,14 +3092,14 @@ window.FalajCurriculum = {
       "vocabulary": [],
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 1 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "source": "Team Together Oman 8A Activity Book pp.21–22; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher",
         "writing"
       ],
-      "version": "1.0",
+      "version": "1.1",
       "master": {
         "id": "FALAJ-EN-G8-U1-L9",
         "version": "1.0",
@@ -3117,17 +3177,29 @@ window.FalajCurriculum = {
             "Revise your draft."
           ]
         ]
+      },
+      "lessonTask": {
+        "prompt": "Prepare a survey report about endangered animals from teacher-provided data.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Prepare a survey report about endangered animals from teacher-provided data.",
+        "core": "Complete independently: Prepare a survey report about endangered animals from teacher-provided data.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
       }
     },
     {
       "unit": 2,
       "lessonNumber": 9,
-      "title": "Sports brochure writing",
-      "pages": "Teacher’s Book, Unit 2 Lesson 9 part 1 (page pending)",
+      "title": "Writing – sports brochure",
+      "pages": "Activity Book pp.37–38 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book, Unit 2 Lesson 9 part 1 (page pending)",
       "grammar": [],
       "objectives": [
-        "Use headings and short descriptive sentences in a sports brochure.",
-        "Use language appropriate for persuading readers."
+        "Create an original brochure advertising an extreme sport."
       ],
       "questions": [
         {
@@ -3148,14 +3220,14 @@ window.FalajCurriculum = {
       "vocabulary": [],
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 2 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "source": "Team Together Oman 8A Activity Book pp.37–38; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher",
         "writing"
       ],
-      "version": "1.0",
+      "version": "1.1",
       "master": {
         "id": "FALAJ-EN-G8-U2-L9",
         "version": "1.0",
@@ -3229,19 +3301,31 @@ window.FalajCurriculum = {
             "Revise your draft."
           ]
         ]
+      },
+      "lessonTask": {
+        "prompt": "Create an original brochure advertising an extreme sport.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Create an original brochure advertising an extreme sport.",
+        "core": "Complete independently: Create an original brochure advertising an extreme sport.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
       }
     },
     {
       "unit": 3,
       "lessonNumber": 9,
-      "title": "Informal email writing",
-      "pages": "Class Book p.81; Teacher’s Book Lesson 9 parts 1–2",
+      "title": "Writing – informal email reply",
+      "pages": "Activity Book pp.53–54 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Class Book p.81; Teacher’s Book Lesson 9 parts 1–2",
       "grammar": [
         "unless"
       ],
       "objectives": [
-        "Plan and write an informal reply addressing the recipient’s questions.",
-        "Review the opening, paragraphs and closing."
+        "Write an original informal email reply covering the required points."
       ],
       "questions": [
         {
@@ -3275,14 +3359,14 @@ window.FalajCurriculum = {
       "vocabulary": [],
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 9; original supplementary practice, not a productive writing assessment.",
+      "source": "Team Together Oman 8A Activity Book pp.53–54; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher",
         "writing"
       ],
-      "version": "1.0",
+      "version": "1.1",
       "master": {
         "id": "FALAJ-EN-G8-U3-L9",
         "version": "1.0",
@@ -3356,20 +3440,32 @@ window.FalajCurriculum = {
             "Revise your draft."
           ]
         ]
+      },
+      "lessonTask": {
+        "prompt": "Write an original informal email reply covering the required points.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Write an original informal email reply covering the required points.",
+        "core": "Complete independently: Write an original informal email reply covering the required points.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
       }
     },
     {
       "unit": 3,
       "lessonNumber": 3,
       "title": "Zero and first conditionals",
-      "pages": "Teacher’s Book p.153",
+      "pages": "Activity Book pp.44–45 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7; earlier reference: Teacher’s Book p.153",
       "grammar": [
         "Zero conditional",
         "First conditional"
       ],
       "objectives": [
-        "Distinguish habitual conditions from possible future outcomes.",
-        "Use zero and first conditionals in shopping contexts."
+        "Explain general shopping rules and possible future consequences."
       ],
       "questions": [
         {
@@ -3416,13 +3512,26 @@ window.FalajCurriculum = {
       "vocabulary": [],
       "status": "teacher_review_required",
       "grounding": "primary_source_excerpt",
-      "source": "Team Together Oman 8A Teacher’s Book, Unit 3 Lesson 3; original supplementary practice, not a productive writing assessment.",
+      "source": "Team Together Oman 8A Activity Book pp.44–45; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
       "engines": [
         "games",
         "assessment",
         "publisher"
       ],
-      "version": "1.0"
+      "version": "1.1",
+      "lessonTask": {
+        "prompt": "Explain general shopping rules and possible future consequences.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Explain general shopping rules and possible future consequences.",
+        "core": "Complete independently: Explain general shopping rules and possible future consequences.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      }
     },
     {
       "id": "FALAJ-EN-G9-U1-SCOPE",
@@ -7130,7 +7239,823 @@ window.FalajCurriculum = {
         "mediaVerified": false
       },
       "version": "1.0"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L2",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 2,
+      "title": "Team Talk – saving resources",
+      "pages": "Activity Book pp.11 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.11; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss ways to reduce energy and water use at school."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss ways to reduce energy and water use at school.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Discuss ways to reduce energy and water use at school.",
+        "core": "Complete independently: Discuss ways to reduce energy and water use at school.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L3",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 3,
+      "title": "Modal verbs",
+      "pages": "Activity Book pp.12–13 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.12–13; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Write advice, obligations and prohibitions for a greener school."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Write advice, obligations and prohibitions for a greener school.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Write advice, obligations and prohibitions for a greener school.",
+        "core": "Complete independently: Write advice, obligations and prohibitions for a greener school.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L4",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 4,
+      "title": "Book Club – cyclone diary",
+      "pages": "Activity Book pp.14–15 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.14–15; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Read the source diary and retell events in order; explain one phrasal verb with get."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source diary and retell events in order; explain one phrasal verb with get.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Read the source diary and retell events in order; explain one phrasal verb with get.",
+        "core": "Complete independently: Read the source diary and retell events in order; explain one phrasal verb with get.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L6",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 6,
+      "title": "Culture – climate change and animals",
+      "pages": "Activity Book pp.18 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.18; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Compare how climate change affects two animals described in the source."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Compare how climate change affects two animals described in the source.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Compare how climate change affects two animals described in the source.",
+        "core": "Complete independently: Compare how climate change affects two animals described in the source.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L7",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 7,
+      "title": "English in action – giving advice",
+      "pages": "Activity Book pp.19 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.19; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Role-play giving advice about helping an endangered animal."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Role-play giving advice about helping an endangered animal.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Role-play giving advice about helping an endangered animal.",
+        "core": "Complete independently: Role-play giving advice about helping an endangered animal.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L8",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 8,
+      "title": "Literacy – plastic pollution report",
+      "pages": "Activity Book pp.20 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.20; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Identify the main idea and supporting details in the source report on marine plastic."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Identify the main idea and supporting details in the source report on marine plastic.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Identify the main idea and supporting details in the source report on marine plastic.",
+        "core": "Complete independently: Identify the main idea and supporting details in the source report on marine plastic.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L10",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 10,
+      "title": "Review – Our planet",
+      "pages": "Activity Book pp.23 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.23; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review environment vocabulary and the unit grammar in new sentences."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Review environment vocabulary and the unit grammar in new sentences.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Review environment vocabulary and the unit grammar in new sentences.",
+        "core": "Complete independently: Review environment vocabulary and the unit grammar in new sentences.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U1-L11",
+      "course": "en8a",
+      "unit": 1,
+      "lessonNumber": 11,
+      "title": "Get ready – listening and reading",
+      "pages": "Activity Book pp.24–25 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.24–25; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use the book listening and reading practice with original media supplied by the teacher."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the book listening and reading practice with original media supplied by the teacher.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Use the book listening and reading practice with original media supplied by the teacher.",
+        "core": "Complete independently: Use the book listening and reading practice with original media supplied by the teacher.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L1",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 1,
+      "title": "Extreme sports vocabulary",
+      "pages": "Activity Book pp.26 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.26; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Describe extreme sports and explain a personal preference."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Describe extreme sports and explain a personal preference.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Describe extreme sports and explain a personal preference.",
+        "core": "Complete independently: Describe extreme sports and explain a personal preference.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L2",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 2,
+      "title": "Team Talk – sports experiences",
+      "pages": "Activity Book pp.27 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.27; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss a sports experience and respond appropriately to a partner."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss a sports experience and respond appropriately to a partner.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Discuss a sports experience and respond appropriately to a partner.",
+        "core": "Complete independently: Discuss a sports experience and respond appropriately to a partner.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L3",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 3,
+      "title": "Reflexive pronouns",
+      "pages": "Activity Book pp.28–29 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.28–29; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Write sentences about actions people do themselves."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Write sentences about actions people do themselves.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Write sentences about actions people do themselves.",
+        "core": "Complete independently: Write sentences about actions people do themselves.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L4",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 4,
+      "title": "Book Club – adventure story",
+      "pages": "Activity Book pp.30–31 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.30–31; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Read the source adventure story and sequence its events."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source adventure story and sequence its events.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Read the source adventure story and sequence its events.",
+        "core": "Complete independently: Read the source adventure story and sequence its events.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L6",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 6,
+      "title": "Culture – unusual sports",
+      "pages": "Activity Book pp.34 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.34; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Compare two unusual sports from the source culture text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Compare two unusual sports from the source culture text.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Compare two unusual sports from the source culture text.",
+        "core": "Complete independently: Compare two unusual sports from the source culture text.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L7",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 7,
+      "title": "English in action – preferences",
+      "pages": "Activity Book pp.35 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.35; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss choices for an adventure activity and agree on a preference."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss choices for an adventure activity and agree on a preference.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Discuss choices for an adventure activity and agree on a preference.",
+        "core": "Complete independently: Discuss choices for an adventure activity and agree on a preference.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L8",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 8,
+      "title": "Literacy – adventure brochures",
+      "pages": "Activity Book pp.36 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.36; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Read the source brochure and identify useful information for a visitor."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source brochure and identify useful information for a visitor.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Read the source brochure and identify useful information for a visitor.",
+        "core": "Complete independently: Read the source brochure and identify useful information for a visitor.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L10",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 10,
+      "title": "Review – Adventure sports",
+      "pages": "Activity Book pp.39 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.39; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review sports vocabulary and unit grammar in a new context."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Review sports vocabulary and unit grammar in a new context.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Review sports vocabulary and unit grammar in a new context.",
+        "core": "Complete independently: Review sports vocabulary and unit grammar in a new context.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U2-L11",
+      "course": "en8a",
+      "unit": 2,
+      "lessonNumber": 11,
+      "title": "Get ready – listening and reading",
+      "pages": "Activity Book pp.40–41 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.40–41; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use the book listening and reading practice with original media supplied by the teacher."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the book listening and reading practice with original media supplied by the teacher.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Use the book listening and reading practice with original media supplied by the teacher.",
+        "core": "Complete independently: Use the book listening and reading practice with original media supplied by the teacher.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L2",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 2,
+      "title": "Team Talk – shopping opinions",
+      "pages": "Activity Book pp.43 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.43; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Discuss shopping preferences and respond to a partner."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Discuss shopping preferences and respond to a partner.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Discuss shopping preferences and respond to a partner.",
+        "core": "Complete independently: Discuss shopping preferences and respond to a partner.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L4",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 4,
+      "title": "Book Club – imaginary situations poem",
+      "pages": "Activity Book pp.46–47 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.46–47; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Read the source poem and explain an imaginary wish; practise look collocations."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source poem and explain an imaginary wish; practise look collocations.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Read the source poem and explain an imaginary wish; practise look collocations.",
+        "core": "Complete independently: Read the source poem and explain an imaginary wish; practise look collocations.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L6",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 6,
+      "title": "Culture – interesting markets",
+      "pages": "Activity Book pp.50 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.50; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Compare interesting markets in the source culture text."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Compare interesting markets in the source culture text.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Compare interesting markets in the source culture text.",
+        "core": "Complete independently: Compare interesting markets in the source culture text.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L7",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 7,
+      "title": "English in action – complaints",
+      "pages": "Activity Book pp.51 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.51; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Role-play a polite complaint and request an appropriate solution."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Role-play a polite complaint and request an appropriate solution.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Role-play a polite complaint and request an appropriate solution.",
+        "core": "Complete independently: Role-play a polite complaint and request an appropriate solution.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L8",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 8,
+      "title": "Literacy – shopping emails",
+      "pages": "Activity Book pp.52 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.52; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Read the source shopping email and identify its purpose and details."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Read the source shopping email and identify its purpose and details.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Read the source shopping email and identify its purpose and details.",
+        "core": "Complete independently: Read the source shopping email and identify its purpose and details.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L10",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 10,
+      "title": "Review – Spend or save?",
+      "pages": "Activity Book pp.55 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.55; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Review shopping vocabulary and conditional forms in new sentences."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Review shopping vocabulary and conditional forms in new sentences.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Review shopping vocabulary and conditional forms in new sentences.",
+        "core": "Complete independently: Review shopping vocabulary and conditional forms in new sentences.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": false,
+        "mediaVerified": false
+      },
+      "version": "1.1"
+    },
+    {
+      "id": "FALAJ-EN-G8-U3-L11",
+      "course": "en8a",
+      "unit": 3,
+      "lessonNumber": 11,
+      "title": "Get ready – listening and writing",
+      "pages": "Activity Book pp.56–57 (PDF page numbering matches these pages); Teacher’s Book scope pp.6–7",
+      "source": "Team Together Oman 8A Activity Book pp.56–57; Teacher’s Book printed pp.6–7, scope and sequence. Original supplementary task; detailed lesson notes, Class Book and audio/video not independently checked here.",
+      "grounding": "primary_source_excerpt",
+      "status": "teacher_review_required",
+      "objectives": [
+        "Use the book listening and writing practice with original media supplied by the teacher."
+      ],
+      "vocabulary": [],
+      "grammar": [],
+      "questions": [],
+      "engines": [
+        "publisher"
+      ],
+      "lessonTask": {
+        "prompt": "Use the book listening and writing practice with original media supplied by the teacher.",
+        "support": "Use the source activity, word bank or model and complete one guided response: Use the book listening and writing practice with original media supplied by the teacher.",
+        "core": "Complete independently: Use the book listening and writing practice with original media supplied by the teacher.",
+        "stretch": "Transfer the same skill to a new example; explain your choices and revise using feedback.",
+        "criteria": [
+          "Completes the stated task.",
+          "Uses target language or evidence accurately.",
+          "Produces an independent response."
+        ],
+        "mediaRequired": true,
+        "mediaVerified": false
+      },
+      "version": "1.1"
     }
   ],
-  "coverage": "G9 semester one numbered lessons 1–8 in units 1–3 indexed from student book; supplementary tasks require teacher review. G8 detailed coverage partial. Workbook, teacher guide, audio/video and field acceptance pending."
+  "coverage": "G8: numbered lessons 1–11 in units 1–3 indexed using Activity Book and Teacher’s Book scope; G9: numbered lessons 1–8 in units 1–3 indexed from Student’s Book. Supplementary tasks require teacher review. Detailed guide notes, term plans, source media and field acceptance remain partial."
 };
