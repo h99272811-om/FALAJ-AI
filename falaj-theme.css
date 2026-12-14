@@ -1,0 +1,25 @@
+/* Shared Falaj visual identity. Layout and assessment logic remain page-owned. */
+:root{--falaj-green:#073d37;--falaj-action:#12584e;--falaj-gold:#e8c88d;--falaj-paper:#f8f5ed;--falaj-ink:#193c35;--falaj-border:#e0d7c2}
+@media screen{
+body{background:var(--falaj-paper);color:var(--falaj-ink);font-family:system-ui,Tahoma,Arial,sans-serif}
+header.falaj-header{box-sizing:border-box;background:linear-gradient(130deg,#12584e,#073d37);color:#fff;border-bottom:3px solid var(--falaj-gold);padding:18px clamp(14px,4vw,30px);border-radius:0}
+header.falaj-header h1{color:var(--falaj-gold);font-size:clamp(22px,4vw,30px);line-height:1.4;margin:8px 0;overflow-wrap:anywhere}
+header.falaj-header a{color:#fff;text-decoration:underline;text-underline-offset:3px;display:inline-block;min-height:44px;padding:8px 0}
+main>section,main>article{background:#fffdf9;border:1px solid var(--falaj-border);border-radius:14px;box-shadow:0 3px 12px #49391608}
+main h2{font-size:clamp(17px,3vw,20px);line-height:1.5;color:var(--falaj-ink)}
+button,a.action,a.download{border-radius:9px;min-height:44px;touch-action:manipulation}
+button:not(.secondary):not([aria-pressed]):not(:disabled),a.action,a.download{background-color:var(--falaj-action);color:#fff}
+input[type=checkbox],input[type=radio]{accent-color:var(--falaj-action);width:18px;min-height:18px}
+input:not([type=checkbox]):not([type=radio]),select,textarea{max-width:100%;box-sizing:border-box}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #bd8d35;outline-offset:2px}
+[hidden]{display:none!important}
+.falaj-home-link{display:inline-flex;align-items:center;min-height:44px;gap:6px;font-weight:650}
+@media(max-width:600px){main{padding:12px;max-width:100%;box-sizing:border-box}main>section,main>article{padding:14px}main .grid{grid-template-columns:minmax(0,1fr)}header.falaj-header{padding:14px 16px}button,a.action,a.download{max-width:100%;overflow-wrap:anywhere}}
+}
+@media print{.falaj-home-link{display:none!important}}
+/* The rocket game retains its distinct game board and contrast. */
+body.falaj-game{background:#07152b;color:#edf5ff}
+body.falaj-game main>section,body.falaj-game main>article{background:#102440;border-color:#365271}
+body.falaj-game main h2{color:#edf5ff}
+body.falaj-game button:not(.secondary):not([aria-pressed]):not(:disabled){background-color:#192f50;color:white}
+body.falaj-game button.primary:not(:disabled){background:#a1eed7;color:#0a2a28}
