@@ -25,6 +25,7 @@ jobs:
           node tests/teacher-workspace-browser.cjs
           node tests/active-followup-browser.cjs
           node tests/home-library-browser.cjs
+          node tests/unified-theme-browser.cjs
           cp PHASES_4_7_ACCEPTANCE_AR.md "$RUNNER_TEMP/falaj-samples/"
       - name: Independent Office and ZIP acceptance
         run: |
