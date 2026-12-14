@@ -1,7 +1,7 @@
 name: Phase 3.2 browser acceptance
 on:
   push:
-    branches: [main, development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning]
+    branches: [main, development/central-learning-record, development/v2-teacher-workspace, development/v2-active-learning, development/v2-simple-workflow]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,6 +23,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/falaj-samples"
           FALAJ_EXPORT_DIR="$RUNNER_TEMP/falaj-samples" node tests/browser-smoke.cjs
           node tests/teacher-workspace-browser.cjs
+          node tests/ready-to-teach-browser.cjs
           node tests/active-followup-browser.cjs
           node tests/home-library-browser.cjs
           node tests/unified-theme-browser.cjs
