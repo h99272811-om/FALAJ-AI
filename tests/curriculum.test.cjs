@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path'),vm=require('node:vm');
 const root=path.join(__dirname,'..'), read=p=>fs.readFileSync(path.join(root,p),'utf8'), context=vm.createContext({window:{}});
-for(const p of ['curriculum-index.js','curriculum-api.js'])vm.runInContext(read(p),context);
+for(const p of ['curriculum-index.js','curriculum-api.js','lesson-navigation.js'])vm.runInContext(read(p),context);
 const d=context.window.FalajCurriculum,api=context.window.FalajContent;
 let checks=0;function check(v,msg){checks++;assert.ok(v,msg)}
 check(new Set(d.lessons.map(x=>x.id)).size===d.lessons.length,'duplicate lesson');
@@ -27,7 +27,14 @@ const writing=read('smart-writing.html');
 check(writing.includes('id="writingTopic"')&&writing.includes("$('writingTopic').textContent"),'dynamic writing title');
 check(writing.includes("['no','يحتاج تحسينًا']"),'explicit negative review');
 check(writing.includes('M.id,M.version,S.answers[11],score'),'lesson-specific evidence');
-check(read('curriculum-browser.html').includes('a.unit-b.unit'),'unit ordering');
+const nav=context.window.FalajLessonNav;
+for(const c of d.courses){
+ const list=nav.list(c.id);
+ check(list.length===d.lessons.filter(l=>l.course===c.id).length,'course list completeness');
+ for(let i=1;i<list.length;i++){const a=list[i-1],b=list[i];check(a.unit<=b.unit,'unit ordering');if(a.unit===b.unit)check((a.lessonNumber??999)<=(b.lessonNumber??999),'lesson ordering')}
+ for(const l of list){const label=nav.label(l,true);check(label.includes('Unit '+l.unit),'unit label');check(l.lessonNumber?label.includes('Lesson '+l.lessonNumber+' – '):label.includes('Extra practice'),'lesson label')}
+}
+check(read('curriculum-browser.html').includes('FalajLessonNav.list'),'shared navigation integration');
 // Durable academic coverage gates: these verify structural coverage, not human academic approval.
 const targetGroups=['FALAJ-EN-G8-U1-L1','FALAJ-EN-G8-U1-SCOPE','FALAJ-EN-G8-U2-REVIEW','FALAJ-EN-G8-U2-SCOPE','FALAJ-EN-G8-U3-L1','FALAJ-EN-G8-U3-L5','FALAJ-EN-G9-U2-READING'];
 for(const id of targetGroups){
