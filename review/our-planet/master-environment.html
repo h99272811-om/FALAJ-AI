@@ -67,10 +67,12 @@ const falajRecords=(()=>{
     const progress=f.progress??{question:0,score:0,missed:[]};
     if(!Number.isInteger(progress.question)||progress.question<0||progress.question>3||!Number.isInteger(progress.score)||progress.score<0||progress.score>progress.question||!Array.isArray(progress.missed)||progress.missed.length>3||progress.missed.some(n=>!Number.isInteger(n)||n<0||n>=progress.question))throw Error('Invalid checkpoint');
     const nav=f.navigation??{tab:'plan',part:1,slide:0};
-    if(!['plan','cards','slides','worksheet','activity','assessment'].includes(nav.tab)||![1,2].includes(nav.part)||!Number.isInteger(nav.slide)||nav.slide<0||nav.slide>=(nav.part===1?part1Deck.length:part2Deck.length))throw Error('Invalid lesson navigation');
+    const navLimit=nav.part===1?part1Deck.length:part2Deck.length,legacyLimit=nav.part===1?15:8;
+    if(!['plan','cards','slides','worksheet','activity','assessment'].includes(nav.tab)||![1,2].includes(nav.part)||!Number.isInteger(nav.slide)||nav.slide<0||nav.slide>=legacyLimit)throw Error('Invalid lesson navigation');
+    const safeNav={...nav,slide:Math.min(nav.slide,navLimit-1)};
     const attempts=Object.create(null);
     for(const [k,n] of Object.entries(f.attempts??{})){if(!['support','core','exitSupport','exitCore'].includes(k)||!Number.isSafeInteger(n)||n<0||n>100000)throw Error('Invalid attempt count');attempts[k]=n}
-    item.responses={baseline:f.baseline,exit:f.exit,writing,answers,progress,navigation:nav,attempts};
+    item.responses={baseline:f.baseline,exit:f.exit,writing,answers,progress,navigation:safeNav,attempts};
    }
    if(row.observation!==undefined){
     const o=row.observation;if(!o?.values||!string(o.support)||Object.keys(o.values).length!==8||fields.some(k=>!['','0','1','2'].includes(o.values[k])))throw Error('Invalid observation');
@@ -268,6 +270,24 @@ document.addEventListener('click',e=>{
  if(show){const preview=show.querySelector('img').cloneNode(true);dialog.querySelector('div').replaceChildren(preview);dialog.showModal()}
  else if(e.target.id==='f-book-close')dialog.close();
 });
+
+/* Preserve every learning demand while reconciling the recovered 23-step deck to the approved 21-slide structure. */
+part1Deck[0].min+=part1Deck[1].min;
+part1Deck[0].prompt+=' • Mission: identify the vocabulary, classify problems and actions, then describe three practical actions.';
+part1Deck[0].teacher+=' Share the three success criteria on the same exploratory cover.';
+part1Deck[0].evidence+=' Intended attainment and success criteria.';
+part1Deck.splice(1,1);
+const finalEvidence=part2Deck.at(-1),reviewSlide=part2Deck.at(-2);
+reviewSlide.min+=finalEvidence.min;
+reviewSlide.prompt+=' Compare the first and final writing; record one improvement and one next step.';
+reviewSlide.teacher+=' '+finalEvidence.teacher;
+reviewSlide.evidence+=', '+finalEvidence.evidence;
+part2Deck.pop();
+if(part1Deck.length+part2Deck.length!==21)throw Error('The approved lesson must contain exactly 21 slides.');
+teachingDeck=lessonPart===1?part1Deck:part2Deck;
+slides=teachingDeck.map(x=>[x.title,x.prompt,x.images||[]]);
+slide=Math.min(slide,teachingDeck.length-1);
+render();
 
 if('serviceWorker' in navigator&&location.protocol!=='file:'){
  navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(()=>{
