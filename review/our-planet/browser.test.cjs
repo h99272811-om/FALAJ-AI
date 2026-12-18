@@ -45,7 +45,13 @@ const assert=require('node:assert/strict');
   assert.ok(await page.locator('.kind-ab2').count());
   await page.locator('[data-part="1"]').click();for(let i=0;i<12;i++)await page.locator('#next').click();
   await page.locator('[data-f-exit=stretch] summary').click();assert.match(await page.locator('[data-exit-stretch]').inputValue(),/I choose recycling/);
-  assert.equal(errors.length,0,errors.join('\n'));console.log('PASS browser smoke',viewport);
+  await page.waitForFunction(()=>navigator.serviceWorker.controller!==null);
+  await page.context().setOffline(true);await page.reload({waitUntil:'domcontentloaded'});
+  await page.locator('[data-tab=cards]').click();
+  const offlinePhotos=await page.locator('#panel img.f-photo').evaluateAll(es=>Promise.all(es.map(async e=>{await e.decode();return e.naturalWidth})));
+  assert.equal(offlinePhotos.length,6);assert.ok(offlinePhotos.every(w=>w>=1200));
+  await page.context().setOffline(false);
+  assert.equal(errors.length,0,errors.join('\n'));console.log('PASS browser smoke + offline local lesson',viewport);
   await page.close();
  }
  await browser.close();
