@@ -1,0 +1,134 @@
+[
+  {
+    "key": "climate-change",
+    "english": "Climate change",
+    "arabic": "تغيّر المناخ",
+    "file": "originals/climate-change.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:20141119-OC-CM-0168_(15825972951)_(2).jpg",
+    "author": "Cynthia Mendoza / USDA",
+    "license": "U.S. public domain",
+    "alt": "A reservoir with low water and exposed banks.",
+    "teaching_note": "Drought illustrates one possible climate-related effect. A single photo does not establish the cause of this event.",
+    "width": 6000,
+    "height": 4000,
+    "sha256": "0b77246252144a4261002ec0671dd1bc42c1739a4a31d9c36274e2d8a4baae3e",
+    "embed": {
+      "file": "embed/climate-change.webp",
+      "width": 1600,
+      "height": 1067,
+      "sha256": "620441f1ccf4e586c4433e7f3a8107b442d22d64ef0934e9528419254512e4cf",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://commons.wikimedia.org/wiki/File:20141119-OC-CM-0168_(15825972951)_(2).jpg"
+  },
+  {
+    "key": "recycle",
+    "english": "Recycle",
+    "arabic": "يعيد التدوير",
+    "file": "originals/recycle.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Recycling-Beh%C3%A4lter.jpg",
+    "author": "Dafadllyn",
+    "license": "CC0 1.0",
+    "alt": "Separate slots for glass bottles, cans and plastic bottles.",
+    "teaching_note": "Different materials can go into separate collection slots.",
+    "width": 4608,
+    "height": 3456,
+    "sha256": "aa815dfaafba2d567e12d9d31b4f87cae35487d006c2e0d3b5af8fc630cbc213",
+    "embed": {
+      "file": "embed/recycle.webp",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "b1bf2d1abfa9d87a0fb9e22994422edfc82968f9f09c76e5bac7ebf8c988d401",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "key": "pollution",
+    "english": "Pollution",
+    "arabic": "التلوّث",
+    "file": "originals/pollution.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Air_pollution_by_factory.jpg",
+    "author": "Microrao",
+    "license": "CC BY-SA 4.0",
+    "alt": "Exhaust rising from a factory chimney.",
+    "teaching_note": "This photo shows an example of air pollution.",
+    "width": 2304,
+    "height": 1728,
+    "sha256": "75ab9350fa9952f0a80bea3e67bb720aaf4ed651b505847367c6f3aecc38cfb8",
+    "embed": {
+      "file": "embed/pollution.webp",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "967faeef2960f290458d3a2fc4772b69103f97880bec241475586c458fa247a8",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "destroy-the-rainforests",
+    "english": "Destroy the rainforests",
+    "arabic": "يدمّر الغابات المطيرة",
+    "file": "originals/destroy-the-rainforests.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Degrada%C3%A7%C3%A3o_Florestal_Amaz%C3%B4nia_25.jpg",
+    "author": "Uederson de Amadeu Ferreira",
+    "license": "CC BY-SA 4.0",
+    "alt": "A person stands beside a large cut tree stump in the Amazon rainforest.",
+    "teaching_note": "The stump shows a tree that has been cut; discuss what happens when forest clearing takes place on a large scale.",
+    "width": 3648,
+    "height": 2736,
+    "sha256": "d56f639f968c2d6ad0d53c80f2b163b6fbb0b0c7a62dae115cdb67c4d69c6fc2",
+    "embed": {
+      "file": "embed/destroy-the-rainforests.webp",
+      "width": 1600,
+      "height": 1200,
+      "sha256": "9028e2f3cc7a94a35caafae3d48b5a6999fa6bfe85e8d6d250b82d2ad3d0a825",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  {
+    "key": "use-renewable-energy",
+    "english": "Use renewable energy",
+    "arabic": "يستخدم الطاقة المتجددة",
+    "file": "originals/use-renewable-energy.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_the_desert.jpg",
+    "author": "Dennis Schroeder / NREL",
+    "license": "U.S. public domain",
+    "alt": "Rows of solar panels in a dry landscape.",
+    "teaching_note": "Solar panels turn energy from sunlight into electricity. The photo was taken in Colorado.",
+    "width": 4081,
+    "height": 2521,
+    "sha256": "e821bd6c759f6fd5d84db969c1aa9bd2bf6e03a3b5b508341119a897b7587903",
+    "embed": {
+      "file": "embed/use-renewable-energy.webp",
+      "width": 1600,
+      "height": 988,
+      "sha256": "035bb6c33adba94c6ba863c33cad5f53109c40b95b8cf1756c9879418adcfdf2",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://commons.wikimedia.org/wiki/File:Solar_panels_in_the_desert.jpg"
+  },
+  {
+    "key": "global-warming",
+    "english": "Global warming",
+    "arabic": "الاحتباس الحراري",
+    "file": "originals/global-warming.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:41_Celsius_recorded_on_Thermometer_during_a_Heat_Wave.jpg",
+    "author": "Couch-scratching-cats",
+    "license": "CC BY-SA 2.0",
+    "alt": "A thermometer showing a high outdoor temperature.",
+    "teaching_note": "Global warming is the long-term rise in Earth’s average temperature, not one hot day.",
+    "width": 1491,
+    "height": 1534,
+    "sha256": "1d95a3aa557fb3b5661efc46b8f427a50bdcf8dfc5d5e5e7f61f2189254b1b58",
+    "embed": {
+      "file": "embed/global-warming.webp",
+      "width": 1491,
+      "height": 1534,
+      "sha256": "fbc93c58d6aab0faab021bf249a0ad99194ea7ce19d87d2c214cf47479818456",
+      "changes": "Resized proportionally and compressed to WebP; no crop."
+    },
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  }
+]
