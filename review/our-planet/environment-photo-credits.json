@@ -130,5 +130,82 @@
       "changes": "Resized proportionally and compressed to WebP; no crop."
     },
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  {
+    "key": "protect-environment",
+    "english": "Protect the environment",
+    "arabic": "حماية البيئة",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "Omani learners and a teacher sort recyclable material in a garden.",
+    "teaching_note": "Use the scene to elicit several practical environmental actions rather than one fixed answer.",
+    "embed": {"file": "embed/protect-environment.webp", "width": 1440, "height": 1080, "sha256": "4d8eccc424cd88c9a9b43c61fad2fb7aa8271bf00d9bd8c37c23fd67dffaa429", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "save-water",
+    "english": "Save water",
+    "arabic": "ترشيد استهلاك الماء",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "A learner turns off a school tap.",
+    "teaching_note": "The action is switching off a tap after use.",
+    "embed": {"file": "embed/save-water.webp", "width": 1440, "height": 1080, "sha256": "39e98036a6fe2a17bc1df866f6aeec7102d502b134844577d5f32726824c71ef", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "plant-trees",
+    "english": "Plant trees",
+    "arabic": "غرس الأشجار",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "An Omani learner plants a young tree in a school courtyard.",
+    "teaching_note": "The image shows the planting action clearly.",
+    "embed": {"file": "embed/plant-trees.webp", "width": 1440, "height": 1080, "sha256": "9426b22ec019bd9318551e38347c4931527b896dfb4a7efb577e21a5ef07e5e3", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "switch-off-lights",
+    "english": "Switch off lights",
+    "arabic": "إطفاء المصابيح",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "A hand switches off the classroom lights.",
+    "teaching_note": "The daylight and empty room support the reason for the action.",
+    "embed": {"file": "embed/switch-off-lights.webp", "width": 1440, "height": 1080, "sha256": "d2de8a288f86c53a9d996d6e803a732b21e579d9a33bb2e418e449041a38ef71", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "waste-energy",
+    "english": "Waste energy",
+    "arabic": "هدر الطاقة",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "An empty classroom has electric lights on in daylight.",
+    "teaching_note": "Ask learners to identify why the scene wastes energy.",
+    "embed": {"file": "embed/waste-energy.webp", "width": 1440, "height": 1080, "sha256": "c8ab18184830654e0981dbd0d5391de0b30f0fb6f8ecdc4e33bf3c769db8297c", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "pick-up-rubbish",
+    "english": "Pick up rubbish",
+    "arabic": "التقاط النفايات",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "A learner safely collects litter in a school courtyard.",
+    "teaching_note": "Use the litter picker to discuss safe environmental action.",
+    "embed": {"file": "embed/pick-up-rubbish.webp", "width": 1440, "height": 1080, "sha256": "b3e82a24cfe71ad608cdb0afe568799cee25d22e7474d8d7ce4c476e881221b5", "changes": "Generated at 4:3 and compressed to WebP."}
+  },
+  {
+    "key": "our-planet-cover",
+    "english": "Our Planet cover",
+    "arabic": "غلاف كوكبنا",
+    "source": "Generated specifically for FALAJ AI",
+    "author": "OpenAI image generation tool",
+    "license": "Original project asset",
+    "alt": "An Omani coastal landscape with mountains, sea, oasis and solar panels.",
+    "teaching_note": "Exploratory lesson cover; the question is rendered separately in accessible HTML.",
+    "embed": {"file": "embed/our-planet-cover.webp", "width": 1920, "height": 1080, "sha256": "aab044b558f0fec8e79b51955863d4332c7ac8e0fa1d4952ec1c79e91ed47e2c", "changes": "Generated as a 16:9 lesson cover and compressed to WebP."}
   }
 ]
