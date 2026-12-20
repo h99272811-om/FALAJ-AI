@@ -241,7 +241,23 @@ body:has(#viewer[open]){overflow:hidden}
 .matchImg button[aria-pressed=true]{width:200%;height:auto;cursor:zoom-out}
 #matchScore{margin:12px 0;color:#104d43}
 @media(max-width:700px){.matchBody{grid-template-columns:100%;grid-template-rows:42% 1fr}.matchForm{font-size:16px}}
-</style><header><small>فَلَج AI • الصف الثامن • Unit 1 / Lesson 1</small><h1 dir="ltr">Environment Vocabulary</h1><div>حصتان · ٤٠ دقيقة لكل حصة</div><div style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a download="Falaj.html" class="action" id="downloadLesson" href="./index.html?v=class334c">تنزيل الدرس مع الصور ↓</a><small>صور الأنشطة مدمجة · يلزم الإنترنت للتسجيلات وفتح الكتاب كاملًا</small></div></header><details id="audioSetup" class="no-print"></details><main><nav aria-label="موارد الدرس"><button data-tab="plan">التحضير</button><button data-tab="cards">البطاقات المصورة</button><button data-tab="slides">العرض الصفي</button><button data-tab="worksheet">ورقة العمل</button><button data-tab="activity">التعلم النشط</button><button data-tab="assessment">التقويم</button></nav><div class="toolbar"><button id="print">طباعة المورد</button></div><details id="f-records" class="no-print"><summary>سجل التعلم المحلي للمعلم <span id="f-record-active">No learner record open</span></summary><p>Use aliases only. Lock the records before sharing this device.</p><div dir="rtl" class="f-record-tools"><input id="vaultSecret" type="password" placeholder="عبارة مرور السجل المحلي" aria-label="عبارة مرور السجل المحلي" autocomplete="off" maxlength="200"><input id="vaultRepeat" type="password" placeholder="تأكيد العبارة" aria-label="تأكيد العبارة" autocomplete="off" maxlength="200"><button id="vaultAction"></button><strong role="status" id="vaultStatus"></strong></div><div class="f-record-tools"><label>Learner alias <input id="f-code" maxlength="24" autocomplete="off"></label><button id="f-open" type="button">Open learner</button><button id="f-anonymous" type="button">Close learner</button><button id="f-save" type="button">Save now</button></div><p id="f-record-status" role="status">Anonymous practice is not saved.</p><div class="f-record-tools"><label>عبارة مرور للنسخة المشفرة <input id="backupPass" type="password" autocomplete="new-password" maxlength="200" placeholder="١٠ محارف على الأقل"></label><button id="secureCopy" class="primary" type="button">تصدير مشفّر</button><small>احتفظ بعبارة المرور للاسترجاع. عبارة النسخة الاحتياطية مستقلة عن قفل السجلات المحلية. أغلق سجل الطالب قبل مشاركة الجهاز. ملفات CSV وJSON العادية غير مشفّرة.</small><button id="f-backup" type="button">JSON غير مشفّر</button><label>Restore backup <input id="f-restore" type="file" accept=".json,application/json"></label><button id="f-csv" type="button">Progress CSV</button></div></details><section class="panel english" id="panel"></section><dialog id="f-focus" aria-label="Present a vocabulary card"><div class="f-focus-tools"><button id="f-focus-close">Close</button><button id="f-focus-screen">Full screen</button><output id="f-focus-count"></output><button id="f-focus-shuffle" type="button" aria-pressed="false">Shuffle cards</button><button id="f-focus-previous">Previous card</button><button id="f-focus-next">Next card</button><button id="f-focus-reveal" aria-expanded="false">Reveal word</button></div><div id="f-focus-photo"></div><div id="f-focus-info"></div></dialog><dialog id="f-book-dialog" aria-label="Original textbook page"><button id="f-book-close">Close page</button><div></div></dialog><details class="muted"><summary>المراجع وحدود الاستخدام</summary>Source: Team Together Oman 8A, Trial Edition 2026, Class Book printed pp.14–16, Activity Book printed p.10. Ministry public PDF indexes: CB 16–18, AB 11. Source pages reviewed. Original Ministry audio 1.1 and 1.2 is linked to the matching activities. Supplementary materials are not a substitute for the original book.</details></main><footer>فَلَج AI • نموذج درس واحد للتجربة <span id="f-offline" role="status"> · V3.3.4 · Reveal & Zoom · Pictures included. Ministry recordings and book links require internet access.</span></footer><script>
+</style><style>#field334{border:1px solid #bed6cd;padding:12px 16px;background:white;border-radius:14px;margin:0 0 14px;color:#154c43;text-align:right}
+#field334 summary{font-weight:700;cursor:pointer}
+#field334 details{border-top:1px solid #bfd7ce;padding:12px 0}
+#field334 summary small{color:#78511e}
+#field334 label{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:6px 0;min-width:0}
+#field334 input:not([type=checkbox]),#field334 select{min-width:0;width:auto;max-width:100%;flex:1 1 140px;background:white;color:#183e38;border:1px solid #aac6bc;border-radius:8px;padding:8px;min-height:42px}
+#field334 [hidden]{display:none!important}
+#field334 input[type=checkbox]{width:24px;height:24px}
+.fieldTools,#fieldList{display:flex;flex-wrap:wrap;gap:6px}
+#field334 button{padding:7px 12px;background:#125749;color:white;min-height:43px;font-size:15px}
+.fieldRow,.fieldLine{padding:8px;background:#f3f8f6;margin:7px 0;border-radius:8px}
+.fieldPlayer{background:#f4f9f6;position:sticky;top:0;padding:5px;z-index:2}
+.fieldPlayer audio{display:block;width:100%}
+#fieldStats{white-space:pre-line;line-height:1.9}
+@media(min-width:740px){.fieldLine{display:grid;grid-template-columns:1fr 1fr;gap:15px}}
+@media print{#field334{display:none!important}.fieldPaper{font-size:11pt;direction:rtl;text-align:right}.fieldPaper table{width:100%;table-layout:fixed;border-collapse:collapse}.fieldPaper td,.fieldPaper th{border:1px solid #78968a;padding:2.3mm;overflow-wrap:anywhere}.fieldPaper tr{break-inside:avoid}.fieldPaper p{overflow-wrap:anywhere}}
+</style><header><small>فَلَج AI • الصف الثامن • Unit 1 / Lesson 1</small><h1 dir="ltr">Environment Vocabulary</h1><div>حصتان · ٤٠ دقيقة لكل حصة</div><div style="margin-top:12px;display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a download="Falaj.html" class="action" id="downloadLesson" href="./index.html?v=field334">تنزيل الدرس مع الصور ↓</a><small>صور الأنشطة مدمجة · يلزم الإنترنت للتسجيلات وفتح الكتاب كاملًا</small></div></header><details id="audioSetup" class="no-print"></details><main><nav aria-label="موارد الدرس"><button data-tab="plan">التحضير</button><button data-tab="cards">البطاقات المصورة</button><button data-tab="slides">العرض الصفي</button><button data-tab="worksheet">ورقة العمل</button><button data-tab="activity">التعلم النشط</button><button data-tab="assessment">التقويم</button></nav><div class="toolbar"><button id="print">طباعة المورد</button></div><details id="f-records" class="no-print"><summary>سجل التعلم المحلي للمعلم <span id="f-record-active">No learner record open</span></summary><p>Use aliases only. Lock the records before sharing this device.</p><div dir="rtl" class="f-record-tools"><input id="vaultSecret" type="password" placeholder="عبارة مرور السجل المحلي" aria-label="عبارة مرور السجل المحلي" autocomplete="off" maxlength="200"><input id="vaultRepeat" type="password" placeholder="تأكيد العبارة" aria-label="تأكيد العبارة" autocomplete="off" maxlength="200"><button id="vaultAction"></button><strong role="status" id="vaultStatus"></strong></div><div class="f-record-tools"><label>Learner alias <input id="f-code" maxlength="24" autocomplete="off"></label><button id="f-open" type="button">Open learner</button><button id="f-anonymous" type="button">Close learner</button><button id="f-save" type="button">Save now</button></div><p id="f-record-status" role="status">Anonymous practice is not saved.</p><div class="f-record-tools"><label>عبارة مرور للنسخة المشفرة <input id="backupPass" type="password" autocomplete="new-password" maxlength="200" placeholder="١٠ محارف على الأقل"></label><button id="secureCopy" class="primary" type="button">تصدير مشفّر</button><small>احتفظ بعبارة المرور للاسترجاع. عبارة النسخة الاحتياطية مستقلة عن قفل السجلات المحلية. أغلق سجل الطالب قبل مشاركة الجهاز. ملفات CSV وJSON العادية غير مشفّرة.</small><button id="f-backup" type="button">JSON غير مشفّر</button><label>Restore backup <input id="f-restore" type="file" accept=".json,application/json"></label><button id="f-csv" type="button">Progress CSV</button></div></details><section class="panel english" id="panel"></section><dialog id="f-focus" aria-label="Present a vocabulary card"><div class="f-focus-tools"><button id="f-focus-close">Close</button><button id="f-focus-screen">Full screen</button><output id="f-focus-count"></output><button id="f-focus-shuffle" type="button" aria-pressed="false">Shuffle cards</button><button id="f-focus-previous">Previous card</button><button id="f-focus-next">Next card</button><button id="f-focus-reveal" aria-expanded="false">Reveal word</button></div><div id="f-focus-photo"></div><div id="f-focus-info"></div></dialog><dialog id="f-book-dialog" aria-label="Original textbook page"><button id="f-book-close">Close page</button><div></div></dialog><details class="muted"><summary>المراجع وحدود الاستخدام</summary>Source: Team Together Oman 8A, Trial Edition 2026, Class Book printed pp.14–16, Activity Book printed p.10. Ministry public PDF indexes: CB 16–18, AB 11. Source pages reviewed. Original Ministry audio 1.1 and 1.2 is linked to the matching activities. Supplementary materials are not a substitute for the original book.</details></main><footer>فَلَج AI • نموذج درس واحد للتجربة <span id="f-offline" role="status"> · V3.3.4 · Reveal & Zoom · Pictures included. Ministry recordings and book links require internet access.</span></footer><script>
 const audioFiles=[];
 const pristine=audioFiles.length?'':'<!doctype html>'+document.documentElement.outerHTML;
 const localSound=audioFiles.map(src=>{
@@ -437,6 +453,150 @@ function gradeSlides(root,k){
   render();
  };
 }
+function fieldPanel(rows){
+ const root=document.createElement('details');
+ root.id='field334';root.dir='rtl';root.dataset.fIgnore='';
+ document.querySelector('#panel').prepend(root);
+ const key='falaj.334.field.v1';
+ const checks=['فتح الدرس وظهور الصور','ملء الشاشة والعودة للشريحة','وضوح النص وتكبير الصفحة من آخر الصف','لمس البطاقات والكشف ثم الإخفاء','المطابقة وسحب العبارات أو نقلها باللمس','التصحيح وإعادة المحاولة','تشغيل الصوت دون شبكة في النسخة المجهّزة','حفظ رمز تجريبي واستعادته بعد إعادة الفتح'];
+ const sounds=[...cards.map(c=>c[0]),'Track 1.1','Track 1.2'];
+ const statuses=['لم يُفحص','اجتاز','يحتاج معالجة'];
+ const title=['الهاتف الفعلي','السبورة الذكية','المراجعة السمعية البشرية','أثر التعلم في الحصة الأولى','مطابقة الاستمارة'];
+ const input=(id,label,type='text')=>'<label>'+label+'<input data-fd="'+id+'" type="'+type+'" maxlength="110" '+(type==='number'?'min="0" max="999" step="1"':'')+'></label>';
+ const choose=(id,label,options)=>'<label>'+label+'<select data-fd="'+id+'">'+options.map((x,i)=>'<option value="'+(i||'')+'">'+x+'</option>').join('')+'</select></label>';
+ const line=(s,i,t)=>'<div class="fieldLine">'+choose(s+'q'+i,'<bdi>'+t+'</bdi>',statuses)+input(s+'n'+i,'شاهد أو خلل')+'</div>';
+ const part=(s,body)=>'<details data-area="'+s+'"><summary>'+title[s]+' <small id="state'+s+'"></small></summary>'+input(s+'date','تاريخ التنفيذ','date')+body+'</details>';
+ root.innerHTML='<summary>سجل التحقق الميداني</summary><p>للمعلم فقط. سجّل المشاهدات الفعلية دون أسماء أو رموز طلاب. المسودة محلية غير مشفّرة، مستقلة عن سجلات المتعلمين. صدّرها قبل تغيير الجهاز.</p><div class="fieldTools"><button id="fieldOut">حفظ ملف المتابعة</button><button id="fieldIn">استيراد ودمج</button><input id="fieldFile" type="file" accept=".json" hidden><button id="fieldPrint">طباعة التقرير</button><button id="fieldNew">جلسة جديدة</button></div><p id="fieldMsg" role="status"></p>'+
+ [0,1].map(s=>part(s,input(s+'device','طراز الجهاز والمتصفح')+'<p>سجّل النتيجة بعد الاختبار على الجهاز. دوّن أي إجراء بديل احتجت إليه.</p>'+checks.map((t,i)=>line(s,i,t)).join(''))).join('')+
+ part(2,input('source','جهاز الإخراج ومكان الاستماع')+'<p>استمع من آخر الصف. تحقّق من اكتمال البداية والنهاية وصحة العبارة ووضوحها وتوازن الصوت. اضغط اسم المقطع لتشغيله، ثم سجّل حكمك. التشغيل لا يمنح اجتيازًا تلقائيًا.</p><div class="fieldPlayer"><bdi id="fieldTrack"></bdi><audio controls preload="none"></audio></div>'+sounds.map((t,i)=>'<button data-hear="'+i+'" dir="ltr">▶ '+t+'</button>'+line(2,i,'حكم المستمع')).join(''))+
+ part(3,'<p>استخدم المهمة القبلية في الشريحة ٣ والختامية في ١٢ قبل تقديم الدعم. اجمع تقديرات المعلم المكتملة لنفس الطلبة فقط. لا تضمّن رموزًا من صف آخر.</p>'+input('attendance','عدد الحاضرين','number')+input('involved','عدد المشاركين مرة على الأقل','number')+'<button id="fieldPick">اختيار سجلات الحصة</button><div id="fieldList"></div><div id="fieldStats"></div>'+input('nextStep','الإجراء العلاجي أو الإثرائي التالي'))+
+ part(4,'<p>هذه بنود الدليل الداخلي. أدخل رقم البند وصفحته من نسخة معتمدة قبل تسجيل المطابقة. اترك ما لم تتحقق منه فارغًا. أي بنود إضافية تُراجع بصورة مستقلة.</p>'+input('ref','عنوان الاستمارة والإصدار والجهة')+rows.map(([t,n,a,b],i)=>'<div class="fieldRow"><b>'+t+' · '+n+'</b><p>'+a+' '+b+'</p>'+input('r'+i,'رقم البند والصفحة')+choose('v'+i,'حالة الربط',['لم يُراجع','مطابق','جزئي','لا يقابله بند'])+'</div>').join('')+input('extra','بنود أخرى أو فروق في الإصدار')) ;
+ const get=id=>root.querySelector('#'+id), fields=[...root.querySelectorAll('[data-fd]')],msg=get('fieldMsg');
+ const form=Object.fromEntries(fields.map(f=>[f.dataset.fd,f]));
+ let stats=null,previous=null,blocked=false;
+ const data=()=>({version:1,values:Object.fromEntries(fields.map(f=>[f.dataset.fd,f.value])),stats});
+ function valid(v){
+  if(v?.version!==1||!v.values||Object.keys(v.values).length!==fields.length)throw Error();
+  for(const [id,f] of Object.entries(form)){
+   const x=v.values[id],clone=f.cloneNode(true);
+   if(typeof x!=='string'||x.length>110)throw Error();
+   clone.value=x;if(clone.value!==x||!clone.checkValidity())throw Error()
+  }
+  const m=v.stats;
+  if(m!==null){
+   const names=['selected','paired','pre','post','up','same','down','indPre','indPost'];
+   if(Object.keys(m).length!==names.length||names.some(k=>!Number.isSafeInteger(m[k])||m[k]<0)||m.selected>90||m.paired>m.selected||m.up+m.same+m.down!==m.paired||m.pre>8*m.paired||m.post>8*m.paired||Math.max(m.indPre,m.indPost)>m.paired)throw Error()
+  }return v
+ }
+ function metric(){
+  let a=form.attendance.value,p=form.involved.value;
+  const m=stats;
+  const validCount=a!==''&&Number(a)>0&&form.attendance.checkValidity()&&form.involved.checkValidity();
+  const out=[];
+  if(validCount&&p!==''&&+p<=+a)out.push('المشاركة '+p+' من '+a+' ('+(100*p/a).toFixed(1)+'٪)');
+  else out.push('المشاركة غير محسوبة. تحقّق من الحضور والمشاركة.');
+  if(!m||!m.paired)out.push('لا توجد أزواج مكتملة لحساب التغيّر.');
+  else if(!validCount||m.selected>+a)out.push('راجع عدد الحاضرين وعدد السجلات المحددة قبل عرض النتائج.');
+  else{
+   const n=m.paired,avg=v=>(v/n).toFixed(2);
+   out.push('مكتمل '+n+' من '+m.selected+' محددًا • مستبعد لنقص البيانات '+(m.selected-n),'متوسط القبلي '+avg(m.pre)+' من ٨ • الختامي '+avg(m.post)+' من ٨ • التغيّر '+avg(m.post-m.pre)+' نقطة','تحسّن '+m.up+' • استقر '+m.same+' • تراجع '+m.down,'الدرجة الكاملة في استقلالية الجمل من أصل '+n+' • قبلي '+m.indPre+' • ختامي '+m.indPost,'هذه لقطة عند الحساب. أعد الاختيار بعد أي تعديل. راجع مقدار الدعم قبل تفسير الفرق، فهو لا يثبت السببية.')
+  }return out
+ }
+ function refresh(){
+  for(let s=0;s<3;s++){
+   const n=s===2?14:8,items=Array.from({length:n},(_,i)=>form[s+'q'+i].value);
+   get('state'+s).textContent=items.filter(Boolean).length+' / '+n+' • للمعالجة '+items.filter(x=>x==='2').length
+  }
+  get('state4').textContent='روابط موثقة يدويًا '+rows.filter((_,i)=>form.ref.value.trim()&&form['4date'].value&&form['r'+i].value.trim()&&form['v'+i].value).length+' / '+rows.length;
+  get('fieldStats').textContent=metric().join('\n');
+ }
+ function apply(v){
+  fields.forEach(f=>f.value=v.values[f.dataset.fd]);stats=v.stats;get('fieldList').replaceChildren();refresh()
+ }
+ function save(){
+  refresh();
+  try{
+   if(blocked||localStorage.getItem(key)!==previous)throw Error();
+   const raw=JSON.stringify(valid(data()));localStorage.setItem(key,raw);previous=raw;msg.textContent='حُفظت المسودة في هذا المتصفح.'
+  }catch{msg.textContent='لم تُحفظ المسودة. تحقّق من الحقول والتخزين وتغييرات التبويبات الأخرى. صدّر ملفك قبل المغادرة.'}
+ }
+ try{previous=localStorage.getItem(key);if(previous!==null)apply(valid(JSON.parse(previous)))}catch{blocked=true;msg.textContent='تعذر فتح المسودة. لن تُستبدل.'}
+ refresh();
+ root.oninput=e=>{if(e.target.dataset.fd)save()};
+ root.onchange=e=>{if(e.target.dataset.fd)save()};
+ const player=root.querySelector('audio');
+ root.querySelectorAll('[data-hear]').forEach(b=>b.onclick=()=>{
+  stopSound();const i=+b.dataset.hear;get('fieldTrack').textContent=sounds[i];
+  player.src=i<12?falajClip(i)[0]:localSound[i-12]||falajTracks[i-12];
+  player.play().catch(()=>get('fieldTrack').textContent='تعذّر التشغيل. تحقّق من الاتصال أو افتح النسخة المجهّزة بالصوت.')
+ });
+ root.ontoggle=()=>{if(!root.open){player.pause();get('fieldList').replaceChildren()}};
+ root.querySelector('[data-area="2"]').ontoggle=e=>{if(!e.target.open)player.pause()};
+ get('fieldPick').onclick=()=>{
+  const list=get('fieldList');list.replaceChildren();
+  try{
+   const codes=Object.keys(falajRecords.read().learners);
+   if(!codes.length){list.textContent='لا توجد سجلات على هذا الجهاز.';return}
+   codes.forEach(c=>{const l=document.createElement('label'),box=document.createElement('input');box.type='checkbox';box.value=c;l.append(box,document.createTextNode(c));list.append(l)});
+   const ok=document.createElement('button');ok.textContent='حساب وحفظ المجاميع فقط';list.append(ok);
+   ok.onclick=()=>{
+    const checked=[...list.querySelectorAll(':checked')];if(!checked.length)return;
+    const learners=falajRecords.read().learners;
+    const m={selected:checked.length,paired:0,pre:0,post:0,up:0,same:0,down:0,indPre:0,indPost:0};
+    for(const x of checked){
+     const v=learners[x.value]?.observation?.values;
+     const sum=k=>[0,1,2,3].reduce((a,i)=>a+(['0','1','2'].includes(v?.[k+i])?Number(v[k+i]):NaN),0);
+     const a=sum('pre'),b=sum('post');if(!Number.isFinite(a+b))continue;
+     m.paired++;m.pre+=a;m.post+=b;m[b>a?'up':b<a?'down':'same']++;m.indPre+=Number(v.pre2==='2');m.indPost+=Number(v.post2==='2')
+    }
+    if(stats&&!confirm('استبدال ملخص هذه الحصة بالمجاميع الجديدة؟'))return;
+    stats=m;list.replaceChildren();save()
+   }
+  }catch{list.textContent='افتح قفل السجلات أولاً أو تحقق من التخزين.'}
+ };
+ get('fieldOut').onclick=()=>{
+  try{
+   const u=URL.createObjectURL(new Blob([JSON.stringify(valid(data()))],{type:'application/json'}));
+   const a=document.createElement('a');a.href=u;a.download='Falaj-Field-'+Date.now()+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),10000)
+  }catch{msg.textContent='راجع الحقول قبل التصدير.'}
+ };
+ get('fieldIn').onclick=()=>get('fieldFile').click();
+ get('fieldFile').onchange=async e=>{
+  const f=e.target.files[0];e.target.value='';if(!f)return;
+  try{
+   if(f.size>100000)throw Error();
+   const inc=valid(JSON.parse(await f.text())),v=data();
+   const areas=[...root.querySelectorAll('[data-area]')];
+   let count=0;
+   for(const area of areas){
+    const n=+area.dataset.area,ids=[...area.querySelectorAll('[data-fd]')].map(x=>x.dataset.fd);
+    if(!ids.some(i=>inc.values[i])&&!(n===3&&inc.stats))continue;
+    const old=ids.some(i=>v.values[i])||(n===3&&v.stats);
+    if(!confirm((old?'استبدال القسم كاملًا؟ ':'استيراد القسم؟ ')+title[n]+' • '+inc.values[n+'date']))continue;
+    ids.forEach(i=>v.values[i]=inc.values[i]);if(n===3)v.stats=inc.stats;count++
+   }
+   if(count){apply(v);save()}else msg.textContent='لم تُغيّر المسودة.'
+  }catch{msg.textContent='ملف غير صالح. لم تُغيّر المسودة.'}
+ };
+ get('fieldNew').onclick=()=>{
+  if(!confirm('احفظ ملف المتابعة أولاً. هل تريد تصفير هذه المسودة فقط؟'))return;
+  fields.forEach(f=>f.value='');stats=null;get('fieldList').replaceChildren();save()
+ };
+ const val=id=>{const f=form[id];return f.value?escText(f.tagName==='SELECT'?f.selectedOptions[0].textContent:f.value):'____________'};
+ function printField(){player.pause();
+  const pages=title.map((t,s)=>{
+   const header='<div dir="rtl" class="fieldPaper"><h2>'+t+'</h2><p>تاريخ التنفيذ '+val(s+'date')+'</p>';
+   let body='';
+   if(s<3)body='<p>الجهاز ومكان التحقق '+val(s===2?'source':s+'device')+'</p><table><tr><th>الفحص</th><th>النتيجة</th><th>شاهد أو خلل</th></tr>'+(s===2?sounds:checks).map((x,i)=>'<tr><td>'+x+'</td><td>'+val(s+'q'+i)+'</td><td>'+val(s+'n'+i)+'</td></tr>').join('')+'</table>';
+   if(s===3)body='<p>الحضور '+val('attendance')+' • المشاركة '+val('involved')+'</p>'+(stats?metric().map(x=>'<p>'+x+'</p>').join(''):'<table><tr><th>المقياس</th><th>القبلي</th><th>الختامي</th></tr>'+['عدد الطلبة أنفسهم في القياسين','متوسط المجموع من ٨','عدد من حققوا نقطتين في استقلالية الجمل','عدد من تلقوا دعمًا'].map(x=>'<tr><td>'+x+'</td><td></td><td></td></tr>').join('')+'</table><p>تحسّن ______ &nbsp; استقر ______ &nbsp; تراجع ______ &nbsp; غير مكتمل ______</p><p>التغيّر في المتوسط ______ نقطة &nbsp; &nbsp; نسبة المشاركة ______ ٪</p>')+'<h3>الخطوة التالية</h3><p>'+val('nextStep')+'</p><p>للمقارنة استخدم إجراءات مناسبة، ومفردات دقيقة، وجملًا مستقلة، وتعليلًا. قدّر كل محك من صفر إلى نقطتين في المهمتين. اترك غير المرصود فارغًا وسجّل المساعدة بصورة منفصلة.</p><p>شاهد من أداء الطلبة _________________________________________________________</p><p>موعد إعادة القياس ____________________ &nbsp; ما الذي سيتغير في التدريس؟ __________________</p>';
+   if(s===4)body='<p>ربط داخلي للمراجعة • المرجع '+val('ref')+'</p><table><tr><th>المحور الداخلي</th><th>الحصة والشرائح</th><th>المرجع</th><th>المطابقة</th></tr>'+rows.map(([x,n],i)=>'<tr><td>'+x+'</td><td>'+n+'</td><td>'+val('r'+i)+'</td><td>'+val('v'+i)+'</td></tr>').join('')+'</table><p>فروق الإصدار '+val('extra')+'</p>';
+   return printSheet('Our Planet · Field review',header+body+'</div>')
+  });
+  printHost.innerHTML=pages.join('');document.body.classList.add('printing-resource')
+ }
+ get('fieldPrint').onclick=()=>{printField();try{window.print()}finally{finishPaper()}}
+}
+
 function evidenceGuide(){
  const rows=[
  ['تحصيل المفردات','١ · ٧ و١١','يصنّف المتعلم العبارات ويجيب مستقلًا. يطلب المعلم تعليل مثالين.','سجّل الصحيح من ١٢ ومن ٣ قبل عرض الحل.'],
@@ -453,7 +613,7 @@ function evidenceGuide(){
  ['اللوائح','خارج العرض','يراجع المعلم والإدارة إذن الاستخدام وسياسة بيانات الطلبة.','شاهد إداري مستقل. لا يثبت التشفير وحده الامتثال.'],
  ['المبادرات','متابعة ميدانية','ينفذ الطلبة مبادرة بيئية عند اعتمادها ويوثّق المعلم التنفيذ.','شاهد خارجي. قارن القياس الفعلي قبل المبادرة وبعدها.']
  ];
- const host=document.querySelector('.teacher-notes');if(!host)return;
+ fieldPanel(rows);const host=document.querySelector('.teacher-notes');if(!host)return;
  host.insertAdjacentHTML('beforeend','<details dir="rtl" id="evidenceGuide"><summary>دليل الشواهد الصفية ومحك التصحيح</summary><p>دليل مقترح للملاحظة، وترتيبه داخلي. الرقم الأول للحصة ثم أرقام الشرائح. لم تتم مطابقته مع استمارة رسمية.</p><p>في المهمتين المستقلتين، اترك غير المرصود فارغًا. أعط صفرًا لغياب الدليل في عمل مرصود، ونقطة للتطبيق الجزئي، ونقطتين للأداء المكتمل. طبّق ذلك على ثلاثة إجراءات مختلفة، ودقة المفردات، ووضوح الجمل المستقلة، وربط سبب مناسب بإجراء. لا تُحسب الجمل المنسوخة إنتاجًا مستقلًا.</p>'+rows.map(([topic,slide,action,proof])=>'<article class="exercise"><strong>'+topic+' · '+slide+'</strong><p>'+action+'</p><p>'+proof+'</p></article>').join('')+'</details>')
 }
 
