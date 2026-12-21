@@ -79,7 +79,7 @@ b.onclick=async()=>{
  const files=await Promise.all(['Our-Planet-Lesson.zip','Our-Planet-Homework.zip','Falaj-Student.pdf'].map(async name=>{
  const r=await fetch(root+'our-planet-334/'+name+'?v=bundle374',{credentials:'omit',signal:AbortSignal.timeout(60000)});
  if(!r.ok)throw Error();const bytes=await r.arrayBuffer();const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),v=>v.toString(16).padStart(2,'0')).join('');
- if(hash!==({"Our-Planet-Lesson.zip": "4e5a7a316d3493fc240e0225c362eeff1ca887afb5c76c6a1730bd1299e268b6", "Our-Planet-Homework.zip": "45f35252c36c880c84ae61ba94b38cd50cf481d7bbebf4fa410de49dff45b2c7", "Falaj-Student.pdf": "71c154e945ee759de4fae71426cc667be795dd63bf5e19a64b60848013963a78"})[name])throw Error();return new File([bytes],name,{type:name.endsWith('pdf')?'application/pdf':'application/zip'})}));
+ if(hash!==({"Our-Planet-Lesson.zip": "4e5a7a316d3493fc240e0225c362eeff1ca887afb5c76c6a1730bd1299e268b6", "Our-Planet-Homework.zip": "45f35252c36c880c84ae61ba94b38cd50cf481d7bbebf4fa410de49dff45b2c7", "Falaj-Student.pdf": "71c154e945ee759de4fae71426cc667be795dd63bf5e19a64b60848013963a78"})[name])throw Error();return new File([bytes],name.endsWith('pdf')?'Grade-8-English-Worksheet.pdf':name,{type:name.endsWith('pdf')?'application/pdf':'application/zip'})}));
  await load;
  const doc=frame.contentDocument,get=id=>doc.getElementById(id);
  for(const [k,v] of Object.entries({grade:'8',term:'الأول',subject:'English',unit:'1',lesson:'Our Planet • Environment vocabulary',lessonNumber:'1',source:'Team Together Oman 8A · FALAJ AI · Parts 1 and 2'}))get(k).value=v;
