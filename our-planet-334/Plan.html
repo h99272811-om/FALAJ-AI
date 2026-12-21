@@ -38,15 +38,15 @@ body:has(>#parent371)>*:not(#parent371),body:has(#paper .form371)>*:not(#paper){
 
 }
 </style>
-<header><div dir=ltr><small>FALAJ AI　/　V3.7.2 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
+<header><div dir=ltr><small>FALAJ AI　/　V3.7.3 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
 <dialog id="transfer37" style="max-width:min(94vw,590px);border:0;border-radius:18px;color:#153d39"><h2>تعبئة التحضير في نور</h2><p dir="auto" id="heading37"></p><p class="info" id="state37"></p>
-<details id="setup37"><summary>تثبيت إضافة التعبئة مرة واحدة</summary>
-<p>١. <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/NoorFill.zip" target="_blank" rel="noopener">نزّل الإضافة</a> وفك الضغط في مجلد خاص بها.</p>
+<details id="setup37"><summary>تثبيت إضافة نور أو تحديثها إلى 3.7.3</summary>
+<p>١. <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/NoorFill.zip?v=route373" target="_blank" rel="noopener">نزّل الإضافة 3.7.3</a> وفك الضغط. للتحديث استبدل ملفات الإضافة في مجلدها ثم اضغط زر إعادة تحميل الإضافة وافق على الصلاحية إن طُلبت، وحدّث فَلَج.</p>
 <p>٢. افتح صفحة الإضافات <bdi>chrome://extensions</bdi> أو <bdi>edge://extensions</bdi>. فعّل وضع المطوّر واختر «تحميل إضافة غير مضغوطة» وحدد مجلد manifest.json.</p>
-<p>٣. احفظ المسودة، ثم أعد تحميل <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/Plan.html?v=layout372" target="_blank" rel="noopener">المحرر المنشور</a>. افتح «إضافة تحضير» للمادة في <a href="https://lms.moe.gov.om/" target="_blank" rel="noopener">نور</a> في المتصفح نفسه.</p></details>
+<p>٣. احفظ المسودة، ثم أعد تحميل <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/Plan.html?v=route373" target="_blank" rel="noopener">المحرر المنشور</a>. سجّل الدخول إلى نور في المتصفح نفسه. ستفتح الإضافة التحضير تلقائيًا.</p></details>
 <p>ستحاول الإضافة تعبئة العنوان والمخرجات والمفاهيم والتهيئة والإجراءات والتقويمين والملاحظة الأسبوعية في الحقول الفارغة فقط. راجع الصف والقوائم وتاريخ النشر يدويًا.</p>
-<b>الملاحظة الموجهة للأسرة</b><p dir="auto" id="note37"></p><p role="status" id="res37"></p>
-<div class="row"><button class="go" id="confirm37">تعبئة الحقول دون نشر</button><button id="back37">رجوع</button></div></dialog><main>
+<details><summary>إعداد الوجهة · اللغة الإنجليزية للصف الثامن</summary><p>يُحفظ رابط المقرر على هذا الجهاز بعد التحقق. عند تغيير المقرر أدخل رابط إضافة التحضير الجديد. لا تدخل كلمة مرور.</p><label for="dest373">رابط النموذج في نور (اختياري)</label><input id="dest373" type="url" dir="ltr" autocomplete="off" style="width:100%" placeholder="https://lms.moe.gov.om/teacher/courses/add_preparation/…"></details><b>الملاحظة الموجهة للأسرة</b><p dir="auto" id="note37"></p><p role="status" id="res37"></p>
+<div class="row"><button class="go" id="confirm37">فتح نور وتعبئة التحضير</button><button id="back37">رجوع</button></div></dialog><main>
 <nav id="parts"><button>١ · كتاب الطالب</button><button>٢ · كتاب النشاط</button></nav>
 <nav id="views"><button>حقول نور</button><button>بطاقة الحصة</button><button>الشواهد الإشرافية</button></nav>
 <div class="row"><button class="go" style="flex:auto" id="fill37"><svg width="21" height="21" style="vertical-align:middle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v7h18v-7M12 16V3M5 10l7-7 7 7"/></svg> تعبئة التحضير في نور</button><button id="print" class="go">طباعة التحضير / حفظ PDF</button><button id="get">↓ تنزيل التحضير Word</button></div><div id="status" role="status"></div><div id="work"></div>
@@ -180,17 +180,20 @@ $('fill37').onclick=()=>{
  $('note37').textContent=clean372(d.note);
  $('heading37').textContent=d.title;
  $('res37').textContent='';
- const ok=root37.documentElement.dataset.noor37==='ready';
+ const ok=root37.documentElement.dataset.noorRoute==='373';
+ const preset=parent.location.hash.match(/^#noor-plan[?]cid=([A-Za-z0-9_-]{5,180})$/);
+ if(preset&&!$('dest373').value)$('dest373').value='https://lms.moe.gov.om/teacher/courses/add_preparation/cid:'+preset[1];
  $('confirm37').disabled=!ok||!d.title.trim()||!d.goals.trim();
  $('setup37').open=!ok;
- $('state37').textContent=ok?'الإضافة متصلة. افتح نموذج إضافة تحضير واحدًا في نور.':'يتطلب الاتصال تثبيت الإضافة وفتح النسخة المنشورة في كروم أو إيدج على الحاسوب.';
+ $('state37').textContent=ok?'ستفتح الإضافة نموذج اللغة الإنجليزية للصف الثامن تلقائيًا وتتحقق منه قبل التعبئة. راجع الحقول في نور قبل الحفظ.':'ثبّت إضافة نور 3.7.3 أو حدّث الإصدار القديم، ثم أعد تحميل فَلَج في كروم أو إيدج على الحاسوب.';
  $('transfer37').showModal();
  $('confirm37').onclick=()=>{
  $('confirm37').disabled=true;
- const receive=e=>{clearTimeout(t);$('res37').textContent=e.detail};
- const t=setTimeout(()=>{root37.removeEventListener('falaj37result',receive);$('res37').textContent='تعذر التأكد من النتيجة. تحقق من نور قبل المحاولة مرة أخرى.'},15000);
+ $('res37').textContent='جارٍ تحديد المقرر والتحقق من نموذج نور…';
+ const receive=e=>{clearTimeout(t);$('confirm37').disabled=false;$('res37').textContent=e.detail};
+ const t=setTimeout(()=>{root37.removeEventListener('falaj37result',receive);$('res37').textContent='تعذر التأكد من النتيجة. تحقق من نور قبل المحاولة مرة أخرى.';$('confirm37').disabled=false;},30000);
  root37.addEventListener('falaj37result',receive,{once:true});
- root37.dispatchEvent(new CustomEvent('falaj37',{detail:JSON.stringify(payload)}))
+ root37.dispatchEvent(new CustomEvent('falaj37',{detail:JSON.stringify({fields:payload,route:$('dest373').value.trim()})}))
  }
 };
 $('back37').onclick=()=>$('transfer37').close()
