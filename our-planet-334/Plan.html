@@ -5,8 +5,13 @@ button,input,textarea,select{font:inherit;border:1px solid #b7ceca;background:wh
 @media(max-width:550px){main{padding:9px}button{font-size:14px}section,details{padding:10px}.step{grid-template-columns:1fr}header b{font-size:17px}}
 @page{size:A4;margin:14mm}
 @media print{body{background:white;font:11pt/1.38 Arial,sans-serif;color:#193935}header,main{display:none}#paper{display:block}article+article{break-before:page}h1{color:#104f4a;margin:3mm 0;font-size:19pt}h3{color:#0d6056;font-size:12pt;margin-top:3mm;break-after:avoid}p{white-space:pre-wrap;overflow-wrap:anywhere;margin:1mm 0}article>div{border-top:1px solid #abc7bf;margin-top:3mm;padding-top:1mm;break-inside:avoid}.step{display:grid;grid-template-columns:30mm 1fr;padding:2mm 0;margin:1mm 0;border-bottom:1px solid #dbe6e1;break-inside:avoid}.mast{color:#0b645b;font-weight:bold;letter-spacing:1pt}article.compact{font-size:11pt;line-height:1.38}.compact h3{margin-top:2mm}.compact .step{padding:1mm 0}}
+.picker{margin:9px 0 18px;padding:0;border:1px solid #87afa7;overflow:hidden}
+.picker summary{padding:11px 13px;background:#edf7f3;color:#0a5049;overflow-wrap:anywhere}
+.picker summary span{font-weight:400;color:#193c38}.picker .choices{padding:6px 13px;max-height:275px;overflow:auto}
+.picker label{padding:7px 0;border-bottom:1px solid #e2ede7;cursor:pointer}.picker label:last-child{border:none}
+.picker input{margin-left:8px}.picker .choices label:has(:checked){font-weight:650;color:#06655a}
 </style>
-<header><div dir=ltr><small>FALAJ AI　/　V3.6 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
+<header><div dir=ltr><small>FALAJ AI　/　V3.6.1 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
 <main>
 <nav id="parts"><button>١ · كتاب الطالب</button><button>٢ · كتاب النشاط</button></nav>
 <nav id="views"><button>حقول نور</button><button>بطاقة الحصة</button><button>الشواهد الإشرافية</button></nav>
@@ -46,15 +51,25 @@ home:'Complete Photocopiable 1 if supplied. Otherwise revise the five sentences 
 ev:[['3–4','Context and picture clues','Record two separate first scores out of six. Recheck the missed expression without the picture.'],['5','Flexible language use','Collect two valid verb–object pairs and ask why each fits.'],['2 → 6–7','Writing progress','Compare first and final drafts. Count meaningful sentences and different expressions. Record one edit and its reason.']]
 }];
 const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
-const initials=plans.map((p,i)=>{const d={...p,concepts:words.join(', ')+'.',classroom:'',date:'',week:'',publish:true,term:false,share:false};p.out.forEach((x,j)=>{d['o'+j]=x;d['l'+j]=''});p.steps.forEach(([a,b,t],j)=>{d['s'+j]=t});return d});
+const options36={
+ level:['التذكّر','التقييم','الإبداع'],
+ strategy:['الفصل المقلوب','التعلم التعاوني','التعلم التشاركي','التعلم الذاتي','التعلم بالاكتشاف','التعلم المبني على حل المشكلات','التعلم المبني على المشاريع','التعلم المبني على اللعب','التعلم بالنمذجة'],
+ source:['جهاز عرض البيانات','جهاز الحاسب','صورة توضيحية','عروض تقديمية','نماذج مجسمة','الوسائط الاجتماعية','أخرى']
+};
+const initials=plans.map((p,i)=>{const d={...p,concepts:words.join(', ')+'.',strategy:i?'التعلم الذاتي، التعلم التشاركي، التعلم بالاكتشاف':'التعلم التعاوني، التعلم بالنمذجة، التعلم المبني على حل المشكلات',source:'جهاز عرض البيانات، جهاز الحاسب، صورة توضيحية، عروض تقديمية',classroom:'',date:'',week:'',publish:true,term:false,share:false};p.out.forEach((x,j)=>{d['o'+j]=x;d['l'+j]=j===2?'الإبداع':(!i&&j===0?'التذكّر':'')});p.steps.forEach(([a,b,t],j)=>{d['s'+j]=t});return d});
 let part=0,view=0,storeKey=i=>'falaj.ourplanet.plan36.'+i;
 const drafts=initials.map((p,i)=>{const d={...p};try{const o=JSON.parse(localStorage.getItem(storeKey(i)));if(o)for(const k of Object.keys(d))if(['string','boolean'].includes(typeof d[k])&&typeof o[k]===typeof d[k])d[k]=o[k]}catch{}return d});
 const labels={title:'العنوان *',concepts:'المفاهيم',warm:'التهيئة / التمهيد / التعلم القبلي',form:'التقويم التكويني',exit:'التقويم الختامي',note:'ملاحظات ضمن خطة الدراسة الأسبوعية (يشاهدها الطالب وولي الأمر)',methods:'الاستراتيجيات',resources:'المصادر التعليمية',diff:'التمايز',home:'الواجب المنزلي'};
 let d,p;
 function stages(){let total=0;const a=p.steps.map(([a,b],j)=>{const t=decks[part].slice(a-1,b).reduce((n,s)=>n+s.min,0);total+=t;return [t+' min · S'+a+(a===b?'':'–'+b),d['s'+j]]});if(total!==40)throw Error('Check times');return a}
-function fields(){return [['العنوان',d.title],['شجرة الكتاب','Grade 8 · English · First · Unit 1 · '+p.ref],...p.out.map((_,i)=>['المخرج التعليمي '+(i+1),d['o'+i]+(d['l'+i]?'\nالمستوى المقترح — '+d['l'+i]:'')]),...[['methods'],['resources']].map(([k])=>[labels[k]+' (مقترح)',d[k]]),[labels.concepts,d.concepts],[labels.warm,d.warm],['إجراءات سير الدرس / الأنشطة التدريسية',procedure()],[labels.form,d.form],[labels.exit,d.exit],[labels.note,d.note]]}
+function fields(){return [['العنوان',d.title],['شجرة الكتاب','Grade 8 · English · First · Unit 1 · '+p.ref],...p.out.map((_,i)=>['المخرج التعليمي '+(i+1),d['o'+i]+(d['l'+i]?'\nالمستوى المقترح — '+d['l'+i]:'\nالمستوى — يراجع في نور')]),...[[ 'methods','strategy'],['resources','source']].map(([k,g])=>[labels[k]+' (مقترح)',(d[g]||'راجع القائمة في نور')+'\n'+d[k]]),[labels.concepts,d.concepts],[labels.warm,d.warm],['إجراءات سير الدرس / الأنشطة التدريسية',procedure()],[labels.form,d.form],[labels.exit,d.exit],[labels.note,d.note]]}
 function procedure(){return stages().map(row=>row.join('  ')).join('\n')+'\n'+d.diff+'\n'+d.home}
 const copyBtn=k=>'<button data-copy="'+k+'">نسخ</button>';
+function picker(k,group,title){
+ const vals=d[k].split('، ').filter(Boolean);
+ const opts=options36[group];const choices=[...new Set([...opts,...vals])];
+ return '<details class="picker" id="pick-'+k+'"><summary>'+title+' · <span>'+esc(d[k]||'حدّد من القائمة')+'</span></summary><div class="choices">'+choices.map(v=>'<label><input type="checkbox" data-choice="'+k+'" value="'+esc(v)+'" '+(vals.includes(v)?'checked':'')+'>'+esc(v)+(opts.includes(v)?'':' (من مسودة سابقة)')+'</label>').join('')+'</div></details>'
+}
 function field(k,label=labels[k]){return '<div class="row"><b><label for="'+k+'">'+label+'</label></b>'+copyBtn(k)+'</div><textarea id="'+k+'" data-key="'+k+'" dir="auto" rows="2">'+esc(d[k])+'</textarea>'}
 function input(k,l,t='text'){return '<label>'+l+' <input type="'+t+'" data-key="'+k+'" value="'+esc(d[k])+'"></label>'}
 function check(k,l){return '<label><input type="checkbox" data-key="'+k+'" '+(d[k]?'checked':'')+'> '+l+'</label>'}
@@ -65,22 +80,24 @@ function show(){
  d=drafts[part];p=plans[part];$('status').textContent='';
  for(const [n,v] of [['views',view],['parts',part]])Array.from($(n).children).forEach((b,i)=>{b.setAttribute('aria-pressed',i===v);b.onclick=()=>{if(n==='views')view=i;else part=i;show();scrollTo(0,0)}});
  $('work').innerHTML=view===2?evidence():view===1?'<section>'+card()+'</section>':
- '<p class="info">مسودة وفق صور نور وتحضير الوحدة الأولى. انسخ كل نص إلى حقله. طابق المستويات والاستراتيجيات والمصادر مع القوائم داخل نور. معايير النجاح والتمايز مقترحة.</p>'+
+ '<p class="info">مسودة وفق صور نور وتحضير الوحدة الأولى. انسخ كل نص إلى حقله. القوائم تضم الخيارات الواضحة في الصور فقط. الاختيارات الأولية مقترحة. اترك المستوى فارغًا إذا لم يطابق المخرج، وراجعه في نور.</p>'+
  '<section>'+field('title')+'<p>شجرة الكتاب · اللغة الإنجليزية · صف ثامن · <bdi>First</bdi> · الوحدة الأولى</p><small dir="ltr">'+p.ref+' · 40 minutes</small></section>'+
- '<section><h3>المخرجات التعليمية</h3>'+p.out.map((_,i)=>field('o'+i,'مخرج '+(i+1))+input('l'+i,'المستوى كما يظهر في نور')).join('')+'</section>'+
- '<section>'+field('methods','الاستراتيجيات · مقترحة')+field('resources','المصادر التعليمية · مقترحة')+field('concepts')+field('warm')+'</section>'+
+ '<section><h3>المخرجات التعليمية</h3>'+p.out.map((_,i)=>field('o'+i,'مخرج '+(i+1))+picker('l'+i,'level','المستوى للمخرج '+(i+1))).join('')+'</section>'+
+ '<section>'+picker('strategy','strategy','الاستراتيجيات')+picker('source','source','المصادر التعليمية')+'<details><summary>تفاصيل التنفيذ بالإنجليزية</summary>'+field('methods','Teaching methods')+field('resources','Materials')+'</details>'+field('concepts')+field('warm')+'</section>'+
  '<section><div class="row"><b>إجراءات سير الدرس / الأنشطة التدريسية</b>'+copyBtn('all')+'</div><small>يشمل النسخ خطوات الحصة والتمايز والواجب. يشير S إلى رقم الشريحة داخل الجزء المحدد.</small>'+steps(true)+field('diff')+field('home')+'</section>'+
  '<section>'+field('form')+field('exit')+'</section><section id="weeknote">'+field('note')+'<small>راجع النص قبل نشره. لا تدرج درجات أو ملاحظات فردية.</small></section>'+
  '<details><summary>إعدادات النشر في نور · للمراجعة فقط</summary>'+check('publish','نشر التحضير للطلبة في خطة الدراسة الأسبوعية')+check('term','خطة فصلية')+check('share','السماح للمعلمين بنسخ و استخدام تحضيري')+'<p>أضف تاريخ النشر لكل فصل * في نور. تسجّل هنا تذكيرًا لفصل واحد.</p><div class="row">'+input('classroom','الفصل')+input('date','تاريخ النشر *','date')+input('week','أسبوع العمل')+'</div></details>'+
  '<details><summary>مصدر الخطة وإثراء اختياري</summary><p>استند التحضير إلى الدرس الأول من خطتك للعام ٢٠٢٦/٢٠٢٧ وإلى ترتيب الشرائح الفعلي. استُبدل سؤال الرياضة بسؤال عن البيئة. يُستخدم مشهد واحد من Film Lab بدل جزء مماثل من التطبيق، وتُخصّص ECO RESCUE للمراجعة إذا توفر وقت إضافي.</p><p>واجب الحصة الأولى مقترح. يعتمد واجب الحصة الثانية على توفر Photocopiable 1. لم تُرفق الورقة في هذه الحزمة.</p></details>';
- $('work').querySelectorAll('textarea').forEach(f=>{f.style.height='auto';f.style.height=(f.scrollHeight+5)+'px'});
+ $('work').querySelectorAll('textarea').forEach(f=>{if(f.offsetWidth){f.style.height='auto';f.style.height=(f.scrollHeight+5)+'px'}});
 }
-$('work').oninput=e=>{const x=e.target,k=x.dataset.key;if(!k)return;d[k]=x.type==='checkbox'?x.checked:x.value;if(x.tagName==='TEXTAREA'){x.style.height='auto';x.style.height=x.scrollHeight+5+'px'}$('status').textContent='تعديلات غير محفوظة'};
+$('work').oninput=e=>{const x=e.target,k=x.dataset.key,c=x.dataset.choice;
+if(c){const box=x.closest('.picker');d[c]=Array.from(box.querySelectorAll('input:checked'),v=>v.value).join('، ');box.querySelector('summary span').textContent=d[c]||'حدّد من القائمة';$('status').textContent='تعديلات غير محفوظة';return}
+if(!k)return;d[k]=x.type==='checkbox'?x.checked:x.value;if(x.tagName==='TEXTAREA'){x.style.height='auto';x.style.height=x.scrollHeight+5+'px'}$('status').textContent='تعديلات غير محفوظة'};
 $('work').onclick=async e=>{const k=e.target.dataset.copy;if(!k)return;const t=k==='all'?procedure():d[k];try{await navigator.clipboard.writeText(t);$('status').textContent='تم النسخ. الصق النص في حقل نور المقابل.'}catch{let a=$('manual36');if(!a){a=document.createElement('textarea');a.id='manual36';a.readOnly=true;a.dir='auto';e.target.parentElement.after(a)}a.value=t;a.focus();a.select();$('status').textContent=document.execCommand('copy')?'تم النسخ':'انسخ النص المحدد يدويًا'}};
 $('save').onclick=()=>{try{localStorage.setItem(storeKey(part),JSON.stringify(d));$('status').textContent='حُفظت مسودة الحصة '+(part+1)+' في هذا المتصفح.'}catch{$('status').textContent='تعذّر الحفظ. نزّل التحضير النصي قبل الإغلاق.'}};
 $('reset').onclick=()=>{if(confirm('استعادة النص الأصلي للحصة المحددة؟ ستفقد تعديلات هذه الحصة.')){try{localStorage.removeItem(storeKey(part))}catch{return $('status').textContent='تعذر مسح المسودة المحفوظة'}drafts[part]={...initials[part]};show()}};
 $('get').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+fields().map(x=>x.join('\n')).join('\n\n')+'\n\nللمراجعة في نور\n'+['الفصل '+d.classroom,'تاريخ النشر '+d.date,'أسبوع العمل '+d.week,'نشر أسبوعي '+(d.publish?'✓':'—'),'خطة فصلية '+(d.term?'✓':'—'),'السماح بالنسخ '+(d.share?'✓':'—')].join('\n')],{type:'text/plain;charset=utf-8'}));a.download='Our-Planet-P'+(part+1)+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000)};
-function sheet(v){return '<article class="'+(v===1?'compact':'')+'"><span class="mast">FALAJ AI　 /　 GRADE 8　 /　 '+['NOOR DRAFT','CLASSROOM PLAN','OBSERVATION NOTES'][v]+'　 /　 PART '+(part+1)+'</span>'+(v===1?card():v===2?'<h2>'+esc(d.title)+'</h2>'+evidence()+'<h3>Follow-up</h3><p>________________________________________________________</p>':fields().map(([a,b])=>'<div>'+(a.startsWith('إجراءات')?'<span class="mast">OUR PLANET　 /　 PART '+(part+1)+'　 /　 TEACHING & ASSESSMENT</span>':'')+'<h3 dir="rtl">'+a+'</h3><p dir="auto">'+esc(b)+'</p></div>').join(''))+'</article>'}
+function sheet(v){return '<article class="'+(v===1?'compact':'')+'"><span class="mast">FALAJ AI　 /　 GRADE 8　 /　 '+['NOOR DRAFT','CLASSROOM PLAN','OBSERVATION NOTES'][v]+'　 /　 PART '+(part+1)+'</span>'+(v===1?card():v===2?'<h2>'+esc(d.title)+'</h2>'+evidence()+'<h3>Follow-up</h3><p>________________________________________________________</p>':fields().map(([a,b])=>'<div>'+(a.startsWith('إجراءات')?'<span class="mast">OUR PLANET　 /　 PART '+(part+1)+'　 /　 TEACHING & ASSESSMENT</span>':'')+'<h3 dir="rtl">'+a+'</h3><p>'+b.split('\n').map(line=>'<span dir="auto" style="display:block">'+esc(line)+'</span>').join('')+'</p></div>').join(''))+'</article>'}
 window.onbeforeprint=()=>{$('paper').innerHTML=sheet(view)};
 $('print').onclick=()=>{window.onbeforeprint();window.print()};
 $('leave').onclick=()=>{if(parent!==window)parent.document.getElementById('plan36').close();else window.close()};
