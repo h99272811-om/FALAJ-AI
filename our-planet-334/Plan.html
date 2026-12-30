@@ -51,7 +51,7 @@ body:has(>#parent371)>*:not(#parent371),body:has(#paper .form371)>*:not(#paper){
 
 }
 </style>
-<header><div dir=ltr><small>FALAJ AI　/　V3.7.4 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
+<header><div dir=ltr><small>FALAJ AI　/　V3.7.6 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
 <dialog id="transfer37" style="max-width:min(94vw,590px);border:0;border-radius:18px;color:#153d39"><h2>تعبئة التحضير في نور</h2><p dir="auto" id="heading37"></p><p class="info" id="state37"></p>
 <details id="setup37"><summary>تثبيت إضافة نور أو تحديثها إلى 3.7.3</summary>
 <p>١. <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/NoorFill.zip?v=route373" target="_blank" rel="noopener">نزّل الإضافة 3.7.3</a> وفك الضغط. للتحديث استبدل ملفات الإضافة في مجلدها ثم اضغط زر إعادة تحميل الإضافة وافق على الصلاحية إن طُلبت، وحدّث فَلَج.</p>
@@ -93,12 +93,23 @@ b.onclick=async()=>{
 }
 })();
 </script>
+<details id="identity" dir="rtl" style="border:1px solid #abcfc6;background:#fff">
+<summary style="font-weight:700;color:#11574e">بيانات المعلم والمدرسة · <span id="profileState">اختيارية</span></summary>
+<p>اكتب البيانات بالإنجليزية. تظهر في طباعة الحصتين وملفات Word. الحفظ اختياري في هذا المتصفح فقط.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(205px,100%),1fr));gap:12px">
+<label>اسم المعلم<input id="person" dir="ltr" maxlength="55" autocomplete="off" style="width:100%"></label>
+<label>المدرسة<input id="schoolName" dir="ltr" maxlength="80" autocomplete="off" style="width:100%"></label>
+<label>المحافظة<input id="province" dir="ltr" maxlength="50" autocomplete="off" style="width:100%"></label></div>
+<div class="row"><button class="go" id="remember">حفظ البيانات للحصتين</button><button id="forget">مسح بيانات المعلم والمدرسة</button></div>
+<small id="profileMsg" role="status"></small>
+</details>
+<label style="display:flex;align-items:center;gap:9px;padding:9px 0;font-weight:600"><input id="hideName" type="checkbox" style="width:19px;height:19px">إخفاء اسم المعلم في الطباعة وملف Word</label>
 <nav id="parts"><button>١ · كتاب الطالب</button><button>٢ · كتاب النشاط</button></nav>
 <nav id="views"><button>حقول نور</button><button>بطاقة الحصة</button><button>الشواهد الإشرافية</button></nav>
 <div class="row"><button class="go" style="flex:auto" id="fill37"><svg width="21" height="21" style="vertical-align:middle" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 14v7h18v-7M12 16V3M5 10l7-7 7 7"/></svg> تعبئة التحضير في نور</button><button id="print" class="go">طباعة التحضير / حفظ PDF</button><button id="get">↓ تنزيل التحضير Word</button></div><div id="status" role="status"></div><div id="work"></div>
 <div class="row" id="tools"><button id="extra371" hidden>طباعة البطاقة</button><button id="save">حفظ المسودة على الجهاز</button><button id="reset">استعادة أصل الحصة</button></div>
 <small>يُحفظ التحضير فقط في هذا المتصفح عند اختيار الحفظ. لا تُدخل بيانات طلبة أو كلمات مرور. التعبئة تنقل النصوص بعد التأكيد ولا تحفظ التحضير في نور.</small>
-</main><div dir="ltr" id="paper"></div>
+<small dir="ltr" style="display:block;text-align:center;padding:16px">FALAJ AI · Developed by Hamad Al-Rawahi</small></main><div dir="ltr" id="paper"></div>
 <script>
 const words=["protect the environment", "climate change", "save water", "plant trees", "switch off lights", "waste energy", "recycle", "pollution", "destroy the rainforests", "pick up rubbish", "use renewable energy", "global warming"], decks=[[{"min": 2}, {"min": 2}, {"min": 3}, {"min": 4}, {"min": 3}, {"min": 3}, {"min": 3}, {"min": 4}, {"min": 2}, {"min": 4}, {"min": 3}, {"min": 4}, {"min": 2}, {"min": 1}], [{"min": 2}, {"min": 4}, {"min": 7}, {"min": 7}, {"min": 6}, {"min": 8}, {"min": 6}]];
 const plans=[
@@ -172,13 +183,64 @@ function check(k,l){return '<label><input type="checkbox" data-key="'+k+'" '+(d[
 function steps(edit){return stages().map(([l,t],i)=>'<div class="step" dir="ltr"><b>'+(phase(i)?phase(i)+' · ':'')+l+'</b>'+(edit?'<textarea aria-label="'+l+'" data-key="s'+i+'">'+esc(t)+'</textarea>':'<span>'+esc(t)+'</span>')+'</div>').join('')}
 function card(){return '<div dir="ltr"><h2>'+esc(d.title)+'</h2><b>'+p.ref+'</b>'+d.goals.split('\n').map((g,i)=>'<p>'+(i+1)+'. '+esc(g)+'</p>').join('')+'<h3>Materials</h3><p>'+esc(d.resources.split('\n').join(' · '))+'</p>'+steps(false)+'<h3>Formative check</h3><p>'+esc(d.form.split('\n').join(' '))+'</p><h3>Differentiation</h3><p>'+esc(d.diff)+'</p><h3>Exit check</h3><p>'+esc(d.exit)+'</p><h3>Home practice</h3><p>'+esc(d.home)+'</p></div>'}
 function evidence(){return '<p dir=ltr class="info">Suggested classroom evidence. Confirm progress with a later independent task.</p>'+p.ev.map(([s,l,t],i)=>'<section class="evidence" dir=ltr><b>Slides '+s+' · '+l+'</b><p>'+esc(d['o'+i])+'</p><p>'+t+'</p><small>Observed evidence</small><p>__________________________________</p><small>Next check</small><p>__________________________________</p></section>').join('')+'<p>Record any prompts used. Reassess with a new example. Keep learner names separate.</p>'}
+
+const profileKey='falaj.teacher.profile.v1';
+const shared={teacher:'person',school:'schoolName',region:'province'};
+let profile=null;
+function getProfile(){
+ const o={hide:$('hideName').checked};
+ for(const [k,id] of Object.entries(shared))o[k]=$(id).value.trim();
+ return o
+}
+function displayProfile(){
+ const v=profile||d;
+ for(const [k,id] of Object.entries(shared))$(id).value=v[k]||'';
+ $('hideName').checked=!!v.hide
+}
+function clearOld(){
+ for(let i=0;i<drafts.length;i++){
+ const prior=JSON.parse(localStorage.getItem(storeKey(i))||'null');
+ if(prior){for(const k in shared)delete prior[k];localStorage.setItem(storeKey(i),JSON.stringify(prior))}
+ }
+}
+try{
+ const v=JSON.parse(localStorage.getItem(profileKey));
+ if(v&&Object.keys(shared).every(k=>typeof v[k]==='string')){
+ profile=v;$('profileState').textContent='محفوظة على الجهاز'
+ }
+}catch{$('profileState').textContent='تعذر قراءة البيانات'}
+function changeProfile(){
+ profile=getProfile();$('profileState').textContent='تعديل مؤقت للحصتين';
+ $('profileMsg').textContent='يسري التعديل الآن. للحفاظ عليه بعد الإغلاق اضغط حفظ البيانات للحصتين.'
+}
+for(const id of Object.values(shared))$(id).oninput=()=>{
+ const f=$(id),v=f.value;f.value=v.replace(/[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]/g,'');
+ changeProfile();if(f.value!==v)$('profileMsg').textContent='يرجى إدخال البيانات بالأحرف الإنجليزية.'
+};
+$('hideName').onchange=changeProfile;
+$('remember').onclick=()=>{
+ profile=getProfile();
+ try{
+ localStorage.setItem(profileKey,JSON.stringify(profile));clearOld();
+ $('profileState').textContent='محفوظة على الجهاز';
+ $('profileMsg').textContent='تم حفظ إعدادات الحصتين في هذا المتصفح.'
+ }catch{$('profileState').textContent='تعذر تأكيد الحفظ';$('profileMsg').textContent='يمكنك الطباعة الآن. لم يكتمل حفظ البيانات أو تحديث المسودات.'}
+};
+$('forget').onclick=()=>{
+ if(!confirm('مسح اسم المعلم والمدرسة والمحافظة من هذا المتصفح؟ سيبقى محتوى الحصتين محفوظًا.'))return;
+ profile={teacher:'',school:'',region:'',hide:false};
+ for(const v of drafts)for(const k in shared)v[k]='';
+ displayProfile();
+ try{clearOld();localStorage.removeItem(profileKey);$('profileState').textContent='اختيارية';$('profileMsg').textContent='تم المسح.'}
+ catch{$('profileState').textContent='تعذر تأكيد المسح';$('profileMsg').textContent='تحقق من إعدادات التخزين قبل مشاركة الجهاز.'}
+};
 function show(){
  $('extra371').hidden=view===0;$('extra371').textContent=view===2?'طباعة الشواهد':'طباعة البطاقة المختصرة';
- d=drafts[part];p=plans[part];$('status').textContent='';
+ d=drafts[part];p=plans[part];displayProfile();$('status').textContent='';
  for(const [n,v] of [['views',view],['parts',part]])Array.from($(n).children).forEach((b,i)=>{b.setAttribute('aria-pressed',i===v);b.onclick=()=>{if(n==='views')view=i;else part=i;show();scrollTo(0,0)}});
  $('work').dir='ltr';$('work').innerHTML=view===2?evidence():view===1?'<section>'+card()+'</section>':
  '<p class="info">Review the lesson before filling Noor. Choose the corresponding levels, strategies and resources in Noor.</p>'+
- '<section>'+field('title')+'<details><summary>School, teacher and comments</summary>'+['teacher','school','region','day','classroom','comments'].map((k,i)=>input(k,['Teacher','School','Region','Day and date','Class','Teacher comments'][i])).join('')+'</details>'+'<p>Grade 8 · English · First semester · Unit 1</p><small dir="ltr">'+p.ref+' · 40 minutes</small></section>'+
+ '<section>'+field('title')+'<details><summary>Day, class and teacher comments</summary>'+['day','classroom','comments'].map((k,i)=>input(k,['Day and date','Class','Teacher comments'][i])).join('')+'</details>'+'<p>Grade 8 · English · First semester · Unit 1</p><small dir="ltr">'+p.ref+' · 40 minutes</small></section>'+
  '<section>'+field('goals','Learning outcomes')+'<small>One outcome per line. Copy all outcomes together.</small><details><summary>Outcome levels</summary>'+p.out.map((_,i)=>picker('l'+i,'level','Outcome '+(i+1))).join('')+'</details></section>'+
  '<section>'+picker('strategy','strategy','Strategies')+picker('source','source','Resources')+'<details><summary>Methods and materials by stage</summary>'+field('methods','Teaching methods · one line per stage')+field('resources','Materials · one line per stage')+'</details>'+field('concepts')+field('warm')+'</section>'+
  '<section><div class="row"><b>Lesson activities</b>'+copyBtn('all')+'</div><small>Copy includes all stages, differentiation and homework. </small>'+steps(true)+field('diff')+field('home')+'</section>'+
@@ -191,7 +253,7 @@ $('work').oninput=e=>{const x=e.target,k=x.dataset.key,c=x.dataset.choice;
 if(c){const box=x.closest('.picker');d[c]=Array.from(box.querySelectorAll('input:checked'),v=>v.value).join(', ');box.querySelector('summary span').textContent=d[c]||'Select';$('status').textContent='تعديلات غير محفوظة';return}
 if(!k)return;if(k==='goals')p.out.forEach((_,i)=>d['o'+i]=x.value.split('\n')[i]||'');if(x.type!=='checkbox')x.value=x.value.replace(/[\u0600-\u06ff\u0750-\u077f\ufb50-\ufdff\ufe70-\ufeff]/g,'');d[k]=x.type==='checkbox'?x.checked:x.value;if(x.tagName==='TEXTAREA'){x.style.height='auto';x.style.height=x.scrollHeight+5+'px'}$('status').textContent='تعديلات غير محفوظة'};
 $('work').onclick=async e=>{const k=e.target.dataset.copy;if(!k)return;const t=clean372(k==='all'?procedure():d[k]);try{await navigator.clipboard.writeText(t);$('status').textContent='تم النسخ. الصق النص في حقل نور المقابل.'}catch{let a=$('manual36');if(!a){a=document.createElement('textarea');a.id='manual36';a.readOnly=true;a.dir='auto';e.target.parentElement.after(a)}a.value=t;a.focus();a.select();$('status').textContent=document.execCommand('copy')?'تم النسخ':'انسخ النص المحدد يدويًا'}};
-$('save').onclick=()=>{try{localStorage.setItem(storeKey(part),JSON.stringify(d));$('status').textContent='حُفظت مسودة الحصة '+(part+1)+' في هذا المتصفح.'}catch{$('status').textContent='تعذّر الحفظ. نزّل التحضير النصي قبل الإغلاق.'}};
+$('save').onclick=()=>{try{localStorage.setItem(storeKey(part),JSON.stringify(d,(k,v)=>profile&&Object.hasOwn(shared,k)?undefined:v));$('status').textContent='حُفظت مسودة الحصة '+(part+1)+' في هذا المتصفح.'}catch{$('status').textContent='تعذّر الحفظ. نزّل التحضير النصي قبل الإغلاق.'}};
 $('reset').onclick=()=>{if(confirm('استعادة النص الأصلي للحصة المحددة؟ ستفقد تعديلات هذه الحصة.')){try{localStorage.removeItem(storeKey(part))}catch{return $('status').textContent='تعذر مسح المسودة المحفوظة'}drafts[part]={...initials[part]};show()}};
 function zip37(files){
  const e=new TextEncoder(),local=[],central=[];let off=0,size=0;
@@ -209,7 +271,7 @@ function word37(printCells=false){
  const xml=s=>esc(clean372(s)).replace(/[\x00-\x08\x0b\x0c\x0e-\x1f]/g,'');
  function para(s,sz=20,b=false,col='171F23',center=false,gap=48){return '<w:p><w:pPr><w:spacing w:before="0" w:after="'+gap+'" w:line="'+Math.round(sz*11.6)+'" w:lineRule="atLeast"/><w:jc w:val="'+(center?'center':'left')+'"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Calibri" w:hAnsi="Calibri" w:cs="Arial"/>'+(b?'<w:b/>':'')+'<w:color w:val="'+col+'"/><w:sz w:val="'+sz+'"/><w:szCs w:val="'+sz+'"/></w:rPr><w:t xml:space="preserve">'+xml(s).replaceAll('\n','</w:t><w:br/><w:t xml:space="preserve">')+'</w:t></w:r></w:p>'}
  const label=t=>para(t,19,true,'007442',false,28).replace('<w:b/>','<w:b/><w:u w:val="single"/>'),center=(t,n=20)=>para(t,n,true,'171F23',true,60),lines=stages();
- const cell={head:center('English Language Lesson Preparation · 2026/2027',26),teacher:para('Teacher: '+(d.teacher||'____________________')+'               Day & date: '+(d.day||'________________'),22,true),
+ const cell={head:center('English Language Lesson Preparation · 2026/2027',26),teacher:para('Teacher: '+((!$('hideName').checked&&getProfile().teacher)||'____________________')+'               Day & date: '+(d.day||'________________'),22,true),
  grade:label('Class:')+center(d.classroom||'8',26),unit:label('Unit: ONE')+center('Our Planet',24),part:label('Lesson/ Activity:')+center('L 1, P '+(part+1),18)+(d.title!==p.title?para(d.title,16):''),focus:label('Focus skill: Target language:')+para(d.concepts,19),
  aim:label('Aims/ Learning outcomes:')+d.goals.split('\n').filter(g=>g.trim()).map(g=>para('•  '+g,19,true)).join(''),warm:label('Starting the lesson:')+para(d.warm,19),
  diff:label('Enrichment/Remedial tasks (differentiated education):')+para(d.diff,19),exit:label('Finishing the lesson:')+para(d.exit,19),home:label('Homework:')+para(d.home,19),comments:label('Teacher’s Comments:')+para(d.comments,19)};
@@ -233,7 +295,7 @@ function word37(printCells=false){
  const rels=x=>'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+x.map(([type,target],i)=>'<Relationship Id="rId'+(i+1)+'" Type="'+rel+'/'+type+'" Target="'+target+'"/>').join('')+'</Relationships>';
  const blob=zip37({'[Content_Types].xml':'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'+['document.main','header','footer'].map(x=>'<Override PartName="/word/'+x.split('.')[0]+'.xml" ContentType="'+types+x+'+xml"/>').join('')+'</Types>',
  '_rels/.rels':rels([['officeDocument','word/document.xml']]),'word/_rels/document.xml.rels':rels([['header','header.xml'],['footer','footer.xml']]),
- 'word/header.xml':'<w:hdr xmlns:w="'+ns+'">'+para((d.region||'________________')+'        School: '+(d.school||'_________________________'),20,true)+'</w:hdr>',
+ 'word/header.xml':'<w:hdr xmlns:w="'+ns+'">'+para((getProfile().region||'________________')+'        School: '+(getProfile().school||'_________________________'),20,true)+'</w:hdr>',
  'word/footer.xml':'<w:ftr xmlns:w="'+ns+'">'+para('Senior Teacher’s Signature:                                         Supervisor’s Signature:',20,true)+'</w:ftr>',
  'word/document.xml':'<w:document xmlns:w="'+ns+'" xmlns:r="'+rel+'"><w:body>'+body+'<w:sectPr><w:headerReference w:type="default" r:id="rId1"/><w:footerReference w:type="default" r:id="rId2"/><w:pgSz w:w="11910" w:h="16840"/><w:pgMar w:top="1000" w:right="390" w:bottom="970" w:left="630" w:header="440" w:footer="420" w:gutter="0"/></w:sectPr></w:body></w:document>'});
  const a=document.createElement('a');a.download='Our-Planet-P'+(part+1)+'.docx';a.href=URL.createObjectURL(blob);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000)
@@ -280,7 +342,7 @@ function printed371(){
  }).join('')+'</div>'
  }).join('')+'</div>'
  }).join('');
- return '<div class="form371" lang="en"><div class="meta371"><span>'+esc(d.region||'________________')+'</span><span>School: '+esc(d.school||'_________________________')+'</span></div><div>'+rows+'</div><div class="sign371"><span>Senior Teacher’s Signature:</span><span>Supervisor’s Signature:</span></div></div>'
+ return '<div class="form371" lang="en"><div class="meta371"><span>'+esc(getProfile().region||'________________')+'</span><span>School: '+esc(getProfile().school||'_________________________')+'</span></div><div>'+rows+'</div><div class="sign371"><span>Senior Teacher’s Signature:</span><span>Supervisor’s Signature:</span></div></div>'
 }
 function prepare371(){
  const host=$('paper');host.innerHTML=printed371();const el=host.firstElementChild;
