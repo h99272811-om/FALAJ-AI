@@ -51,14 +51,14 @@ body:has(>#parent371)>*:not(#parent371),body:has(#paper .form371)>*:not(#paper){
 
 }
 </style>
-<header><div dir=ltr><small>FALAJ AI　/　V3.7.6 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
+<header><div dir=ltr><small>FALAJ AI　/　V3.7.7 PRO MAX</small><b>Our Planet · Lesson 1</b></div><button id="leave">العودة للدرس ×</button></header>
 <dialog id="transfer37" style="max-width:min(94vw,590px);border:0;border-radius:18px;color:#153d39"><h2>تعبئة التحضير في نور</h2><p dir="auto" id="heading37"></p><p class="info" id="state37"></p>
 <details id="setup37"><summary>تثبيت إضافة نور أو تحديثها إلى 3.7.3</summary>
 <p>١. <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/NoorFill.zip?v=route373" target="_blank" rel="noopener">نزّل الإضافة 3.7.3</a> وفك الضغط. للتحديث استبدل ملفات الإضافة في مجلدها ثم اضغط زر إعادة تحميل الإضافة وافق على الصلاحية إن طُلبت، وحدّث فَلَج.</p>
 <p>٢. افتح صفحة الإضافات <bdi>chrome://extensions</bdi> أو <bdi>edge://extensions</bdi>. فعّل وضع المطوّر واختر «تحميل إضافة غير مضغوطة» وحدد مجلد manifest.json.</p>
 <p>٣. احفظ المسودة، ثم أعد تحميل <a href="https://h99272811-om.github.io/FALAJ-AI/our-planet-334/Plan.html?v=route373" target="_blank" rel="noopener">المحرر المنشور</a>. سجّل الدخول إلى نور في المتصفح نفسه. ستفتح الإضافة التحضير تلقائيًا.</p></details>
 <p>ستحاول الإضافة تعبئة العنوان والمخرجات والمفاهيم والتهيئة والإجراءات والتقويمين والملاحظة الأسبوعية في الحقول الفارغة فقط. راجع الصف والقوائم وتاريخ النشر يدويًا.</p>
-<details><summary>إعداد الوجهة · اللغة الإنجليزية للصف الثامن</summary><p>يُحفظ رابط المقرر على هذا الجهاز بعد التحقق. عند تغيير المقرر أدخل رابط إضافة التحضير الجديد. لا تدخل كلمة مرور.</p><label for="dest373">رابط النموذج في نور (اختياري)</label><input id="dest373" type="url" dir="ltr" autocomplete="off" style="width:100%" placeholder="https://lms.moe.gov.om/teacher/courses/add_preparation/…"></details><b>الملاحظة الموجهة للأسرة</b><p dir="auto" id="note37"></p><p role="status" id="res37"></p>
+<p id="routeStatus" role="status" style="background:#e4f4ed;color:#124d42;padding:8px 12px;border-radius:10px"></p><details id="routeSettings"><summary>إعداد الوجهة · الإنجليزية للصف الثامن</summary><p>استخدم رابط فَلَج المهيّأ للمقرر أو الصق رابط «إضافة تحضير» من نور مرة واحدة. لا تدخل بيانات الدخول.</p><label for="dest373">رابط النموذج في نور (اختياري)</label><input id="dest373" type="url" dir="ltr" autocomplete="off" style="width:100%" placeholder="https://lms.moe.gov.om/teacher/courses/add_preparation/…"><button id="clearRoute" type="button">مسح الوجهة من فَلَج</button></details><b>الملاحظة الموجهة للأسرة</b><p dir="auto" id="note37"></p><p role="status" id="res37"></p>
 <div class="row"><button class="go" id="confirm37">فتح نور وتعبئة التحضير</button><button id="back37">رجوع</button></div></dialog><main>
 <section id="batch374" dir="rtl" style="border:1px solid #83aba1;background:#eff8f5">
 <div class="row"><b>الدرس الكامل للطالب · الحصتان</b><button type="button" class="go" id="bundle374">تجهيز دفعة نور</button></div>
@@ -303,25 +303,56 @@ function word37(printCells=false){
 $('get').onclick=word37;
 const root37=parent.document;
 function packet37(){return [d.title,d.goals,d.concepts,d.warm,procedure(),d.form,d.exit,d.note].map(clean372)}
+
+const routeKey='falaj.noor.grade8.english.route',prefix='https://lms.moe.gov.om/teacher/courses/add_preparation/cid:';
+function canonical(v){
+ if(!v.startsWith(prefix))return '';
+ const id=v.slice(prefix.length).split(/[?#]/)[0].replace(/\/$/,'');
+ return /^[A-Za-z0-9_-]{5,180}$/.test(id)?prefix+id:''
+}
+function routeInfo(){
+ const v=$('dest373').value.trim();
+ $('routeStatus').textContent=v?(canonical(v)?'وجهة المقرر جاهزة. ستتحقق الإضافة من الصف والمادة في نور.':'أدخل رابط إضافة التحضير الصحيح من نور.'):'ستبحث الإضافة عن المقرر المحفوظ أو المتاح في نور.';
+}
+const preset=parent.location.hash.match(/^#noor-plan[?]cid=([A-Za-z0-9_-]{5,180})$/);
+let stored='';
+try{stored=canonical(localStorage.getItem(routeKey)||'')}catch{}
+$('dest373').value=preset?prefix+preset[1]:stored;
+$('dest373').oninput=routeInfo;
+$('clearRoute').onclick=()=>{
+ $('dest373').value='';
+ try{localStorage.removeItem(routeKey)}catch{}
+ $('routeStatus').textContent='أدخل الوجهة الجديدة. قد تبقى الوجهة السابقة محفوظة داخل الإضافة.';
+};
 $('fill37').onclick=()=>{
+
  const payload=packet37();
  $('note37').textContent=clean372(d.note);
  $('heading37').textContent=d.title;
  $('res37').textContent='';
  const ok=root37.documentElement.dataset.noorRoute==='373';
- const preset=parent.location.hash.match(/^#noor-plan[?]cid=([A-Za-z0-9_-]{5,180})$/);
- if(preset&&!$('dest373').value)$('dest373').value='https://lms.moe.gov.om/teacher/courses/add_preparation/cid:'+preset[1];
+ routeInfo();
  $('confirm37').disabled=!ok||!d.title.trim()||!d.goals.trim();
  $('setup37').open=!ok;
  $('state37').textContent=ok?'ستفتح الإضافة نموذج اللغة الإنجليزية للصف الثامن تلقائيًا وتتحقق منه قبل التعبئة. راجع الحقول في نور قبل الحفظ.':'ثبّت إضافة نور 3.7.3 أو حدّث الإصدار القديم، ثم أعد تحميل فَلَج في كروم أو إيدج على الحاسوب.';
  $('transfer37').showModal();
  $('confirm37').onclick=()=>{
+ const raw=$('dest373').value.trim(),target=canonical(raw);
+ if(raw&&!target){routeInfo();$('routeSettings').open=true;$('dest373').focus();return}
+ if(target){$('dest373').value=target;try{localStorage.setItem(routeKey,target)}catch{}}
+
  $('confirm37').disabled=true;
  $('res37').textContent='جارٍ تحديد المقرر والتحقق من نموذج نور…';
- const receive=e=>{clearTimeout(t);$('confirm37').disabled=false;$('res37').textContent=e.detail};
+ const receive=e=>{clearTimeout(t);$('confirm37').disabled=false;$('res37').textContent=e.detail;
+ if(/تحديد مقرر|رابط إضافة|صلاحية المقرر|لم يكتمل تحميل/.test(e.detail)){
+ $('routeSettings').open=true;$('setup37').open=false;
+ $('routeStatus').textContent='لم يتم تأكيد الوجهة. افتح رابط فَلَج المهيّأ للمقرر أو راجع الرابط أدناه، ثم أعد المحاولة.';
+ $('dest373').focus()
+ }
+};
  const t=setTimeout(()=>{root37.removeEventListener('falaj37result',receive);$('res37').textContent='تعذر التأكد من النتيجة. تحقق من نور قبل المحاولة مرة أخرى.';$('confirm37').disabled=false;},30000);
  root37.addEventListener('falaj37result',receive,{once:true});
- root37.dispatchEvent(new CustomEvent('falaj37',{detail:JSON.stringify({fields:payload,route:$('dest373').value.trim()})}))
+ root37.dispatchEvent(new CustomEvent('falaj37',{detail:JSON.stringify({fields:payload,route:target})}))
  }
 };
 $('back37').onclick=()=>$('transfer37').close()
